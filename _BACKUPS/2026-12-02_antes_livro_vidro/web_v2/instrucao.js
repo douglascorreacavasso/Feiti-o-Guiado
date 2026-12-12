@@ -1,0 +1,28 @@
+/* Textos do modo instrução (F1), até 9 balões por tela. Escrito pelo Claude, 01/12/2026. */
+window.INSTRUCAO_TELA={
+ '/':[['.atalhos a:nth-child(1)','Montar: escolha entrada, técnica e saída e preencha o alvo.'],['.atalhos a:nth-child(2)','Revisar e gerar: confere o texto e gera o áudio.'],
+      ['.atalhos a:nth-child(3)','Praticar: ouvir com a respiração e o botão de saída segura.'],['.atalhos a:nth-child(4)','Diário: suas práticas e notas.'],
+      ['.atalhos a:nth-child(5)','Aprendizado: o que funciona para você, com o N de cada coisa.'],['#sug','Sugestão do grafo, sempre com o motivo.'],
+      ['#ult','Últimas práticas e a nota calculada.'],['#aud','Atalho para praticar um áudio já feito.'],['#f1','F1 liga e desliga esta ajuda em qualquer tela.']],
+ '/montar':[['#trilho','Trilho: entrada, núcleo e saída, com o tempo de cada pedaço.'],['#sugerir','Sugerir pelo grafo: escolhe entrada e saída pelo seu diário.'],
+      ['#sono','Áudio de sono: troca as saídas pelas de dormir.'],['#entradas','Entradas: o começo do ritual (relaxar). Cada uma mostra N e peso.'],
+      ['#nucleos','Núcleos: as técnicas, cada uma com a fonte.'],['#saidas','Saídas: como voltar, ou dormir.'],['#intencao','Intenção pronta: preenche as marcas para você.'],
+      ['#montar','Montar e conferir: não gera áudio, só mostra o texto e os bloqueios.'],['#enviar','Envia o texto para Revisar e gerar.']],
+ '/revisar':[['#roteiro','Abra um roteiro da biblioteca ou escreva um novo.'],['#voz','Voz: a mistura alterna femininas e masculinas do HIPNO·LAB.'],['#fundo','Som de fundo (fones nos binaurais).'],
+      ['#texto','Texto guiado: linha em branco separa falas, [pausa 5] silêncio, {palavra} comando.'],['#faixa','Faixa de blocos: fala, silêncio e comando.'],
+      ['#conf','Conferência: o que bloqueia e o que só avisa. Clique para ir à linha.'],['#resumo','Estimativa de duração.'],['#gerar','Gerar só libera sem bloqueios.'],['#trabalhos','Acompanhe a geração aqui.']],
+ '/praticar':[['#item','Escolha o áudio.'],['#avisos','Avisos: fones e não ouvir dirigindo.'],['#circulo','Respiração 4-2-6: inspire, segure, solte.'],['#parado','Reduzir movimento: só o texto.'],
+      ['#player','Play começa a prática.'],['.marcas','Marcas rápidas durante o áudio.'],['#esc','Voltar ao corpo agora (Esc): para tudo e aterra por 40 s.']],
+ '/sentiu':[['#nit','Nitidez da imagem: 1 = nenhuma imagem (inverso do VVIQ).'],['#momento','Momento mais forte.'],['#emocoes','Emoções.'],['#corpo','Corpo.'],
+      ['#incomodo','Marque se algo incomodou.'],['#adormeci','Adormeci não conta como falha.'],['#salvar','Salvar entra no aprendizado.'],['#pular','Pular só registra que ouviu e não pesa.']],
+ '/diario':[['#mapa','Mapa das últimas 4 semanas.'],['#tend','Tendência só com 5 ou mais práticas com nota.'],['#tb','Tabela das práticas, com o que foi marcado.']],
+ '/aprendizado':[['#resumo','Resumo do que há de nota.'],['#g','Grafo: tamanho = N, âmbar acima da sua média, cinza sem tendência.'],['#tb','Pesos: diferença para a sua média, só com N de 5 ou mais.']],
+ '/vozes':[['#frase','Frase que as duas vozes leem.'],['#xtts','Neurais usam a placa de vídeo e podem esperar.'],['#novo','Novo par: sorteia duas vozes sem mostrar o nome.'],
+      ['#votar','Seu voto vira feedback.'],['#rk','Ranking dos seus votos, com N.'],['#pr','Dicionário de pronúncia: a voz lê a grafia da direita.'],['#lic','Licença de cada voz.']],
+ '/categorias':[['#tb','Id fixo, rótulo que se pode trocar, padrões de fundo e velocidade.'],['#origem','Mesclar: de qual categoria.'],['#destino','Para qual categoria.'],
+      ['#previa','Prévia antes de mexer em qualquer arquivo.'],['#mesclar','Mescla com cópia do valor antigo.'],['#mig','Migrações numeradas: desfaça a mais recente.']],
+ '/outra-pessoa':[['#modos','Três modos: para ela ouvir, por ela à distância e casa.'],['#alias','Só um apelido neutro; o nome real não é guardado.'],['#consente','Sem este consentimento não há áudio.'],
+      ['#fogo','Aviso de vela e defumador.'],['#comodos','Cômodos do percurso.'],['#montar','Monta o percurso, com pausa em cada cômodo.'],['#exp','Exporta o áudio sem dados do computador.']],
+ '/configuracoes':[['#campos','Valores da mixagem, com faixa permitida.'],['#salvar','Salvar valida antes de gravar.'],['#motor','O que há de voz neste computador.'],
+      ['#lote','Lote noturno: sempre pela fila do executor.'],['#pastas','Onde estão as coisas.'],['#copia','Cópia do catálogo e dos dados.']]
+};

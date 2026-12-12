@@ -1,0 +1,3 @@
+Carregador de pilhas da marca Duracell
+
+Carregador usado de pilhas da marca Duracell, não foi feito para carregar apenas pilhas da marca Duracell. A marca do carregador é Duracell.

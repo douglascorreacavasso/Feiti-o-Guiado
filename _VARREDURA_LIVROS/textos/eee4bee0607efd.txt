@@ -1,0 +1,72 @@
+ 
+    
+ Feitiço Guiado · Vozes  
+ .ab{display:grid;grid-template-columns:1fr 1fr;gap:14px}.ab .cx{background:var(--painel2)}.ab h3{color:var(--ambar2);margin-bottom:6px}
+.pron input{width:100%}.pron td{padding:3px 6px}   
+  
+ 
+   As vozes do HIPNO·LAB 
+   Clique em Ouvir para escutar cada voz lendo a frase abaixo. As vozes do Windows e Piper tocam na hora; as neurais (XTTS) tocam primeiro com a reserva do Windows do mesmo gênero e trocam sozinhas para a neural quando a placa de vídeo ficar livre (respeitando a vaga pesada). 
+     
+   Teste às cegas: qual voz soa melhor? 
+   Duas vozes lêem a mesma frase, sem nome. Você escolhe. Só depois do voto aparecem os nomes. O voto vira feedback seu (origem: douglas_feedback). 
+   Frase  
+     incluir as vozes neurais (XTTS): usam a placa de vídeo e podem esperar a vez 
+    Novo par     
+   
+     Voz A    
+     Voz B    
+   
+    Prefiro A   Empate   Prefiro B  
+     
+  
+    Ranking dos seus votos     Voz  Vitórias  Derrotas  Empates  N  Taxa      
+    A taxa só aparece com 5 ou mais votos; o N sempre aparece.  
+    Dicionário de pronúncia 
+    A voz lê a grafia da direita; a tela e o texto guardado ficam com a palavra original. Escreva como se fala (ex.: nome → grafia silabada). Ouça no teste acima antes de confiar. 
+       
+     + linha   Salvar     
+    Sugeridas:     
+  
+   Licença por voz     Voz  Tipo  Licença (como a pesquisa leu)  Aviso       
+ 
+ 
+(async()=>{const d=await (await fetch('/api/v2/vozes')).json();const L=document.getElementById('listaVozes');
+ const e2=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;',' ':'&gt;','"':'&quot;'}[c]));
+ L.innerHTML=d.vozes.map(v=>`   ${e2(v.rotulo.split(' - ')[0])}   ${e2(v.tipo)}${v.ranking&&v.ranking.n?' · '+v.ranking.n+' votos':''}   ▶ Ouvir  `).join('');
+ L.querySelectorAll('.ouvirVoz').forEach(b=>b.onclick=()=>Guia.falar({texto:document.getElementById('frase').value||d.frase,genero:b.dataset.v},b));
+})();
+ 
+ Vozes neurais externas (XTTS/Coqui) só são chamadas pelo HIPNO·LAB; nenhum modelo é baixado dentro do Feitiço Guiado. Não vender nem distribuir áudio gerado com a XTTS. 
+ 
+const $=id=>document.getElementById(id);const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;',' ':'&gt;','"':'&quot;'}[c]));
+let par=null, nomes={};
+async function get(u){return (await fetch(u)).json();}
+async function post(u,b){return (await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)})).json();}
+function linha(k,v){const tr=document.createElement('tr');tr.innerHTML=`      `;$('pr').appendChild(tr);}
+async function carregar(){
+  const d=await get('/api/v2/vozes');$('frase').value=$('frase').value||d.frase;
+  d.vozes.forEach(v=>nomes[v.id]=v.rotulo);
+  $('lic').innerHTML=d.vozes.map(v=>`  ${esc(v.rotulo)}  ${v.tipo}  ${esc(v.licenca.licenca)}  ${esc(v.licenca.aviso)}  `).join('');
+  const rk=d.vozes.filter(v=>v.ranking).sort((a,b)=>(b.ranking.taxa??-1)-(a.ranking.taxa??-1));
+  $('rk').innerHTML=rk.length?rk.map(v=>`  ${esc(v.rotulo)}  ${v.ranking.vitorias}  ${v.ranking.derrotas}  ${v.ranking.empates}  ${v.ranking.n}  ${v.ranking.taxa==null?'—':Math.round(v.ranking.taxa*100)+'%'}  `).join(''):'  Nenhum voto ainda.  ';
+  $('pr').innerHTML='';Object.entries(d.pronuncia).forEach(([k,v])=>linha(k,v));if(!Object.keys(d.pronuncia).length)linha('','');
+  $('sug').innerHTML=d.sugeridas.map(s=>` ${s} `).join(' ');
+  document.querySelectorAll('#sug .chip').forEach(c=>c.onclick=()=>linha(c.dataset.s,''));
+}
+$('mais').onclick=()=>linha('','');
+$('salvarPr').onclick=async()=>{const o={};document.querySelectorAll('#pr tr').forEach(tr=>{const i=tr.querySelectorAll('input');if(i[0].value.trim()&&i[1].value.trim())o[i[0].value.trim()]=i[1].value.trim();});
+  const r=await post('/api/v2/pronuncia',{pronuncia:o});$('prMsg').textContent=r.ok?'Salvo ('+Object.keys(r.pronuncia).length+' palavras).':r.erro;};
+async function esperar(id,el){for(let i=0;i setTimeout(r,1500));}return false;}
+$('novo').onclick=async()=>{
+  $('revela').textContent='';$('votar').style.display='none';$('ab').style.display='none';$('estado').textContent='Sorteando…';
+  const r=await post('/api/v2/ab/novo',{frase:$('frase').value,com_xtts:$('xtts').checked});par=r.par;
+  const ok=await Promise.all([esperar(r.amostraA,$('aA')),esperar(r.amostraB,$('aB'))]);
+  if(ok[0]&&ok[1]){$('estado').textContent='Ouça as duas e escolha.';$('ab').style.display='grid';$('votar').style.display='block';}
+};
+document.querySelectorAll('#votar .btn').forEach(b=>b.onclick=async()=>{
+  const r=await post('/api/v2/ab/voto',{par,escolha:b.dataset.e});if(!r.ok){$('revela').textContent=r.erro;return;}
+  $('votar').style.display='none';$('revela').innerHTML=`Voto salvo. A era  ${esc(nomes[r.A])} ; B era  ${esc(nomes[r.B])} .`;carregar();
+});
+carregar();
+   

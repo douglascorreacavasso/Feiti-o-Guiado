@@ -1,0 +1,43 @@
+ 
+    
+ Feitiço Guiado · Aprendizado  
+ svg{width:100%;height:420px;background:var(--painel2);border-radius:10px}svg text{fill:#b9a98f;font:11px Segoe UI,sans-serif}   
+  
+ 
+   O que o programa aprendeu com o que você marcou 
+     
+  
+    Grafo do que você monta   
+    Centro = você. Anéis: entradas, núcleos, saídas, vozes, fundos, categorias e horas. Tamanho = quantas práticas (N). Cor âmbar = acima da sua média, azul-acinzentado = abaixo, cinza = sem tendência ainda (N &lt; 5).  
+    Pesos     Parte do feitiço  N  Média  Peso  Por quê       
+  
+ 
+  
+  Grafo GEP (o que o programa guarda para o cérebro do Nerael) 
+  carregando… 
+   Sincronizar agora     
+  
+ Peso = diferença para a SUA média, só com N ≥ 5. Prática sem ficha, "adormeci" e "Pular" não mudam peso. Nada é apagado. Este grafo é do programa (origem: uso do programa e seu feedback); o grafo é gravado no formato GEP (acima); a ida dele para o cérebro do Nerael só acontece por ordem do doug, pelo importador, e ainda não foi feita. 
+ 
+const $=id=>document.getElementById(id);const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;',' ':'&gt;'}[c]));
+(async()=>{
+  const a=await (await fetch('/api/v2/aprendizado')).json();const T=Object.entries(a.tijolos);
+  $('resumo').innerHTML=a.n_praticas?`${a.n_praticas} prática(s), ${a.n_com_nota} com nota. Média geral: ${a.media_geral==null?'—':a.media_geral.toFixed(2)}.`:'Ainda não há práticas. Pratique um áudio e preencha a ficha.';
+  T.sort((x,y)=>(y[1].peso??-9)-(x[1].peso??-9));
+  $('tb').innerHTML=T.map(([k,v])=>`  ${esc(k)}  ${v.n}  ${v.media.toFixed(2)}  ${v.peso==null?'—':(v.peso>0?'+':'')+v.peso.toFixed(2)}  ${esc(v.motivo)}  `).join('');
+  const tipos=['tij.entrada','tij.nucleo','tij.saida','tij.sono','voz','fundo','cat','hora'];const por={};T.forEach(([k,v])=>{const t=tipos.find(x=>k.startsWith(x+'.'));(por[t]=por[t]||[]).push([k,v]);});
+  let s='  você ';
+  Object.keys(por).forEach((t,ti)=>{const r=60+ti*22+(ti>2?10:0),lst=por[t];lst.forEach(([k,v],i)=>{const ang=(i/lst.length)*6.283+ti;const x=300+r*1.9*Math.cos(ang)*0.9,y=210+r*Math.sin(ang)*1.05;
+    const cor=v.peso==null?'#6b6256':(v.peso>=0?'#d9b36c':'#7d8aa5');
+    s+=`   ${esc(k)} N=${v.n}  `;});});
+  $('g').innerHTML=s;
+})();
+
+(async()=>{
+  const R=async()=>{const g=await (await fetch('/api/v2/gep')).json();const c=g.contagens||{};
+    document.getElementById('gepTxt').innerHTML=g.existe?`Arquivo:  ${(g.arquivo||'').replace(/[&<>]/g,'')}  Nós:  ${c.nos??'—'}  · Arestas:  ${c.arestas??'—'}  · Episódios:  ${c.episodios??'—'}  · Validador do contrato:  ${g.valido?'passou':'REPROVADO'} ${(g.erros||[]).length?' '+g.erros.join('; '):''} Origens: estrutura (claude_infraestrutura, não é aprendizado), uso do programa e feedback seu. Nome de pessoa nunca entra.`:'O grafo ainda não foi criado: ele nasce na primeira geração de áudio ou ao sincronizar.';};
+  document.getElementById('gepSinc').onclick=async()=>{const r=await (await fetch('/api/v2/gep/sincronizar',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'})).json();
+    document.getElementById('gepMsg').textContent=r.erro?('Erro: '+r.erro):('Pronto: '+(r.praticas_novas||0)+' prática(s) nova(s) no grafo.');R();};
+  R();
+})();
+   

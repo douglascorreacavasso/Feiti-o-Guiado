@@ -1,0 +1,54 @@
+/* Feitiço Guiado V2 — camada própria por cima da moldura comum. Visual "grimório de âmbar": noite quente, vela, pergaminho.
+   Claude, 16/11/2026. Só vale para as telas desta pasta. */
+:root{--a:#d97706;--a2:#7c3aed;--ouro:#fbbf24;--vela:#fde68a;--perg:#f5e6c8;--tinta:#2a1a08;--fundo1:#120b05;--fundo2:#1c1030;
+ --t-entrada:#60a5fa;--t-aprof:#a78bfa;--t-nucleo:#f59e0b;--t-comando:#fde047;--t-pausa:#94a3b8;--t-saida:#34d399;--t-sono:#818cf8;--t-plano:#fb7185;
+ --ok:#4ade80;--alerta:#fbbf24;--erro:#f87171;--sub:#c9b79c;--borda:rgba(251,191,36,.16);--vidro:rgba(255,236,200,.055)}
+body{background:radial-gradient(900px 600px at 12% 0%,rgba(217,119,6,.32),transparent 62%),radial-gradient(700px 520px at 95% 100%,rgba(124,58,237,.26),transparent 60%),radial-gradient(400px 300px at 60% 40%,rgba(251,191,36,.05),transparent 70%),linear-gradient(160deg,var(--fundo1),var(--fundo2))}
+a{color:inherit;text-decoration:none}
+.serif,h1,h2{font-family:Constantia,'Palatino Linotype',Georgia,serif;font-weight:400}
+.titulo .app{background:linear-gradient(135deg,#f59e0b,#b45309)}
+.titulo b{color:var(--vela);font-weight:600}
+.fita{gap:2px;padding:0 10px}
+.fita .b{padding:7px 9px;font-size:12.5px}
+.fita .b.on{box-shadow:inset 0 -2px 0 var(--ouro);background:rgba(251,191,36,.09)}
+.fita .b:hover{color:#fff}
+.fita .lua{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:12px;color:var(--sub);padding:5px 10px;border:1px solid var(--borda);border-radius:99px}
+.fita .lua i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 40%,#fff7d6,#e7c76c 60%,#7a5d1d);box-shadow:0 0 10px rgba(253,230,138,.6)}
+.vidro{border-color:var(--borda)}
+.painel h3{color:#e6cfa3}
+.btn{background:linear-gradient(135deg,#f59e0b,#b45309);color:#1c0f02;box-shadow:0 4px 14px rgba(217,119,6,.35)}
+.btn.s{color:var(--txt);box-shadow:none}
+.btn.v{background:linear-gradient(135deg,#7c3aed,#5b21b6);color:#fff;box-shadow:0 4px 14px rgba(124,58,237,.35)}
+.btn.p{padding:6px 10px;font-size:12px}
+.btn.perigo{background:rgba(248,113,113,.14);border:1px solid rgba(248,113,113,.45);color:#fecaca;box-shadow:none}
+.pill.ok{border-color:rgba(74,222,128,.45);color:#bbf7d0}.pill.al{border-color:rgba(251,191,36,.5);color:#fde68a}.pill.er{border-color:rgba(248,113,113,.5);color:#fecaca}
+.pill.am{background:rgba(217,119,6,.18);border-color:rgba(217,119,6,.5);color:#fde68a}
+.mini{font-size:11.5px;color:var(--sub);line-height:1.45}
+.lin{display:flex;align-items:center;gap:10px}.esp{flex:1}
+.col{display:flex;flex-direction:column;gap:12px;min-height:0}
+.k{font:600 10.5px 'Segoe UI';letter-spacing:.9px;text-transform:uppercase;color:#bfa57a}
+.num{font:300 30px 'Segoe UI Variable','Segoe UI';color:#fff}.num small{font-size:13px;color:var(--sub)}
+.barra{height:6px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}.barra i{display:block;height:100%;background:linear-gradient(90deg,#f59e0b,#fde047);border-radius:9px}
+.cartao{border:1px solid var(--borda);border-radius:14px;background:rgba(20,10,4,.42);padding:12px 14px}
+.cartao.on{border-color:rgba(251,191,36,.6);box-shadow:0 0 0 1px rgba(251,191,36,.25),0 0 26px rgba(217,119,6,.18)}
+/* tijolos (frases-tijolo) */
+.tij{position:relative;border-radius:10px;padding:9px 11px 9px 14px;background:linear-gradient(180deg,rgba(245,230,200,.09),rgba(245,230,200,.04));border:1px solid rgba(245,230,200,.14);font:13px/1.45 Constantia,Georgia,serif;color:#f3e7d0}
+.tij::before{content:'';position:absolute;left:0;top:6px;bottom:6px;width:4px;border-radius:4px;background:var(--c,#f59e0b)}
+.tij .tt{display:flex;gap:6px;align-items:center;font:600 10px 'Segoe UI';letter-spacing:.7px;text-transform:uppercase;color:var(--c);margin-bottom:4px}
+.tij .tt span:last-child{margin-left:auto;color:var(--sub);font-weight:500;letter-spacing:0;text-transform:none}
+.tij.entrada{--c:var(--t-entrada)}.tij.aprof{--c:var(--t-aprof)}.tij.nucleo{--c:var(--t-nucleo)}.tij.comando{--c:var(--t-comando)}.tij.pausa{--c:var(--t-pausa)}.tij.saida{--c:var(--t-saida)}.tij.sono{--c:var(--t-sono)}.tij.plano{--c:var(--t-plano)}
+.marca{font:600 11px Consolas,monospace;color:#fde68a;background:rgba(251,191,36,.12);border-radius:5px;padding:0 4px}
+.campo-v{font:600 11px Consolas,monospace;color:#fbcfe8;background:rgba(244,114,182,.14);border-radius:5px;padding:0 4px}
+.cmd{color:#fde047;font-style:italic;border-bottom:1px dotted #fde047}
+/* onda e linha do tempo */
+.onda{height:64px;display:flex;align-items:center;gap:2px}.onda i{flex:1;background:linear-gradient(180deg,#fde68a,#d97706);border-radius:2px;opacity:.85}
+.trilho{display:flex;height:30px;border-radius:8px;overflow:hidden;border:1px solid var(--borda)}
+.trilho div{display:grid;place-items:center;font-size:10px;color:#140a02;font-weight:600;white-space:nowrap;overflow:hidden}
+.ajuda{background:rgba(253,230,138,.97);color:#2a1a08}
+.selo{color:#bfa57a}
+input.cx,select.cx,textarea.cx{width:100%;background:rgba(10,5,2,.5);border:1px solid var(--borda);border-radius:9px;padding:8px 10px;color:var(--txt);font:13px 'Segoe UI'}
+.rot{font-size:11.5px;color:var(--sub);margin-bottom:4px;display:block}
+.chk{display:flex;gap:8px;align-items:flex-start;font-size:12.5px;padding:5px 0}
+.chk b.q{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--ouro);flex:none;margin-top:1px;display:grid;place-items:center;font-size:11px;color:var(--ouro)}
+.tg{width:34px;height:19px;border-radius:99px;background:rgba(255,255,255,.14);position:relative;flex:none}.tg::after{content:'';position:absolute;top:2px;left:2px;width:15px;height:15px;border-radius:50%;background:#d6c7ad}
+.tg.on{background:#d97706}.tg.on::after{left:17px;background:#fff}

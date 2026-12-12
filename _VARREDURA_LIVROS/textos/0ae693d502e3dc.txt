@@ -1,0 +1,107 @@
+ 
+    
+ Feitiço Guiado · Montar  
+ 
+.trilho{display:flex;gap:6px;margin:8px 0}
+.trilho div{flex:1;border-radius:8px;padding:8px 10px;background:var(--painel2);border:1px solid var(--linha);font-size:13px;min-height:58px}
+.trilho .e{border-top:4px solid var(--fala)} .trilho .n{border-top:4px solid var(--cmd)} .trilho .s{border-top:4px solid var(--pausa)}
+.lista{max-height:520px;overflow:auto}
+#previa{white-space:pre-wrap;font-family:Georgia,serif;background:var(--painel2);border-radius:8px;padding:12px;max-height:340px;overflow:auto;color:var(--texto)}
+   
+  
+ 
+  
+   Montar feitiço 
+   Todo ritual é  entrada → núcleo → saída . Escolha uma opção de cada coluna, preencha o alvo, a frase e a imagem, e confira o resultado. Nada é gerado aqui: o texto vai para "Revisar e gerar". 
+    
+   
+    Sugerir pelo grafo 
+      áudio de sono (saída de dormir) 
+     
+   
+  
+  
+    1 · Entrada    
+    2 · Núcleo (técnica) 
+    
+      
+    3 · Saída    
+  
+  
+    Preencher as marcas do núcleo 
+    Pronto para usar (intenção da biblioteca)   — escrever do meu jeito —  
+    «ALVO» — o que você quer  
+    «FRASE» — frase de poder  
+    «IMAGEM» — a cena   
+     Sigilo ou gráfico (opcional)   nenhum escolhido 
+      Escolher nas Mesas  tirar   
+    Título  
+    Categoria   
+    
+     Montar e conferir 
+     Guardar rascunho 
+     Abrir rascunho 
+    
+    Trocar uma escolha ou o alvo e montar de novo é imediato: nada é regerado em áudio. 
+   
+    Resultado     
+     Enviar para Revisar e gerar   
+  
+ 
+  
+ 
+const $=id=>document.getElementById(id);
+let TJ=null, escolha={entrada:null,nucleo:null,saida:null}, ultimo=null;
+const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;',' ':'&gt;'}[c]));
+async function get(u){return (await fetch(u)).json();}
+async function post(u,b){return (await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)})).json();}
+function min(s){return (s/60).toFixed(1)+' min';}
+function trilho(){
+  const e=TJ.entradas.find(x=>x.id===escolha.entrada), n=TJ.nucleos.find(x=>x.id===escolha.nucleo), s=[...TJ.saidas,...TJ.sono].find(x=>x.id===escolha.saida);
+  $('trilho').innerHTML=`  Entrada  ${e?min(e.duracao_s)+' · '+e.id:'—'}   Núcleo  ${n?esc(n.tecnica).slice(0,60)+' · '+min(n.duracao_s):'—'}   Saída  ${s?min(s.duracao_s)+' · '+s.id:'—'} `;
+}
+function selo(x){return x.peso!=null?` · peso ${x.peso>0?'+':''}${x.peso.toFixed(2)} (N=${x.n})`:(x.n?` · N=${x.n}, sem tendência ainda`:'');}
+function desenhar(){
+  const card=(x,tipo)=>`  ${x.id}   ${min(x.duracao_s)}${selo(x)}  ${esc(x.texto.slice(0,260))}  Usar  `;
+  $('entradas').innerHTML=TJ.entradas.map(x=>card(x,'entrada')).join('');
+  const sono=$('sono').checked;
+  $('saidas').innerHTML=(sono?TJ.sono:TJ.saidas).map(x=>card(x,'saida')).join('');
+  const q=$('busca').value.toLowerCase();
+  $('nucleos').innerHTML=TJ.nucleos.filter(n=>!q||(n.tecnica+n.fonte).toLowerCase().includes(q)).map(n=>`  ${esc(n.tecnica)}  ${esc(n.grupo)} · ${min(n.duracao_s)}${selo({peso:n.peso,n:n.n_praticas})}  ${esc(n.fonte).slice(0,110)}  Usar  `).join('');
+  document.querySelectorAll('.item .btn').forEach(b=>b.onclick=()=>{const it=b.closest('.item');escolha[it.dataset.t]=it.dataset.id;if(it.dataset.t==='nucleo')carregarIntencoes();desenhar();trilho();});
+  trilho();
+}
+function carregarIntencoes(){
+  const n=TJ.nucleos.find(x=>x.id===escolha.nucleo);
+  $('intencao').innerHTML=' — escrever do meu jeito — '+(n?n.intencoes.map((i,k)=>` ${esc(i.titulo)} (${esc(i.categoria)}) `).join(''):'');
+}
+$('intencao').onchange=()=>{const n=TJ.nucleos.find(x=>x.id===escolha.nucleo);const i=n&&n.intencoes[+$('intencao').value];if(!i)return;
+  $('alvo').value=i.alvo||'';$('frase').value=i.frase||'';$('imagem').value=i.imagem||'';$('titulo').value=i.titulo||'';if(i.categoria)$('categoria').value=i.categoria;};
+$('sono').onchange=()=>{escolha.saida=null;desenhar();};
+$('busca').oninput=desenhar;
+$('sugerir').onclick=async()=>{
+  const r=await get('/api/v2/sugerir?sono='+($('sono').checked?1:0));
+  escolha.entrada=r.entrada.id;escolha.saida=r.saida.id;
+  $('motivo').textContent='Entrada: '+r.entrada.motivo+' | Saída: '+r.saida.motivo;desenhar();
+};
+$('montar').onclick=async()=>{
+  if(!escolha.nucleo){$('conf').innerHTML=' Escolha um núcleo. ';return;}
+  const r=await post('/api/v2/montar',{entrada:escolha.entrada,nucleo:escolha.nucleo,saida:escolha.saida,alvo:$('alvo').value,frase:$('frase').value,imagem:$('imagem').value});
+  if(r.erro){$('conf').innerHTML=` ${esc(r.erro)} `;return;}
+  ultimo=r;$('previa').textContent=r.texto;
+  $('conf').innerHTML=r.bloqueios.length?r.bloqueios.map(b=>`  BLOQUEIA · ${b.codigo} · linha ${b.linha} ${esc(b.mensagem)} `).join(''):` Sem bloqueios · ${min(r.resumo.duracao_estimada_s)} estimados · fonte: ${esc(r.fonte).slice(0,90)} `;
+  $('enviar').disabled=false;
+};
+$('enviar').onclick=()=>{sessionStorage.setItem('feitico_montar',JSON.stringify({texto:ultimo.texto,titulo:$('titulo').value,categoria:$('categoria').value,tecnica:ultimo.tecnica}));location.href='/revisar';};
+$('rascunho').onclick=()=>{localStorage.setItem('feitico_rascunho',JSON.stringify({escolha,alvo:$('alvo').value,frase:$('frase').value,imagem:$('imagem').value,titulo:$('titulo').value}));$('motivo').textContent='Rascunho guardado neste computador.';};
+$('abrirR').onclick=()=>{const r=JSON.parse(localStorage.getItem('feitico_rascunho')||'null');if(!r){$('motivo').textContent='Não há rascunho.';return;}
+  escolha=r.escolha;$('alvo').value=r.alvo;$('frase').value=r.frase;$('imagem').value=r.imagem;$('titulo').value=r.titulo;carregarIntencoes();desenhar();};
+(async()=>{TJ=await get('/api/v2/tijolos');const e=await get('/api/v2/estado');$('selo').textContent=e.selo;
+  $('categoria').innerHTML=e.categorias.map(c=>` ${esc(c)} `).join('');desenhar();
+  const q=new URLSearchParams(location.search);if(q.get('demo')){escolha.entrada='tij.entrada.07';escolha.nucleo=TJ.nucleos[0].id;escolha.saida='tij.saida.05';carregarIntencoes();$('intencao').value='0';$('intencao').onchange();desenhar();await $('montar').onclick();}
+})();
+/* feitico_anexo (06/12/2026): o desenho escolhido nas Mesas vai junto com o feitiço */
+function anexoAtual(){try{return JSON.parse(sessionStorage.getItem('feitico_anexo')||'null');}catch(e){return null;}}
+function mostrarAnexo(){const a=anexoAtual();$('anexoNome').textContent=a?a.nome:'nenhum escolhido';}
+$('anexoTirar').onclick=()=>{sessionStorage.removeItem('feitico_anexo');mostrarAnexo();};mostrarAnexo();
+   

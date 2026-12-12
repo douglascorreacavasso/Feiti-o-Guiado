@@ -1,0 +1,702 @@
+Revista Brasileira de Ensino de F´ısica, v. 29, n. 4, p. 527-533, (2007)
+www.sbﬁsica.org.br
+A entropia de Hawking para buracos negros: um exerc´ıcio de an´alise
+dimensional a partir de um texto de divulga¸c˜ao
+(Hawking’s entropy calculation for black holes: an exercise of dimensional analysis from a divulgation text)
+Jenner Barretto Bastos Filho1 e Roberto Moreira Xavier de Ara´ujo2
+1Instituto de F´ısica, Universidade Federal de Alagoas, Campus da Cidade Universit´aria, Macei´o, AL, Brasil
+2Centro Brasileiro de Pesquisas F´ısicas, Rio de Janeiro, RJ, Brasil
+Recebido em 12/7/2007; Aceito em 21/8/2007
+A express˜ao matem´atica da entropia de um fenˆomeno que seja, a um s´o tempo, quˆantico, relativ´ıstico e
+gravitacional deve conter explicitamente a constante de Planck ℏ, a velocidade da luz no v´acuo c e a constante
+da gravita¸c˜ao universal de Newton G. Al´em disso, a entropia enquanto conceito termodinˆamico e estat´ıstico
+tamb´em deve conter explicitamente a constante de Boltzmann k. Partindo dessas id´eias diretrizes obtemos a
+f´ormula da entropia de Hawking para buracos negros em N dimens˜oes, lan¸cando m˜ao: (i) dos m´etodos da an´alise
+dimensional; (ii) da conex˜ao entre entropia e informa¸c˜ao; e, (iii) do princ´ıpio hologr´aﬁco.
+Palavras-chave: entropia de Hawking, an´alise dimensional, buracos negros.
+The mathematical expression of the entropy valid for a quantum, relativistic and gravitational phenomenon
+must explicitly contain the Planck constant ℏ, the velocity of light in vacuum c and Newton gravitational con-
+stant G. Besides this the entropy, as a thermodynamics and statistical concept, must also explicitly contain
+Boltzmann constant k. Starting from these ideas we are able to calculate Hawking’s entropy valid for black holes
+in N dimensions. In order to calculate Hawking’s entropy we use the following ingredients: (i) the methods of
+dimensional analysis; (ii) the connection between entropy and information; and (iii) the holographic principle.
+Keywords: Hawking’s entropy, dimensional analysis, black holes.
+1. Introdu¸c˜ao
+A despeito das lacunas, incompletezas e indecidibilida-
+des, que s˜ao caracter´ısticas inerentes `a essencial ines-
+gotabilidade do conhecimento, h´a nas ciˆencias f´ısicas
+conquistas cognitivas s´olidas cuja profundidade e cuja
+abrangˆencia n˜ao parecem pertencer ao mundo da efe-
+meridade e dos modismos.
+Inscrevem-se neste contexto f´ormulas como as rela-
+¸c˜oes de Planck-Einstein E = hν e de Broglie p = h/λ,
+onde h ´e a constante de Planck, que s˜ao elementos ba-
+silares de toda a mecˆanica quˆantica, e a rela¸c˜ao massa-
+energia de Einstein E = Mc2, onde c ´e a velocidade
+da luz no v´acuo, que constitui um dos resultados mais
+importantes da teoria da relatividade.
+Freeman Dyson [1] argumenta que a f´ormula de
+Hawking [2] expressando a rela¸c˜ao entre a entropia e a
+´area do buraco negro constitui-se numa dessas f´ormulas
+cujo estatuto, enquanto car´ater fundamental ´e com-
+par´avel aos estatutos das conquistas que j´a foram incor-
+poradas como patrimˆonios s´olidos das ciˆencias f´ısicas.
+Dir´ıamos que um outro exemplo que pode ser aduzido
+como pertencente ao estatuto de conquista fundamental
+do conhecimento humano na esfera da realidade f´ısica
+´e o n´umero de Avogadro no contexto da realidade mo-
+lecular.
+O nosso objetivo aqui ´e o de escrever a f´ormula
+da entropia de Hawking, v´alida para os buracos ne-
+gros, como um exerc´ıcio de an´alise dimensional a partir
+de um texto de divulga¸c˜ao do pr´oprio Hawking. Para
+tal, lan¸caremos m˜ao: (i) dos m´etodos gerais da an´alise
+dimensional; (ii) da conex˜ao conceitual entre entro-
+pia e informa¸c˜ao; e, (iii) do princ´ıpio hologr´aﬁco. Os
+m´etodos da an´alise dimensional nos permitem tamb´em
+estender o resultado para o caso de um espa¸co de N
+dimens˜oes.
+Este trabalho constitui uma consider´avel
+amplia¸c˜ao de uma breve comunica¸c˜ao sobre o tema [2].
+Vejamos agora duas cita¸c˜oes de Hawking que s˜ao
+excertos de um de seus famosos livros de divulga¸c˜ao:
+A entropia ´e uma medida do n´umero de
+estados internos (maneiras de se conﬁgu-
+rar por dentro) que o buraco negro poderia
+ter sem parecer diferente para um obser-
+1E-mail: jenner@ﬁs.ufal.br.
+Copyright by the Sociedade Brasileira de F´ısica. Printed in Brazil.
+
+528
+Bastos Filho et al.
+vador externo, que pode apenas observar
+sua massa, rota¸c˜ao e carga. Essa entropia
+do buraco negro ´e dada por uma f´ormula
+muito simples que descobri em 1974.
+Ela
+iguala a ´area do horizonte do buraco negro:
+h´a um bit de informa¸c˜ao sobre o estado in-
+terno do buraco negro para cada unidade
+fundamental de ´area de superf´ıcie do ho-
+rizonte.
+Isso mostra que h´a uma rela¸c˜ao
+profunda entre gravidade quˆantica e a ter-
+modinˆamica, a ciˆencia do calor (que inclui
+o estudo da entropia). Indica tamb´em que
+a gravidade quˆantica pode exibir o que se
+denomina holograﬁa [3, p. 63-64].
+A percep¸c˜ao de que a ´area de superf´ıcie
+do horizonte em volta do buraco negro
+mede a entropia do buraco negro levou
+algumas pessoas a defender que a entro-
+pia m´axima de qualquer regi˜ao fechada do
+espa¸co nunca pode exceder um quarto da
+´area da superf´ıcie que a circunscreve. Como
+a entropia n˜ao passa de uma medida das in-
+forma¸c˜oes totais contidas em um sistema,
+isso indica que as informa¸c˜oes associadas
+a todos os fenˆomenos no mundo tridimen-
+sional podem ser armazenadas em seu con-
+torno bidimensional, como uma imagem ho-
+logr´aﬁca. Em certo sentido, o mundo seria
+bidimensional [3, p. 64].
+Nesse livro, Hawking apresenta a sua famosa f´or-
+mula para a entropia do buraco negro [3, p. 63].
+S = Akc3
+4ℏG ,
+onde A ´e a ´area de horizonte de eventos do buraco ne-
+gro, ℏ= h/2π, k ´e a constante de Boltzmann e G ´e a
+constante gravitacional de Newton.
+Ora, seguindo a linha de racioc´ınio de Dyson, a cons-
+tante de Planck presente na rela¸c˜ao de Planck-Einstein
+pode ser interpretada como a taxa com a qual ener-
+gia e freq¨uˆencia se intercambiam. De acordo com tal
+racioc´ınio, o quadrado da velocidade da luz no v´acuo
+equivale `a taxa com a qual energia e massa se inter-
+cambiam; por extens˜ao, a constante de Hawking seria
+interpretada como a taxa com que entropia e ´area do
+horizonte de eventos do buraco negro se intercambiam,
+ou seja, esta estupenda e colossal taxa de produ¸c˜ao de
+entropia (medida em calorias por grau Kelvin) por cada
+unidade de cent´ımetro quadrado de ´area.
+Dyson escreveu o seguinte:
+Tudo o que podemos aﬁrmar com cer-
+teza ´e que a equa¸c˜ao de Hawking ´e uma
+pista para o enigma dos buracos negros.
+De algum modo, podemos estar certos, essa
+equa¸c˜ao ir´a emergir como o aspecto cen-
+tral da teoria n˜ao nascida que ir´a unir a
+gravita¸c˜ao, a mecˆanica quˆantica e a termo-
+dinˆamica [1, p. 32].
+2.
+Obten¸c˜ao da f´ormula de Hawking
+Queremos escrever um valor caracter´ıstico para a entro-
+pia S de um sistema f´ısico que seja, a um s´o tempo,
+quˆantico, relativ´ıstico, gravitacional e, evidentemente,
+estat´ıstico e termodinˆamico uma vez que a entropia
+[4] ´e uma grandeza f´ısica tanto termodinˆamica quanto
+estat´ıstica.
+Sendo ℏum parˆametro caracter´ıstico fundamen-
+tal dos sistemas quˆanticos, c um parˆametro carac-
+ter´ıstico fundamental dos sistemas relativ´ısticos, G um
+parˆametro caracter´ıstico fundamental dos fenˆomenos
+exibindo intera¸c˜oes gravitacionais, e k um parˆametro
+caracter´ıstico fundamental dos fenˆomenos tratados pela
+f´ısica estat´ıstica, ent˜ao a express˜ao de nossa entropia
+S representativa e t´ıpica desses sistemas f´ısicos exibir´a
+uma forma tal que contenha explicitamente todas essas
+quatro constantes, o que simbolicamente representamos
+por
+S = S(ℏ, c, G, k).
+(1)
+Tendo em vista que S e k s˜ao grandezas que
+tˆem,
+ambas,
+a mesma dimens˜ao f´ısica de Ener-
+gia/Temperatura e que as outras trˆes constantes, ℏc, e
+G s˜ao expressas em fun¸c˜ao das unidades fundamentais
+de comprimento L, de tempo T e de massa M, ent˜ao
+a ´unica maneira de eliminar a temperatura na f´ormula
+pesquisada ´e assumir a rela¸c˜ao de “proporcionalidade”
+direta entre S e k, ou dito mais apropriadamente, a
+f´ormula que estamos pesquisando conter´a, necessaria-
+mente, a constante de Boltzmann elevada `a potˆencia
+um, ou seja
+S
+∼
+k.
+(2)
+Combinando a Eq. (1) com a Eq. (2) teremos
+µS
+k
+¶
+= f(ℏ, c, G).
+(3)
+Na Eq. (3), obviamente, ambos os membros s˜ao adi-
+mensionais e f ´e uma f´ormula na qual comparecem ℏ,
+c, e G. Se procurarmos uma f´ormula tal que,
+Grandeza adimensional = f(ℏ, c, G) = ℏp c q G u, (4)
+na qual os expoentes p, q e u devem ser procurados e,
+ℏ, c, e G tˆem dimens˜oes f´ısicas, respectivamente
+ℏ= M L2 T −1;
+c = L T −1;
+G = M −1L3 T −2, (5)
+
+A entropia de Hawking para buracos negros
+529
+ent˜ao chegaremos `a conclus˜ao que tal procedimento nos
+leva a um resultado trivial e completamente sem inte-
+resse, como veremos a seguir. Ao combinar as Eqs. (4)
+e (5) teremos
+Grandeza adimensional =
+(ML2T −1)p(LT −1)q(M −1L3T −2)u.
+(6)
+Tendo em vista que
+Adimensional = L0T 0M 0,
+(7)
+e igualando a Eq.
+(6) `a Eq.
+(7), o que ´e o mesmo
+que igualar os correspondentes expoentes das bases em
+ambos os membros da express˜ao resultante, ent˜ao for-
+mamos o seguinte sistema de trˆes equa¸c˜oes lineares e
+trˆes inc´ognitas
+
+
+
+0 = 2p + q + 3u
+0 = −p −q −2u
+0 = p −u,
+(8)
+cuja solu¸c˜ao trivial p = q = u = 0 de nada nos adi-
+antaria, pois n˜ao exibiria explicitamente as constantes
+fundamentais ℏ, c, e G, pois ℏ0 = c0 = G0 = 1.
+No entanto, se pressupusermos as Eqs. (1) e (2) e,
+al´em disso, supusermos, ao inv´es da Eq. (3) que como
+vimos leva a um resultado trivial e completamente des-
+titu´ıdo de interesse, uma rela¸c˜ao ansatz do tipo
+µS
+k
+¶
+L−x = f(ℏ, c, G) = ℏy cz Gw,
+(9)
+ent˜ao obteremos, ao usar a Eq.(5) na Eq.
+(9) e efe-
+tuar os procedimentos usuais da an´alise dimensional, a
+express˜ao
+T 0M 0L−x = (ML2T −1)y(LT −1)z(M −1L3T −2)w.
+(10)
+Comparando membro a membro os correspondentes
+expoentes de cada uma das bases, obteremos o seguinte
+sistema de trˆes equa¸c˜oes e quatro inc´ognitas,
+
+
+
+0
+=
+−y −z −2w
+0
+=
+y −w
+−x
+=
+2y + z + 3w,
+que nos permite construir uma rela¸c˜ao de recorrˆencia
+que gera uma fam´ılia inﬁnita de f´ormulas, todas elas,
+em princ´ıpio, aceit´aveis e compat´ıveis com as Eqs. (1),
+(2) e (9). O sistema leva a
+{y = w;
+z = −3w;
+x = −2w}.
+(11)
+A partir da Eq. (11), conclu´ımos que se x = n, obte-
+remos, y = -n/2 ; z = 3n/2 ; w = -n/2, logo a fam´ılia
+de f´ormulas aceit´avel e compat´ıvel com as Eqs. (1), (2)
+e (9) ser´a dada por
+S = LnkΛn/2,
+(12)
+onde
+Λ = c3
+ℏG.
+(13)
+Se x = 2, ent˜ao y = -1; z = 3 e w= -1.
+Neste caso, ent˜ao, a Eq. (9) (ou equivalentemente a
+Eq. (12) com a deﬁni¸c˜ao da Eq. (13)) nos fornecer´a
+S = L2 k c3
+ℏG
+.
+(14)
+A f´ormula acima, a menos de um fator adimensio-
+nal que a an´alise dimensional n˜ao pode explicitar, j´a ´e
+a f´ormula de Hawking para a entropia do buraco ne-
+gro. Voltaremos um pouco mais adiante a este assunto
+onde `a luz do conceito de entropia de informa¸c˜ao e do
+princ´ıpio hologr´aﬁco identiﬁcaremos, - dentre a fam´ılia
+de inﬁnitas f´ormulas poss´ıveis - qual deve ser a f´ormula
+mais aceit´avel.
+Mas a fam´ılia de f´ormulas (12), com a deﬁni¸c˜ao (13),
+compat´ıvel com as Eqs. (1), (2) e (9), n˜ao se constitui
+na ´unica fam´ılia em acordo com a an´alise dimensional.
+Do ponto de vista estrito da an´alise dimensional e
+em completa analogia com a Eq. (9), nada nos impede
+de estudar outro ansatz como
+µS
+k
+¶
+T −a = g(ℏ, c, G) = ℏr cs Gv.
+(15)
+Mutatis mutandis ao que foi realizado para a Eq. (9)
+obtemos mais uma fam´ılia de inﬁnitas f´ormulas, desta
+vez em compatibilidade com as Eqs. (1), (2) e (15),
+fam´ılia essa que ´e expressa por
+S = T n k Γn/2,
+(16)
+onde
+Γ = c5
+ℏG.
+(17)
+Se, al´em disso, propusermos mais um terceiro ansatz
+compat´ıvel com as Eqs. (1) e (2) e dado por
+µS
+k
+¶
+M −b = j(ℏ, c, G) = ℏt cm Gp,
+(18)
+e novamente, mutatis mutandis, obteremos
+S = M n k Ωn/2,
+(19)
+onde
+Ω= G
+ℏc.
+(20)
+Faz-se mister aﬁrmar que, do ponto de vista estrito
+da an´alise dimensional, todas as trˆes fam´ılias de inﬁni-
+tas f´ormulas, respectivamente as Eqs. (12), (16) e (19),
+s˜ao v´alidas para quaisquer valores de n pertencentes ao
+campo real R ou at´e mesmo para quaisquer valores de
+n pertencentes ao campo complexo C, onde n = α +
+βi, e α e β s˜ao n´umeros pertencentes ao campo R dos
+reais e i = (-1)1/2.
+A demonstra¸c˜ao disso ´e simples e direta. Para tal,
+basta que sigamos os seguintes passos: (a) passemos a
+
+530
+Bastos Filho et al.
+constante de Boltzmann k para o denominador do pri-
+meiro membro de cada uma das f´ormulas (12), (16) e
+(19) e; (b) veriﬁquemos que ambos os membros das cor-
+respondentes express˜oes resultantes s˜ao adimensionais
+para quaisquer que sejam os valores de n independen-
+temente se pertencem ao campo dos n´umeros reais ou
+ao campo dos n´umeros complexos.
+Al´em das fam´ılias de inﬁnitas f´ormulas respectiva-
+mente (12), (16) e (19), todas elas compat´ıveis com os
+pressupostos (1) e (2), nada nos impede de estudar a
+validade, ou n˜ao, de outro ansatz contendo outras com-
+bina¸c˜oes poss´ıveis. No entanto, essas trˆes fam´ılias de
+inﬁnitas f´ormulas poss´ıveis, respectivamente (12), (16)
+e (19), j´a s˜ao suﬁcientes para os nossos prop´ositos aqui.
+`A luz dos textos de Hawking exibidos acima e do
+exposto sobre a an´alise dimensional ´e mais do que na-
+tural interpretarmos que apenas um dentre os trˆes con-
+juntos, cada um deles de inﬁnitas f´ormulas, seja com-
+pat´ıvel com a associa¸c˜ao do conceito de entropia ao
+de informa¸c˜ao mediada pelo princ´ıpio hologr´aﬁco. Se-
+gundo este ´ultimo princ´ıpio, os pontos da superf´ıcie de
+um corpo tridimensional podem ser mapeados - como o
+resultado de uma interferˆencia - e gravados em c´elulas
+de uma superf´ıcie bidimensional.
+Ora, nem o conjunto da Eq. (16) nem o conjunto
+da Eq. (19) s˜ao boas escolhas para este mapeamento.
+Isso porque nem tempo nem massa constituem-se em
+conceitos adequados para a aplica¸c˜ao do princ´ıpio ho-
+logr´aﬁco.
+Tendo em vista isto, o conjunto da Eq. (12) ´e o mais
+adequado. Como se trata de um mapeamento numa su-
+perf´ıcie hologr´aﬁca bidimensional a escolha
+n = 2,
+(21)
+parece-nos ser a mais adequada e conveniente. Assim
+discriminamos a f´ormula (14) dentre a inﬁnidade de
+f´ormulas poss´ıveis ensejadas pela rela¸c˜ao de recorrˆencia
+(12).
+Agora, para que o conjunto de pontos de uma su-
+perf´ıcie disposta em um espa¸co tridimensional seja a ex-
+press˜ao de uma entropia de informa¸c˜ao mapeada numa
+superf´ıcie bidimensional plana, ´e conveniente evocar o
+exemplo da superf´ıcie de uma esfera de ´area A,
+Aesfera = 4πR2,
+(22)
+onde R ´e o raio da esfera.
+A ´area de um c´ırculo m´aximo da esfera (que ´e a ´area
+do disco vis´ıvel da esfera) ´e dada por
+Ac´ırculo m´aximo da esfera = πR2
+(23)
+A raz˜ao entre as Eqs. (23) e (22) ´e a raz˜ao entre
+a ´area do mapeamento e a ´area mapeada; esta raz˜ao ´e
+igual a 1/4.
+´Area do c´ırculo m´aximo da esfera
+´Area da superf´ıcie esf´erica
+= 1
+4.
+(24)
+Este ´e o fator adimensional que deve aparecer expli-
+citamente na f´ormula. Evidentemente, ele ´e ad hoc em
+rela¸c˜ao aos m´etodos da an´alise dimensional, mas ele
+parece ser um fator natural a comparecer na f´ormula
+se interviermos na nossa an´alise o conceito de entropia
+associado `a informa¸c˜ao (n˜ao subjetiva) e o princ´ıpio
+hologr´aﬁco. Em outras palavras, ao associarmos o con-
+ceito de entropia ao de informa¸c˜ao e os relacionarmos
+ao princ´ıpio hologr´aﬁco, a f´ormula da entropia sem o
+fator 1/4 constitui uma redundˆancia, ou seja, apareceria
+o qu´adruplo da informa¸c˜ao devida.
+A f´ormula resultante, a mais aceit´avel e compat´ıvel
+com as Eqs. (1), (2) e com o conceito de entropia de
+informa¸c˜ao e com o princ´ıpio hologr´aﬁco ´e, portanto,
+S = 1
+4
+L2kc3
+ℏG .
+(25)
+Para
+A = L2
+(26)
+torna-se idˆentica `a f´ormula de Hawking,
+SHawking = 1
+4
+Akc3
+ℏG .
+(27)
+Fa¸camos agora uma avalia¸c˜ao em termos de ordem
+de grandeza. Tomemos os seguintes valores correspon-
+dentes `as grandezas f´ısicas fundamentais aqui referidas:
+ℏ= 1, 05 × 10−34 J.s; k = 1, 38 × 10−23 J/grau Kelvin;
+G = 6, 67 × 10−11 N.m2/kg2 e c = 3 × 108 m/s.
+Se escrevermos a f´ormula (27) na forma
+SHawking = CHawkingA,
+(28)
+ent˜ao
+CHawking = 1
+4
+kc3
+ℏG .
+(29)
+Tendo em vista os valores num´ericos acima, ﬁcamos
+com
+CHawking
+≈
+4, 4 × 1045 J/(grau Kelvin × m2)
+=
+4, 4 × 1041 J/(grau Kelvin × cm2).
+Tendo em vista que 1 cal = 4,18 J, ent˜ao podemos
+escrever alternativamente,
+CHawking ≈1041cal/(grau Kelvin × cm2).
+A constante de Hawking acima representa uma
+produ¸c˜ao de entropia por cent´ımetro quadrado real-
+mente espantosa e superior, em muitas ordens de gran-
+deza, aos valores t´ıpicos para sistemas f´ısicos mais habi-
+tuais. Isso revela que a pr´opria associa¸c˜ao de grandezas
+f´ısicas envolvendo as constantes k, ℏ, c e G implica es-
+ses valores colossais.
+A associa¸c˜ao dessas constantes
+expressa um fenˆomeno f´ısico que recebe o nome de bu-
+raco negro.
+
+A entropia de Hawking para buracos negros
+531
+3.
+Cr´ıtica ao procedimento acima
+Aduzir´ıamos o seguinte coment´ario cr´ıtico aos nossos
+procedimentos. Perguntar´ıamos a prop´osito:
+Ora, se os m´etodos da an´alise dimensio-
+nal n˜ao s˜ao capazes de explicitar a cons-
+tante adimensional que aparece na f´ormula
+da entropia, ent˜ao que sentido faria procu-
+rar justiﬁcar o fator 1/4, uma vez que a cons-
+tante adimensional advinda de um m´etodo
+te´orico mais rigoroso e informativo pode nos
+fornecer um valor maior ou menor que 1/4?
+A cr´ıtica ´e, de fato, pertinente, pois pressupuse-
+mos que essa constante adimensional seja da ordem de
+grandeza muito pr´oxima da unidade, mas, de fato, esse
+pressuposto pode n˜ao se veriﬁcar e, conseq¨uentemente,
+a nossa avalia¸c˜ao da entropia pode variar de algumas
+poucas ordens de grandeza. Contudo, n˜ao ´e irrelevante
+o exerc´ıcio de an´alise dimensional pois, para qualquer
+valor num´erico a conex˜ao entre os conceitos de entro-
+pia, informa¸c˜ao e o princ´ıpio hologr´aﬁco nos instrui, ao
+seguirmos os argumentos de Hawking, que o fator multi-
+plicativo 1/4 deve aparecer para eliminar a redundˆancia,
+pois o valor calculado foi correspondente a um valor
+qu´adruplo daquele devido.
+4.
+C´alculo da entropia de Hawking para
+um espa¸co N-dimensional
+Nesta se¸c˜ao, nos inspiramos no princ´ıpio heur´ıstico de
+Gaston Bachelard [5] que justiﬁca a sua epistemologia
+da complexidade no confronto com a epistemologia car-
+tesiana da simplicidade: o simples ´e muito melhor com-
+preendido atrav´es do complexo. Isso ilustra bem mais
+as rela¸c˜oes sobre o pr´oprio simples2 (ver discuss˜ao na
+Ref. [6]).
+Podemos generalizar o c´alculo acima para um
+espa¸co N-dimensional (ver os m´etodos utilizados em en-
+saios anteriores [7, 8]). Aqui, nos ateremos ao n´umero
+real N positivo, se bem que do ponto estrito da an´alise
+dimensional o procedimento tamb´em ´e v´alido para um
+n´umero complexo N.
+Como a constante de Planck ℏe a velocidade da luz c
+n˜ao dependem de lei de for¸ca, ent˜ao as suas respectivas
+dimensionalidades f´ısicas s˜ao as mesmas independente-
+mente de dimensionalidade do espa¸co. No entanto, tal
+n˜ao se d´a para a constante G que depende de lei de
+for¸ca. Para um espa¸co N-dimensional a lei de for¸ca3
+em fun¸c˜ao do afastamento d de uma massa pontual ´e
+dada por F
+∼d−N+1 o que acarreta que G depende
+explicitamente de N e o valor contido na f´ormula (5)
+tem que ser alterado. Neste caso as dimensionalidades
+de ℏ, c e G ser˜ao, respectivamente,
+ℏ= M L2 T −1; c = L T −1; G(N) = M −1LN T −2.
+(30)
+Evidentemente, quando N = 3, teremos a situa¸c˜ao
+do espa¸co tridimensional G(3) que na nota¸c˜ao das
+se¸c˜oes precedentes equivale a G ≡G(3).
+Faz-se mister dizer que a constante k, que ´e uma
+constante termodinˆamica, tamb´em mant´em a sua di-
+mensionalidade f´ısica independentemente de dimensio-
+nalidade do espa¸co. Evidentemente, as Eqs. (1) e (2)
+continuam a valer.
+Adotando um procedimento, inteiramente an´alogo
+ao realizado at´e ent˜ao, tipo mutatis mutandis, as ex-
+press˜oes anteriores, respectivamente, (9) correspon-
+dente ao primeiro ansatz, (15) correspondente ao se-
+gundo ansatz e (18) correspondente ao terceiro ansatz
+dar˜ao lugar `as express˜oes, respectivamente,
+µS
+k
+¶
+L−n = f(ℏ, c, G(N)) = ℏy cz[G(N)]w
+(31)
+µS
+k
+¶
+T −n = g(ℏ, c, G(N)) = ℏr cs[G(N)]v
+(32)
+µS
+k
+¶
+M −n = j(ℏ, c, G(N)) = ℏt cm[G(N)]p,
+(33)
+onde n, y, z, w, r, s, v, t, m e p s˜ao expoentes que
+dever˜ao ser calculados.
+A partir da express˜ao (31) podemos escrever
+T 0M 0L−n = (ML2T −1)y(LT −1)z(M −1LNT −2)w.
+(34)
+Comparando membro a membro os expoentes das
+bases correspondentes, obtemos o seguinte sistema de 3
+equa¸c˜oes e 4 inc´ognitas
+
+
+
+−y −z −2w = 0
+y −w = 0
+2y + z + Nw = −n,
+cuja solu¸c˜ao requer as rela¸c˜oes de recorrˆencia
+y = w; z = −3w; n = −(N −1)w,
+ou explicitando de forma exatamente equivalente,
+y =
+−n
+(N −1);
+z =
+3n
+(N −1);
+w =
+−n
+(N −1),
+que substitu´ıdos na Eq. (31) nos fornecem
+S = Ln k(Λ(N))n/(N−1),
+(35)
+2Bachelard se refere ao exemplo do ´atomo de hidrogˆenio que ´e o mais simples. Ele assevera que a compreens˜ao do ´atomo de hi-
+drogˆenio, que ´e o ´atomo mais simples, ´e tanto maior quando estudamos os ´atomos complexos. Em outras palavras, o estudo do complexo
+ilumina rela¸c˜oes sobre o simples que n˜ao seriam vistas se nos ativ´essemos apenas ao simples.
+3Poder-se-ia aduzir que este argumento ´e restrito ao contexto newtoniano e deste modo n˜ao se justiﬁcaria do ponto de vista do c´alculo
+de uma grandeza relativista como a entropia de Hawking para o buraco negro. No entanto, do ponto de vista da an´alise dimensional, o
+argumento ´e igualmente v´alido quer se trate do contexto newtoniano, quer se trate do contexto relativista.
+
+532
+Bastos Filho et al.
+onde
+Λ(N) =
+c3
+ℏG(N).
+(36)
+Reparemos que para N = 3 (espa¸co tridimensional)
+as f´ormulas, respectivamente (35) e (36) dar˜ao lugar
+`as f´ormulas, respectivamente, (12) e (13), pois, como
+vimos o nosso G(3) desta se¸c˜ao ´e exatamente igual ao
+G das se¸c˜oes anteriores. No caso em que os conceitos
+de entropia e de informa¸c˜ao estejam conectados com
+o princ´ıpio hologr´aﬁco, teremos as escolhas: N = 3,
+correspondente ao espa¸co tridimensional, e n = 2 cor-
+respondente `a proje¸c˜ao hologr´aﬁca.
+Por uma quest˜ao de completeza, o leitor poder´a
+muito facilmente veriﬁcar que para o segundo ansatz,
+dado pela Eq. (32), teremos, mutatis mutandis, as ex-
+press˜oes correspondentes
+S = T nk[Γ(N)]n/N−1
+(37)
+Γ(N) =
+cN+2
+ℏG(N).
+(38)
+Como podemos veriﬁcar, as express˜oes (37) e (38),
+respectivamente, d˜ao vaz˜ao `as express˜oes (16) e (17),
+respectivamente, para N = 3.
+Relativamente
+ao
+terceiro
+ansatz,
+dado
+pela
+Eq. (33), teremos, mutatis mutandis, as express˜oes cor-
+respondentes
+S = M nk[Ω(N)]n/N−1
+(39)
+Ω(N) = G(N)cN−4
+ℏN−2
+.
+(40)
+Como podemos facilmente veriﬁcar, as express˜oes
+(39) e (40) d˜ao vaz˜ao `as express˜oes, respectivamente,
+(19) e (20) para N = 3.
+Um resultado que nos parece relevante, e que foi
+obtido a partir desta abordagem, ´e que para N = 1
+todas as f´ormulas da entropia se transformam em uma
+singularidade matem´atica. Isso nos leva for¸cosamente
+`a conclus˜ao de que n˜ao faz sentido se falar em entropia
+de um sistema unidimensional que seja, a um s´o tempo,
+quˆantico, relativ´ıstico e gravitacional na base {ℏ, c, G}.
+Uma cr´ıtica que pode ser aduzida a esta aborda-
+gem ´e an´aloga `aquela a qual nos referimos na se¸c˜ao 3
+deste artigo.
+Al´em disso, h´a um poss´ıvel agravante,
+pois um mapeamento hologr´aﬁco de um espa¸co N-
+dimensional em um espa¸co (N - 1) dimensional pode
+implicar em uma constante adimensional que contenha
+explicitamente a dimensionalidade N e isto pode impli-
+car em alguma informa¸c˜ao adicional sobre singularida-
+des das dimens˜oes do espa¸co. Uma investiga¸c˜ao deste
+ponto requereria m´etodos matem´aticos mais rigorosos e
+soﬁsticados do que aqueles at´e ent˜ao empregados e n˜ao
+ser˜ao considerados aqui.
+5.
+Coment´arios ﬁnais e conclus˜oes
+Resultado relevante aqui nesta abordagem ´e que a sim-
+ples associa¸c˜ao de quatro constantes fundamentais, a
+saber, ℏ, c, G e k, nos garante que o fenˆomeno seja,
+a um s´o tempo, quˆantico, relativ´ıstico, gravitacional
+e termodinˆamico. Isso permite-nos concluir que, uma
+vez v´alida a associa¸c˜ao entre os conceitos de entropia,
+informa¸c˜ao e o princ´ıpio hologr´aﬁco, ent˜ao essa asso-
+cia¸c˜ao somente ´e poss´ıvel numa faixa de energia estu-
+penda e colossal tal como a que foi explicitada acima, ou
+seja, num dom´ınio de muitas e muitas ordens de gran-
+deza acima daquele correspondente a quaisquer outros
+fenˆomenos com os quais estamos habituados.
+Outra caracter´ıstica a nosso ver relevante do tra-
+balho diz respeito `a quest˜ao da dimensionalidade do
+espa¸co. Nas se¸c˜oes precedentes, n˜ao foi necess´ario pres-
+supor um espa¸co de dimens˜oes extras maiores do que
+trˆes a ﬁm de que obtiv´essemos a f´ormula da entropia
+de Hawking. Na nossa abordagem, tudo se passa num
+espa¸co tridimensional onde vale o princ´ıpio hologr´aﬁco.
+Nesse sentido estrito, - uma vez que as informa¸c˜oes
+objetivas relativas a pontos que se situam em uma su-
+perf´ıcie presente num espa¸co tridimensional podem ser
+mapeadas numa superf´ıcie hologr´aﬁca bidimensional -
+ent˜ao o universo poder´a ser considerado, pelo menos
+para esses prop´ositos, como sendo bidimensional.
+Como ´ultimo coment´ario neste artigo, daremos ˆen-
+fase `a importˆancia do ensino da an´alise dimensional
+nos curr´ıculos de f´ısica. A importˆancia e a abrangˆencia
+da an´alise dimensional n˜ao se circunscrevem apenas ao
+fato deste cap´ıtulo da f´ısica constituir-se em um bom
+controle das f´ormulas matem´aticas que aparecem nas
+teorias f´ısicas.
+Argumentamos que, quando em asso-
+cia¸c˜ao com conte´udos relevantes oriundos de outros ra-
+mos da f´ısica, a an´alise dimensional pode propiciar um
+formid´avel atalho a c´alculos que seriam muito dif´ıceis
+se fossem feitos `a luz de teorias mais rigorosas e com-
+plexas. Tal circunstˆancia, asseveramos com todas as le-
+tras, constitui expediente pedag´ogico de n˜ao desprez´ıvel
+relevˆancia, pois permite interpretar um texto de di-
+vulga¸c˜ao que urge ser esclarecido.
+Temos a convic¸c˜ao de que este trabalho pode ense-
+jar discuss˜oes proveitosas para estudantes, professores
+e pesquisadores.
+Referˆencias
+[1] F. Dyson, Inﬁnito em Todas as Dire¸c˜oes (Do Gene
+`a Conquista do Universo) (Editora Best Seller, S˜ao
+Paulo, 1988).
+[2] J.B. Bastos Filho e R.M. Xavier de Ara´ujo, Atas do
+XX Encontro de F´ısicos do Norte e Nordeste, v. ´unico
+(2002), p. 27.
+[3] S. Hawking, O Universo numa Casca de Noz (Editora
+Mandarim, S˜ao Paulo, 2002).
+
+A entropia de Hawking para buracos negros
+533
+[4] L. Landau and E. Lifchitz, Physique Statistique (Edi-
+tions Mir, Moscou, 1967).
+[5] G. Bachelard, Le Novel Esprit Scientiﬁque (Presses
+Universitaires de France, Paris, 1934).
+[6] J.B. Bastos Filho, Revista Brasileira de Ensino de
+F´ısica 25, 125 (2003).
+[7] J.B. Bastos Filho e R.M. Xavier de Ara´ujo, Scientia 4,
+7 (1993).
+[8] J.B. Bastos Filho e R.M. Xavier de Ara´ujo, in Advances
+in Fundamental Physics, editado por M. Barone and F.
+Selleri (Hadronic Press, Palm Harbor, 1995), p. 11-22.

@@ -1,0 +1,43 @@
+ 
+    
+ Feitiço Guiado · Categorias    
+  
+ 
+   Categorias 
+   O  id  de cada categoria é fixo (nunca muda). O rótulo pode ser trocado: os roteiros e os áudios acompanham, e a troca fica numerada e pode ser desfeita. 
+    DECISÃO SUA PENDENTE "Ataques" tem roteiros de defesa e devolução, e "Amarrar" tem relação a dois e mentalidade de crescimento: os nomes podem confundir. Proposta: manter o id e trocar só o rótulo (por exemplo "Defesa ativa" e "Vínculos e foco"). Nada foi trocado sem você pedir. 
+      Id (fixo)  Rótulo  Roteiros  Áudios  Fundo padrão  Velocidade        
+     
+  
+    Mesclar duas categorias 
+    Mover tudo de   
+    para   
+     Ver prévia   Mesclar  
+     
+    O id antigo vira apelido do novo. Nada é apagado: cada arquivo guarda o valor antigo e a mescla pode ser desfeita.  
+    Migrações (mais recente em cima)    
+  
+ 
+ 
+const $=id=>document.getElementById(id);const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;',' ':'&gt;','"':'&quot;'}[c]));
+let D=null, FUNDOS={};
+async function get(u){return (await fetch(u)).json();}
+async function post(u,b){const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});return r.json();}
+async function carregar(){
+  FUNDOS=(await get('/api/v2/estado')).fundos;D=await get('/api/v2/categorias');
+  $('tb').innerHTML=D.categorias.map(c=>`  ${c.id}     ${c.roteiros}  ${c.audios} 
+      — ${Object.entries(FUNDOS).map(([k,v])=>` ${esc(v).slice(0,28)} `).join('')}  
+        Renomear   Salvar padrão   `).join('');
+  const op=D.categorias.map(c=>` ${esc(c.rotulo)} (${c.roteiros} roteiros, ${c.audios} áudios) `).join('');$('origem').innerHTML=op;$('destino').innerHTML=op;
+  document.querySelectorAll('.rn').forEach(b=>b.onclick=async()=>{const tr=b.closest('tr');const r=await post('/api/v2/categorias/renomear',{id:tr.dataset.id,rotulo:tr.querySelector('.rot').value});$('msg').textContent=r.ok?'Rótulo trocado (migração numerada, pode desfazer).':r.erro;carregar();});
+  document.querySelectorAll('.pd').forEach(b=>b.onclick=async()=>{const tr=b.closest('tr');const r=await post('/api/v2/categorias/padrao',{id:tr.dataset.id,fundo:tr.querySelector('.fun').value,velocidade:tr.querySelector('.vel').value});$('msg').textContent=r.ok?'Padrão salvo.':r.erro;});
+  const ms=D.migracoes.slice().reverse();let primeiraPendente=true;
+  $('mig').innerHTML=ms.length?ms.map(m=>{const pode=!m.desfeita&&primeiraPendente;if(!m.desfeita)primeiraPendente=false;
+    return `  #${m.numero}  ${m.tipo}: ${esc(m.rotulos_antes.join(', '))} → ${esc(m.rotulo_depois)}  (${m.roteiros.length} roteiros, ${m.catalogo.length} áudios)  ${m.desfeita?' desfeita ':(pode?` Desfazer `:'')} `;}).join(''):'Nenhuma migração ainda.';
+  document.querySelectorAll('.des').forEach(b=>b.onclick=async()=>{const r=await post('/api/v2/categorias/desfazer',{numero:b.dataset.n});$('msg').textContent=r.ok?'Migração desfeita.':r.erro;carregar();});
+}
+$('previa').onclick=async()=>{const r=await post('/api/v2/categorias/previa',{origem:$('origem').value,destino:$('destino').value});
+  if(r.erro){$('pv').textContent=r.erro;$('mesclar').disabled=true;return;}$('pv').innerHTML=`Vai mover  ${r.roteiros}  roteiro(s) e  ${r.audios}  áudio(s) de "${esc(r.origem)}" para "${esc(r.destino)}". Exemplos: ${esc((r.exemplos||[]).join(', '))||'—'}`;$('mesclar').disabled=false;};
+$('mesclar').onclick=async()=>{const r=await post('/api/v2/categorias/mesclar',{origem:$('origem').value,destino:$('destino').value});$('msg').textContent=r.ok?'Mesclado. Dá para desfazer ao lado.':r.erro;$('mesclar').disabled=true;carregar();};
+carregar();
+   

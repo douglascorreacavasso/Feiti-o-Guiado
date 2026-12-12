@@ -1,0 +1,534 @@
+ 
+ 
+        
+      
+
+ 
+   
+ 
+	 
+  	 
+
+	 Arduino - YunProcessRunAsynchronously  
+	 
+
+	  
+
+	 
+	 
+	  
+	  
+	  
+	 
+	 
+	 
+		 
+	 
+	 
+	 
+	 
+
+	 
+	 
+	 
+
+	 	
+	     
+function toggle(obj) {
+    var elstyle = document.getElementById(obj).style;
+    var text    = document.getElementById(obj + "tog");
+    if (elstyle.display == 'none') {
+        elstyle.display = 'block';
+        text.innerHTML = "hide";
+    } else {
+        elstyle.display = 'none';
+        text.innerHTML = "show";
+    }
+}
+    Galleria.loadTheme("http://www.arduino.cc/en/pub/galleria/themes/classic/galleria.classic.min.js");    
+
+
+	  
+
+	 
+	  
+	  
+	  
+	   
+	 
+ 
+ 
+
+	  
+	 
+		
+		
+ 
+	var userAgent = (navigator.userAgent || navigator.vendor || window.opera).toLowerCase();
+	if(userAgent.indexOf('mac')>0){
+		$("head").append(' @-moz-document url-prefix() {h1 a, h2 a, h3 a, h4 a, h5 a, h1 a:hover, h2 a:hover, th a, th a:hover, h3 a:hover, h4 a:hover, h5 a:hover, #wikitext h2 a:hover, #wikitext h3 a:hover, #wikitext h4 a:hover {padding-bottom: 0.5em!important;} #pageheader .search input{font-family: "TyponineSans Regular 18";} #pagefooter .monospace{margin-top: -4px;} #navWrapper ul.left &gt; li{margin-top: -2px; padding-bottom: 2px;}#navWrapper ul.right &gt; li{margin-top: -5px; padding-bottom: 5px;}#navWrapper ul.right &gt; li ul{margin-top: 4px;} .slider-container .fixed-caption p{padding:8px 0 14px 0}} ');
+	}
+ 
+
+ 
+ 
+ 
+
+  
+
+ 
+ 
+    Arduino.cc offers limited compatibility for Internet Explorer 8. Get a modern browser as Chrome, Firefox or Safari.  
+   &times; 
+ 
+ 
+
+ 
+	 
+		 
+			  Arduino  
+		 
+		 
+			 
+				 
+	 
+		  
+		 
+		 
+		 
+		 
+		 
+		 
+	 
+ 			 
+		 
+	 
+
+	  
+	 
+	 
+	 
+		 
+	 
+		 
+			 
+				  
+			 
+
+			 
+				 
+					 
+						 
+							 
+						 
+					 
+					  Home  
+					  Buy  
+					  Download  
+					  Products 
+						 
+							  Arduino  (USA only)   
+							  Genuino  (outside USA)   
+							  AtHeart  
+							  Certified  
+						 
+					 
+					  Learning 
+						 
+							  Getting started  
+							  Tutorials  
+							  Reference  
+							  CTC Program  
+							  Playground  
+						 
+					 
+					  Forum  
+					  Support 
+						 
+							  FAQ  
+							  Contact Us  
+						 
+					 
+					  Blog  
+				 
+
+								 
+					  LOG IN  
+					  SIGN UP  
+				 
+							 
+		 
+	 
+ 
+
+
+
+		 
+
+		 
+				 
+ 
+  Reference  &nbsp;   Language  |  Libraries  |  Comparison  |  Changes 
+ 
+    Bridge  : Process Class
+ 
+   runAsynchronously() 
+ Description 
+ Starts a Linux process identified in  Process.begin (). 
+ 
+   Unlike  run (),  runAsynchronously () is not-blocking. Your sketch will continue to run while the Linux process runs in the background.
+ 
+   Please note that since  Process.begin (). calls  close   the running process is terminated. This is the reason why you can  not  run 2 processes the  same time  with the  same Process instance . 
+ 
+   Syntax 
+  Process.runAsynchronously()
+     Parameters 
+ none
+  Returns 
+ none
+ 
+   Example 
+   See also 
+   addParameter() 
+   begin() 
+   run() 
+       Reference Home 
+ 
+    Corrections, suggestions, and new documentation should be posted to the  Forum . 
+ 
+   The text of the Arduino reference is licensed under a
+ Creative Commons Attribution-ShareAlike 3.0 License .  Code samples in the reference are released into the public domain.
+ 
+ 
+
+				
+				 
+ 
+  .addthis_toolbox {
+    margin: 2em 0 1em;
+  }
+  .addthis_toolbox img {
+    float: left;
+    height: 25px;
+    margin-right: 10px;
+    width: auto;
+  }
+  .addthis_toolbox .social-container {
+    float: left;
+    height: 27px; 
+    width: auto; 
+  }
+  .addthis_toolbox .social-container .social-content {
+    float: left;
+    margin-top: 2px;
+    max-width: 0;
+    overflow: hidden;
+    -moz-transition: max-width .3s ease-out;
+    -webkit-transition: max-width .3s ease-out;
+    -o-transition: max-width .3s ease-out;
+    transition: max-width .3s ease-out;
+  }
+  .addthis_toolbox .social-container:hover .social-content {
+    max-width: 100px;
+    -moz-transition: max-width .2s ease-in;
+    -webkit-transition: max-width .2s ease-in;
+    -o-transition: max-width .2s ease-in;
+    transition: max-width .2s ease-in;
+  }
+  .addthis_toolbox .social-container .social-content a {
+    float: left;
+    margin-right: 5px;
+  }
+
+  .addthis_toolbox h3 {
+    font-size: 24px;
+    text-align: left;
+  }
+ 
+ 
+ 
+ 
+   Share 
+   
+   
+     
+     
+        
+     
+   
+   
+   
+     
+     
+        
+     
+   
+   
+   
+     
+     
+        
+     
+   
+   
+   
+     
+     
+        
+     
+   
+
+   var addthis_config = {"data_track_addressbar":false}; 
+    
+ 
+ 
+
+		   
+	
+	   
+		
+	 
+	 
+		 
+   
+     
+       This link has expired.  Please re-subscribe to our Newsletters. 
+       Subscribe to our Newsletters 
+     
+     
+         
+           
+             Email 
+           
+           
+             
+             Please enter a valid email to subscribe 
+           
+         
+         
+           
+             
+              
+             Arduino Newsletter 
+           
+           
+             
+              
+             Arduino Store Newsletter 
+           
+         
+         
+            
+         
+     
+     
+       
+        
+           Cancel 
+           Next 
+        
+       
+     
+   
+
+   
+   
+     
+       Confirm your email address 
+     
+     
+         
+          We need to confirm your email address. 
+          To complete the subscription, please click the link in the
+          email we just sent you.
+         
+         
+          Thank you for subscribing!
+         
+         
+          Arduino 
+          via Egeo 16 
+          Torino, 10131 
+          Italy 
+         
+     
+     
+       
+        
+           Ok 
+
+       
+     
+   
+
+ 
+ 
+   
+     
+       
+         
+         Newsletter 
+         
+           
+            
+           
+         
+         
+       
+        
+       
+         &copy;2015 Arduino 
+          Copyright Notice  
+          Contact us  
+          About us  
+          Careers  
+       
+     
+     
+       
+         
+           
+             
+           
+         
+         
+           
+             
+           
+         
+         
+           
+             
+           
+         
+         
+           
+             
+           
+         
+         
+           
+             
+           
+         
+       
+     
+   
+ 
+
+	 
+	 
+	
+	  
+	  
+	  
+	 
+	  $(document).foundation();
+	 
+	 
+	 
+	  
+	  
+	  
+	  
+	
+	 
+	$(window).load(function(){
+	  $("#featured").orbit();
+	});
+	 
+	 
+	
+	 
+	  var _gaq = _gaq || [];
+	  _gaq.push(['_setAccount', 'UA-22581631-3']);
+	  _gaq.push(['_setDomainName', 'arduino.cc']);
+	  _gaq.push(['_trackPageview']);
+	
+	    (function() {
+	    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+	    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+	    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+	  })();
+	 
+
+	 
+	  $(window).load(function(){
+	    $('a').each (function () {
+	      href = $(this).attr ('href');
+	      if (href !== undefined && href.substring (0, 4) == 'http' && href.indexOf ('https://www.arduino.cc/en/Reference/arduino.cc') == -1)
+	        $(this).attr ('target', '_blank');
+	    });
+
+	    // js for language dropdown
+	    $('.language-dropdown .current').on('click', function(e){
+          e.stopPropagation();
+          $('.language-dropdown ul').toggle();
+        });
+
+        $('.language-dropdown .selector').on('click', function(e){
+          e.stopPropagation();
+          $('.language-dropdown ul').toggle();
+        });
+
+        $(document).on('click', function(){
+          $('.language-dropdown ul:visible').hide();  
+        });
+
+        $('.language-dropdown li a').on('click', function(e){
+        	$('.language-dropdown .current').text($(this).text());
+        });
+
+        //js for product pages navbar
+        var menu = $(".product-page-nav");
+	    var menuItems = menu.find("a");
+	    var timeoutId = null;
+	    var limitTop = 600;
+
+	    var menuOffset = $('.product-page-nav li').first().offset();
+	    if(menuOffset) {
+	    	limitTop = menuOffset.top;
+	    }
+	    var limitBottom = $('.addthis_toolbox').offset().top;
+
+	    var activateSection = function($sectionToActivate) {
+	      var label=$sectionToActivate.attr('label');
+
+	      $(".product-page-nav").find('li').removeClass('active');
+	      $sectionToActivate.addClass('active');
+	    };
+
+	    menuItems.click(function(e){
+
+	     e.preventDefault();
+	      var href = $(this).attr("href"),
+	          offsetTop = href === "#" ? 0 : $(href).offset().top,
+	          adjust = 0;
+	      if($(this).parent('li').hasClass('active') === false) {
+
+	          adjust = 80;
+
+	          $('html, body').animate({
+	                scrollTop: offsetTop - adjust
+	            }, 1500, 'easeOutExpo');
+
+	      }
+	    });
+
+	    $(window).scroll(function () {
+
+	      var windscroll = $(window).scrollTop();
+
+	      if(windscroll   limitBottom) {
+	        $('.menu').fadeOut();
+	      } else {
+	        $('.menu').fadeIn();
+	      }
+	      menuItems.each(function(i) {
+	        var href = $(this).attr("href");
+	        if ($(href).offset().top  
+ 
+
+ 
+   
+ 

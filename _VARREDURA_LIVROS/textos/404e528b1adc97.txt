@@ -1,0 +1,812 @@
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 1 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 2 
+Aviso Legal 
+ 
+Apesar de todo o esforço empreendido para que esse livro fosse publicado da maneira 
+mais clara, didática, inteligível possível, ainda pode haver erros de digitação e 
+ortografia. 
+ 
+Diversos links são apresentados nessa obra, porém devido à natureza dinâmica da 
+Internet não é possível garantir que todos esses links permanecerão disponíveis após 
+a publicação desse livro. 
+ 
+O autor não assume qualquer responsabilidade por eventuais perdas ou danos a 
+pessoas ou bens originados do uso das informações contidas neste livro. Cada leitor 
+deve calcular e assumir pessoalmente quaisquer riscos que possam advir de aplicar 
+as técnicas e estratégias aqui ensinadas. 
+Copyright © Fernando Lopes – Todos os direitos reservados 
+Atenção! 
+Este E-book possui direito de revenda, distribuição e comercialização, entretanto é  
+expressamente PROIBIDO qualquer alteração no conteúdo deste material. 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 3 
+Melhorando a navegação entre livro e Internet 
+ 
+Antes de começar sua leitura , convém explicar como você pode navegar mais 
+facilmente entre este livro e a Internet.Este livro contém diversos links para sites da 
+Internet. 
+ 
+Todos os sites referenciados neste livro são confiáveis e você pode acessá-los sem se 
+preocupar.Entretanto , os programas leitores de livros no formato PDF (como este) 
+possuem um dispositivo de segurança que impede a abertura direta de links para a 
+Internet. 
+ 
+Geralmente eles apresentam um aviso de segurança solicitando sua permissão antes 
+de acessar um site da Internet.Isso pode tornar sua navegação um tanto incoveniente 
+, por isso eu recomendo que você desative esse recurso em seu programa leitor de 
+PDF durante a leitura deste livro. 
+ 
+OBS : Essa recomendação se aplica somente aos livros ( E-Books ) de minha 
+autoria (Fernando Lopes) , pois não posso garantir a segurança de links de 
+outros E-books que não sejam os meus.Você deve decidir se deseja manter 
+desativado ou não o aviso de segurança para links da Internet do seu 
+programa leitor de PDF quando abrir outros documentos PDF. 
+ 
+Se você está usando o programa Adobe Reader para ler este documento faça o 
+seguinte para desativar o aviso de segurança para links da Internet: 
+ 
+1) No Menu “Edit” (Editar) , clique em “Preferences” (Preferências) 
+ 
+2) Na janela “Preferences” (Preferências) que se abre , selecione “Trust Manager” 
+(Gerenciador de confiança) na caixa “Categories” (Categorias) 
+ 
+3) Do lado direito da janela , clique no botão “Change settings ...” (Mudar 
+configurações) no item “Internet Acess from PDF files outside the Web brownser 
+(Acesso à Internet a partir de arquivos PDF fora do navegador Web) 
+ 
+4) Na caixa “Manage Internet Acess” (Gerenciar acesso à Internet) , selecione a 
+opção “Allow all Websites” (Permitir todos os sites Web) e clique no botão “OK” 
+ 
+Pronto ! A partir desse momento , quando você clicar em algum link para a Internet 
+dentro deste livro , o site será aberto imediatamente. 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 4 
+Apresentação 
+ 
+Quem eu sou ? 
+ 
+Meu nome é Fernando Lopes sou estudante de Administração  e tenho um hobbie um 
+tanto incomum , eu estudo e analiso as melhores oportunidades do Mercado Digital , 
+visante fontes de trabalhos e rendas honestas através da Internet. 
+ 
+Tenho como características principais o Dinamismo e a Objetividade , acredito que o 
+segredo do sucesso é baseado na sua capacidade de impor FOCO e DETERMINAÇÃO 
+nos seus empreendimentos. 
+ 
+O foco permite que você “não tire os olhos do prêmio” , mantendo sempre um 
+objetivo fixado em sua mente , sem distrações , sem interrupções apenas você e seu 
+objetivo. 
+ 
+Apesar de você conseguir avistar o seu “prêmio”  utilizando o foco , ele ainda se 
+encontra distante , então o que você deve fazer agora é percorrer o caminho que 
+separa vocês. 
+Essa é a hora da determinação vir a tona , ela é que vai fazer você percorrer esse 
+caminho porque independente do que você esteja focando terá muitos percausos na 
+estrada. 
+ 
+Proposta do E-book 
+ 
+A proposta desse E-book é passar os fundamentos sobre como funciona o sistema 
+mercadológico digital e assim você ter condições de trabalhar nesse sistema. 
+ 
+Primeiramente tire de sua cabeça que você precisa ser um Expert em Informática , 
+programação , Webdesign e semelhantes para poder ganhar um bom dinheiro na 
+Internet ! 
+ 
+Existem inúmeras maneiras de se trabalhar com a Internet , entretanto , o meu foco 
+é fornecer as maneiras mais fáceis de começar a trabalhar com a Internet de forma 
+que assim que você terminar este E-Book possa começar a botar a mão na massa e 
+dar seus primeiros passos em direção ao Mercado Digital. 
+ 
+Ao longo deste E-book você encontrará sugestões de links , programas e sites que eu 
+recomendo fortemente que você veja com toda a atenção , pois eu selecionei 
+especificamente para aqueles que desejam começar trabalhar com a Internet e estão 
+perdidos num rio de informações e conteúdos. 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 5 
+ 
+ 
+É possível ganhar dinheiro na Internet SIM ! 
+ 
+ 
+As pessoas costumam ser céticas com o fato de se poder ganhar dinheiro na Internet 
+, mas já é um fato comprovado que muitas pessoas conseguem uma fonte de renda 
+pela Internet e outras vão ainda mais longe e vivem apenas com o dinheiro que 
+ganham no Mercado Digital. 
+ 
+- Ahh então é fácil ? Não ... 
+ 
+É preciso encarar como um trabalho , ter comprometimento , disciplina , força de 
+vontade , dedicação , empenho e principalmente PACIÊNCIA , senão você não vai 
+chegar a lugar nenhum. 
+ 
+- Mas você não considera um hobbie ? 
+ 
+Eu considero como hobbie o estudo mercadológico digital , isso é uma leitura 
+prazerosa pra mim , assim como você pode gostar de ler livros de ficção por exemplo 
+, mas o “Ganhar dinheiro na Internet” é um TRABALHO e deve ser encarado como tal.  
+ 
+Trabalhar com a Internet , é um privilégio que demora tempo para ser conquistado ! 
+ 
+Vou aproveitar e fazer um alerta para vocês que estão querendo começar no Mercado 
+Digital : 
+ 
+Vocês são as vitimas perfeitas para golpistas , estelionatários , pilantras e 
+trambiqueiros de todas as espécies então fiquem espertos , prestem muita atenção e 
+tomem cuidado no que vocês vão se meter. 
+ 
+Não acreditem em dinheiro facil e honesto , é impossivel ! 
+ 
+Você realmente acha que trabalhar no conforto da sua casa , no ar condicionado , 
+quantas horas por dia você quiser , começar o “expediente” na hora que você quiser , 
+ter toda a liberdade que esse trabalho proporciona pode ser alcançado de maneira 
+fácil ? 
+ 
+É claro que não ... 
+ 
+Desmistificações feitas , é hora de começar o aprendizado ! 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 6 
+Introdução ao Mercado Digital 
+ 
+O que é o Mercado Digital ? 
+ 
+Mercado digital é tudo que envolve negócio no mundo virtual , ou seja , compra e 
+venda , seja de produtos físicos ou digitais. 
+Os produtos digitais geralmente são produtos criados afim de transmitir informação , 
+por isso são popularmente conhecidos como Infoprodutos. 
+Esses Infoprodutos vêm ganhando força nos últimos anos , devido ao aumento na 
+facilidade de acesso a Internet e por isso , hoje em dia , muitas pessoas conseguem 
+produzir uma boa renda apenas comercializando produtos de informação. 
+ATENÇÃO   
+Para você comercializar Infoprodutos é necessário que você tenha o direito de 
+revenda do produto , para evitar quaisquer tipos de problemas relacionados ao Direito 
+Autoral , além disso você não pode realizar qualquer tipo de edição no conteúdo do 
+material , ter o direito de revenda não permite que você edite o material seja ele um 
+E-book , AudioBook , E-Cursos etc ... 
+Infonegócio 
+ 
+É justamente a nomenclatura apresentada para quem comercializa infoprodutos , se 
+você cria E-books para vender , ou então revende E-books com direito de revenda 
+você é praticante do Infonégocio. 
+Situação do Mercado Digital nos dias de hoje 
+Como eu disse anteriormente o Mercado Digital está num fluxo de crescimento que 
+ninguém sabe onde vai parar , podemos ver isso claramente no nosso dia a dia , 
+novos Smartphones , Ipads , Televisões com acesso a Internet entre muitos outros 
+exemplo , hoje em dia quase toda a população mundial já tem algum tipo de acesso a 
+Internet (independente da qualidade). 
+Esse Mercado com certeza vale a pena o investimento do seu tempo e dedicação , 
+simplesmente porque existem inúmeros meios de você COMEÇAR a ganhar dinheiro 
+sem gastar um centavo ! 
+ 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 7 
+O melhor jeito de COMEÇAR – Sistemas de Afiliados 
+Pronto !  
+Chegou a parte na qual todos estavam esperando mas primeiro vamos entender um 
+pouquinho sobre esse sistema antes de nos aprofundarmos. 
+O que é Sistema de Afiliados ? 
+O conceito desse sistema além de ser muito inteligente , é bem simples e funcional 
+pois beneficia tanto o afiliado como o afiliador. 
+Esse sistema funciona da seguinte maneira :  
+Uma pessoa resolve criar por exemplo um curso de excel , ele grava 20 aulas , 
+ensinando passo a passo as funcionalidades do programa , então ele resolve vender 
+esse curso pela Internet , esse desenvolvedor conseguirá atingir um determinado 
+grupo de pessoas e conseguirá algumas vendas. 
+Agora imagine se esse vendedor implementasse um sistema de afiliação para o seu 
+curso de excel , as pessoas que se cadastrarem como afiliados desse desenvolvedor 
+teriam o direito a um link personalizado de afiliado que redirecionaria os clientes para 
+o site do desenvolvedor e cada pessoa que comprar o curso através do link desse 
+afiliado iria gerar uma comissão sobre a venda essa comissão seria remetida para um 
+sistema de pagamento (Geralmente Pagseguro ou MoiP) para que depois esse mesmo 
+afiliado pudesse enviar para sua conta corrente ou conta poupança , essa comissão é 
+estipulada exclusivamente pelo desenvolvedor. 
+Vamos supor que esse curso de excel custe R$100,00 e a taxa de comissão é de 50% 
+, cada venda do curso realizada pelo afiliado irá gerar R$50,00 para sua conta ! 
+Existem diversos sistemas que não exigem que você compre o produto primeiro para 
+poder divulgá-lo enquanto outros podem exigir que você primeiramente compre o 
+produto ou então que pague alguma taxa de adesão , o desenvolvedor do produto 
+fica responsável por estipular a maneira de como irá gerir seu próprio sistema de 
+afiliados. 
+Por isso eu digo que é possível começar a ganhar dinheiro sem gastar um centavo ! 
+Dessa maneira , você consegue vender os produtos de outras pessoas e gerar uma 
+ótima renda por mês. 
+Venda 10 unidades desse curso de excel e você já teria R$500,00 na sua conta. 
+É ou não é um ótimo negócio ? 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 8 
+Você apenas tem o trabalho de divulgar o link que você irá receber ao se afiliar , 
+divulgue o máximo que puder (sem spam!). 
+Um ótimo material que vai te ensinar passo a passo como e onde divulgar de maneira 
+EFICIENTE é o livro Marketing Poderoso que está presente no KitGanheDinheiroOnline 
+elaborado pelo especialista  em Internet Marketing com mais de 15 anos de 
+experiência Dani Edson. 
+Além disso esse Kit tem um sistema de afiliação excelente e eu inclusive participo ! 
+Você pode verificar uma análise detalhada que eu fiz sobre esse material acessando 
+esse link no meu site : Análise completa !  
+Não pense que somente grandes empresas como Submarino e Americanas tem esse 
+Sistema , praticamente qualquer Infoproduto pode ter um sistema de afiliado , o que 
+permite que você se afilie a diversos produtos , alguns não cobram absolutamente 
+nada para que você comece a divulgar o seu link de afiliado outros podem cobrar 
+taxas de adesão , compra do material , etc ...  
+No meu site na guia Top Sistemas de Afiliados eu coloquei os melhores sistemas que 
+eu achei na Internet , sistemas que possuem uma boa taxa de conversão e material 
+de qualidade o que vai facilitar muito o seu começo ! 
+O desenvolvedor , empresa , companhia ou seja lá o que for irá ganhar mais vendas e 
+principalmente publicidade e marketing que é o ouro da Internet , enquanto você terá 
+o direito de vender os produtos deles e ganhar um bom dinheiro. 
+Como Participar ? 
+Basta você se cadastrar no site do produto como um afiliado , receber seu link 
+personalizado de afiliado e divulgar pela Internet (novamente , sem fazer spam , isso 
+te prejudica muito!) , todas as pessoas que clicarem no seu link serão redirecionadas 
+para o site do desenvolvedor do produto e caso elas decidam comprar o material você 
+receberá uma comissão. 
+Como garantir que eu irei ganhar a minha comissão ? 
+Todo sistema de afiliados SÉRIO , tem um menu personalizado onde você faz o 
+acompanhamento de suas vendas além de outras informações relevantes como por 
+exemplo quantas visitas você gerou , quantos pedidos foram feitos , quantas pessoas 
+diferentes visitaram o site através do seu link etc ... 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 9 
+Melhorando o seu Link de Afiliado 
+Quando você se cadastra em algum sistema de afiliado eu disse que você iria ganhar 
+um link personalizado para que você possa divulgá-lo pela Internet e assim gerar 
+renda , mas acontece que esse link que você recebe não é atraente. 
+Como assim ? 
+Olhe esse Exemplo do meu Link de afiliado do Imagem Folheados : 
+www.imagemfolheados.com.br/?a=39719 
+Está vendo , é um link muito feio e isso pode prejudicar a sua divulgação , por isso fiz 
+um artigo ensinando como tornar este link mais atraente usando uma ferramenta de 
+construção de links amigáveis chamada Dot TK. 
+Veja o meu novo link de afiliado após usar uma ferramenta de construção de links 
+amigáveis 
+http://revendafacilfolheados.tk 
+Perceba que ao mesmo tempo que eu tornei o link muito mais atraente , bonito e 
+menor , também já inseri uma idéia do que se trata no próprio link , ou seja , 
+“revenda facil de folheados” 
+Você pode aprender essa técnica acessando esse artigo do meu Blog : 
+Melhorando seu Link de Afiliado 
+ 
+Conclusão sobre Sistemas de Afiliados. 
+Realmente é um excelente negócio , vamos recapitular ! 
+- Você pode começar sem gastar um centavo  
+- Pode participar de diversos programas ao mesmo tempo 
+- Não precisa ter site , blog e nem noções de HTML , PHP , ASP etc ... 
+- Para ganhar dinheiro basta divulgar intensamente pela Internet 
+- Para participar é muito facil , basta fazer um simples cadastro no site do produto 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 10 
+Trabalhando com Infonegócio 
+Como eu disse anteriormente Infonegócio é a nomenclatura dada para quem 
+comercializa infoprodutos , sem dúvida esta é uma outra excelente forma de se 
+trabalhar na Internet. 
+Como eu começo ? 
+Comece com E-books ! 
+Você pode começar a escrever seu próprio E-book e assim não gastar absolutamente 
+nada , basta um investimento do seu tempo e criatividade , minha recomendação é 
+que você escreva sobre aquilo que você mais gosta pois isso torna o seu trabalho 
+muito mais fácil e agradável. 
+Eu particularmente acredito que se você faz o que gosta , inevitavelmente você será 
+excelente e consequentemente virá o dinheiro e o prestígio. 
+Vantagens do E-book 
+- Custo de produção zero. 
+- Não estraga. 
+- Não ocupa espaço físico , estocagem. 
+- Caso alguém compre o seu livro você não gasta com Frete , bastar enviar por E-mail 
+ou disponibilizar um link para download. 
+- Permite interação com a Internet , agregando muito mais consistência ao conteúdo. 
+- Permite uma melhora de conteúdo através de variações de fontes , cores e 
+tamanhos além da possibilidade de inserir imagens e gráficos. 
+- A criação do E-book pode ser feita em computadores simples , apenas necessitando 
+acesso a Internet para envios e colocação de Links. 
+- Você pode vender o seu E-book infinitas vezes. 
+- Pode dar como brinde aos assinantes de sua Newsletter. 
+ 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 11 
+Eu não tenho idéia do que escrever ! 
+Primeiramente faça um boa reflexão e pense nos seguinte aspectos : 
+- O que eu gosto de fazer ? 
+- Que tipo de assunto me interessa ? 
+- Qual o tema que eu tenho um bom conhecimento ? 
+Provavelmente , você chegará a alguma conclusão , anote todas as opções que 
+vierem em sua cabeça. 
+NESSE MOMENTO , NÃO PENSE NO QUE OS OUTROS VÃO GOSTAR DE LER. 
+Vamos supor que as seguintes respostas para as perguntas : 
+- O que eu gosto de fazer ? Musculação 
+- Que tipo de assunto me interessa ? Assuntos relacionados a saúde e bem estar 
+- Qual o tema que eu tenho um bom conhecimento ? Nutrição 
+Perceberam que saiu um padrão ? 
+Pronto , agora você já tem um ponto de partida , vamos nos aprofundar ! 
+É recomendável que você organize suas idéias primeiro , eu sugiro que faça isso 
+através de tópicos , vai ajudar muito , pode escrever os tópicos numa folha de papel , 
+num documento do Word , enfim onde achar melhor. 
+Vamos aos seguintes tópicos : 
+- Academia 
+- Aparelhos de musculação 
+- Personal Trainers 
+- Suplementos 
+- Alerta sobre Bombas 
+- Benefícios do exercício físico 
+- Benefícios de se consultar com um Nutricionista 
+- Dicas e Recomendações 
+- Conclusão 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 12 
+Viu como é simples ? 
+  
+Em minutos você consegue desenvolver os tópicos !  
+Depois basta você organizar e filtrar o que você achar mais interessante para em 
+seguida realizar o desenvolvimento dos tópicos , podendo criar subtópicos (como eu 
+fiz nesse E-book). 
+Acredite , quando você escreve sobre algo que gosta e tem conhecimento o seu fluxo 
+de idéias é MUITO melhor ! 
+Então não perca mais tempo e comece a pensar e avaliar seus gostos pessoais , você 
+precisará investir uma determinada quantidade do seu tempo e dedicação pra criação 
+de um E-book mas pode ser muito bem recompensando. 
+Eu ainda não consigo escrever meus E-books !  
+Se ainda assim , depois dessas dicas você simplesmente não conseguiu progredir na 
+criação do seu E-book , seja por falta de tempo ou por simplesmente não saber o que 
+escrever não se desespere , vou mostrar outra maneira para que você possa 
+trabalhar com o Infonegócio , entretanto será necessário um pequeno investimento 
+financeiro. 
+Primeiramente quero lembrar que esse E-book tem direito de revenda , ou seja , você 
+pode revendê-lo quantas vezes quiser e ficar com 100% dos lucros , desde que não 
+altere de maneira alguma os créditos e o conteúdo deste material. 
+Esse é o meu presente para você ! 
+A outra solução consiste em você comprar Infoprodutos com Direito de Revenda 
+(assim como esse) , no meu site no menu Produtos , você encontrará diversos 
+Infoprodutos com Direito de Revenda por um preço muito mais barato do que o 
+padrão que se encontra no Mercado Digital , inclusive eu forneço Kits que são pacotes 
+com diversos E-books no qual você pode escolher vender individualmente ou em Kits. 
+Agora que você já tem uma variedade de Infoprodutos de qualidade , pode começar a 
+divulgação do seu material.Quem sabe você já consiga realizar algumas vendas.  
+ 
+ 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 13 
+Como criar Capas para os meus E-books ? 
+Eu preparei um tutorial detalhado mostrando passo a passo como você pode criar 
+capas extremamente persuasivas e chamativas para os seus E-books de maneira 
+simples , rápida e facil ! 
+Irei ensinar também como aplicar tecnologia 3D em suas capas para aumentar ainda 
+mais o seu potencial de vendas ! 
+Acesse : Colocando capas em seus E-books ! 
+ 
+Por mais que nós saibamos que não devemos julgar um livro pela capa , ela será a 
+grande responsável por despertar o interesse do leitor ! 
+Dessa maneira , uma capa bem feita , bem estilizada , com tecnologia 3D vai dar um 
+grande Upgrade no seu livro mas só isso não basta , é preciso criar um título e uma 
+descrição persuasiva que desperte o interesse do leitor , que mostre a ele que as 
+respostas que ele procura podem ser encontradas naquele livro ! 
+Até que não é tão dificil assim né ? 
+Realmente não é , essas são as duas maneiras mais fáceis e comprovadas de se 
+começar a ter um renda na Internet , sem enrolação ! 
+Não perca o FOCO , você está no caminho certo , primeiro você deve adquirir 
+conhecimento para depois colocá-lo em prática , tenha paciência , ainda temos um 
+longo caminho para a estabilidade financeira através da Internet. 
+Vamos continuar ! 
+Parabéns , você completou 10% da sua jornada para realmente começar a ganhar 
+dinheiro na Internet ! 
+  
+Agora você já tem conhecimentos sobre :  
+ -Mercado Digital  
+ -Infoprodutos  
+ -Infonegócios  
+ -Sistemas de Afiliados  
+ -E-books 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 14 
+Só 10% !? 
+Nesse momento posso até ver sua cara de tristeza e frustração , mas não se 
+preocupe eu irei indicar para você o que são os outros 90%. 
+Ter o produto não significa que você irá vendê-lo , independente da qualidade que ele 
+apresente , você pode ter criado o seu próprio E-book ou comprado um Infoproduto 
+com Direito de Revenda mas é preciso entender que os usuários são bombardeados 
+diariamente com informações , então a pergunta que deve ser feita é a seguinte : 
+Como destacar o meu produto ? 
+Essa é a grande questão que realmente define quem terá sucesso e quem fracassará , 
+no Mercado Digital , MUITAS pessoas se perdem justamente nessa fase , a 
+determinação abre espaço para a frustração e o que antes era focado agora se 
+encontra desfocado. 
+Minha sugestão é : PERSISTA e ESTUDE ! 
+Eu avisei a você que ganhar dinheiro com a Internet é TRABALHO , vai exigir muito 
+esforço de sua parte , principalmente até você conseguir se estabelecer , sempre fui 
+claro quanto a isso !  
+Acredite , eu sei que essa é uma parte muito dificil para quem deseja trabalhar com a 
+Internet , você divulga aqui e ali e não consegue nenhuma venda porque o seu 
+produto não é destacado e vai desanimando , desanimando , desanimando , até que 
+um dia você simplesmente para de divulgar e tentar , por isso criei um Kit para 
+ajudar você a possuir a mentalidade necessária para trabalhar na Internet é preciso 
+desenvolver uma mentalidade de líder , de vencedor ! 
+É preciso desenvolver : A Mentalidade necessária para o Sucesso 
+Parabéns ! 
+Agora você tem as informações certas , um bom produto e a mentalidade necessária ! 
+Estamos chegando cada vez mais perto , posso até sentir o cheirinho do dinheiro 
+entrando na sua conta ! 
+ 
+Não se afobe , estamos quase lá mas ainda não chegamos , certo ?  
+  
+Agora o último e mais temido obstáculo para quem deseja trabalhar com a Internet ! 
+ 
+Vamos conhecer o responsável por 90% do seu sucesso ! 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 15 
+WebMarketing 
+WebMarketing é a nomenclatura imposta a toda a forma de Marketing realizada no 
+meio digital , você já pode ter ouvido falar em seus outros nomes como por exemplo 
+Internet Marketing ou Marketing Digital , é a mesma coisa. 
+Existem infinitos modos de se fazer WebMarketing , alguns vão necessitar um 
+investimento financeiro e outros vão necessitar esforço , tempo e determinação. 
+ 
+Eu costumo dizer que os métodos de Webmarketing que necessitam dinheiro são 
+inversamente proporcionais aos métodos que exigem esforço , ou seja , quanto mais 
+dinheiro você estiver disposto a pagar , menos esforço você terá de fazer e quanto 
+mais esforço você fizer menos você terá de pagar , podendo chegar até zero de 
+investimento , só depende de você. 
+Quero deixa bem claro que o WebMarketing é de fato o segredo principal para você 
+conseguir ganhar dinheiro na Internet , sem um bom conhecimento de WebMarketing 
+é praticamente impossível você obter qualquer tipo de renda de maneira honesta pela 
+Internet. 
+Por isso vou deixar mais uma excelente recomendação para você , se trata do livro 
+Marketing Poderoso desenvolvido pelo especialista com mais de 15 anos de 
+experiência Dani Edson , esse é o livro que eu uso pessoalmente para alavancar 
+minhas vendas , é um livro consistente , didático , com diversos links e imagens , 
+enfim acredito que é o melhor material sobre WebMarketing disponível até o 
+momento ! 
+O livro Marketing Poderoso não tem direito de revenda , por isso você só conseguirá 
+obtê-lo comprando o KitGanheDinheiroOnline do Dani Edson mas não se preocupe , 
+todos os livros do Kit têm informações que são realmente de QUALIDADE e vão te 
+ajudar MUITO , acredite em mim ! 
+Eu fiz uma análise completa sobre esse Kit no meu site , recomendo que veja com 
+toda a atenção , veja os vídeos , entre nos links presentes na análise , verifique tudo 
+certinho porque esse é um dos poucos materiais com QUALIDADE sobre Mercado 
+Digital ! 
+Vale lembrar que esse Kit possui um EXCELENTE sistema de afiliação ! 
+Acesse : Análise COMPLETA ! 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 16 
+WebMarketing Básico 
+Vou ensinar algumas técnicas básicas para vocês começarem a por em prática e 
+terem um aumento nas vendas dos seus Infoprodutos e de seus sistemas de afiliados 
+, mas volto a frisar a necessidade do livro Marketing Poderoso , são 252 páginas 
+extremamente valiosas com dicas , segredos e macetes exclusivos. 
+Participação em Blogs. 
+Participe em discussões de Blogs que possuem o mesmo tema do produto que você 
+quer divulgar , por exemplo , caso queira divulgar o seu link de afiliado do 
+KitGanheDinheiroOnline pode procurar por Blogs onde o autor promove tópicos a 
+respeito do Mercado Digital , Comércio Eletrônico , Infoprodutos e Métodos de como 
+ganhar dinheiro na Internet , faça comentários construtivos a respeito do assunto que 
+está sendo tratado , se envolva nos temas , mostre que você é uma pessoa que tem 
+conteúdo a oferecer. 
+Esqueça Ctrl C + Ctrl V , no  WebMarketing Básico o segredo é a personalização ! 
+Alguma dicas : 
+- Não faça SPAM ! 
+- Não coloque o link de afiliado no corpo do comentário  
+- Faça comentários construtivos 
+Exemplo :  
+Eu comentando num artigo sobre a possibilidade de se ganhar dinheiro com Blogs 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 17 
+Redes Sociais 
+Você não pode ignorar de maneira nenhuma o potencial das redes sociais , elas são 
+os pilares do WebMarketing , o poder de conexão e divulgação que essas redes 
+fornecem é incrivel ! 
+Vou abordar apenas o Facebook e o Twitter  
+De jeito nenhum ignore outras redes como por exemplo o Google+ 
+Facebook 
+Primeiramente comece divulgando o seu infoproduto ou link de afiliado , para os seus 
+contatos no facebook , através da caixa de texto “O que você está pensando” , 
+confesso que é um Marketing pequeno e que provavelmente não irá gerar muitos 
+resultados mas ainda assim vale a pena , não custa nada fazer essa postagem , vai 
+que você tem um contato que nem se lembra e ele tem um interesse no seu produto ,  
+ 
+Veja esse exemplo : 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 18 
+Outra estratégia com o Facebook é criar uma Fã Page , onde as pessoas poderão 
+acompanhar de perto o seu trabalho vendo as últimas novidades e atualizações , essa 
+estratégia funciona melhor se você tiver um Blog ou Site oferecendo informações de 
+qualidade para as pessoas , nesse caso você irá implementar funções como 
+“Compartilhar” , “Seguir” , “Curtir” aos seus posts. 
+Veja a minha página no Facebook 
+Essa Rede Social é tão importante que eu preparei um Kit muito especial focado 
+exclusivamente para o WebMarketing no Facebook , além de ensinar como bônus 
+maneiras se ganhar dinheiro utilizando o próprio Facebook.  
+ 
+Esse Kit é composto por 6 E-books escolhidos a dedo para uma melhor sinergia , sem 
+enrolação , sem repetição , o conteúdo desse Kit é MUITO sólido e vai te ajudar 
+muito. 
+Para saber mais sobre esse Kit Facebook , acesse o a seção de Kits no meu site. 
+Twitter 
+Primeiramente de uma estilizada no seu perfil , torne ele mais atrativo e profissional , 
+saia do padrão , se destaque ! 
+Meu perfil do twitter : https://twitter.com/FernandoLopesRJ  
+Fiquem a vontade para me seguir , irei twittar frequentemente novidades sobre o 
+Mercado Digital. 
+Agora o mais importante perceba as cores , os contrastes , a descrição , detalhes que 
+mostram diferença e singularidade.O ser humano associa imagem com qualidade , 
+um twitter mais bonito , bem feito , organizado , pode sim te ajudar muito. 
+Introdução feita , vamos a técnica de divulgação no Twitter. 
+Primeiramente vamos entender o conceito da técnica : 
+Nós iremos procurar pessoas que tem o interesse em nosso nicho de atuação , vamos 
+usar como exemplo pessoas que querem ganhar dinheiro com a Internet. 
+Como iremos encontra-las ? 
+Simples , basta digitar no campo buscar a seguinte frase : 
+-http ganhar dinheiro internet 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 19 
+Agora é só você procurar as pessoas que mostraram interesse em maneiras de se 
+ganhar dinheiro com a Internet e responder de forma NATURAL e PERSONALIZADA , 
+o que elas podem fazer para começar e de uma maneira SÚTIL colocar o seu link de 
+afiliado ou o link de onde você está vendendo o seu produto. 
+Com sorte essa pessoa vai se interessar e acabar comprando o seu produto e se você 
+estiver num dia de muita sorte essa pessoa ainda pode retweetar o seu tweet 
+espalhando a sua mensagem para a rede dessa pessoa. 
+ 
+Vou mostrar um exemplo prático. 
+ 
+Eu cobri a foto e o nome simplesmente para preservar a pessoa , vamos manter o 
+foco no que realmente interessa aqui. 
+Descobrimos um cliente em potencial e agora ? 
+Respondemos para ele ! 
+ 
+Perceba a maneira personalizada , atenciosa e descontraida com a qual eu entrei em 
+contato com ele e no final levemente a colocação do meu link de afiliado do programa 
+KitGanheDinheiroOnline do Dani Edson 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 20 
+Resultado : 
+ 
+Atingimos 2571 pessoas !  
+Com apenas um Tweet bem feito , veja a propagação que fizemos em segundos , por 
+isso eu digo que as redes sociais tem um poder incrivel de conexão e Marketing. 
+Sites de Perguntas e Respostas 
+São sites onde pessoas fazem perguntas sobre os mais variados assuntos enquanto 
+outras simplesmente as respondem. 
+Existem diversos sites nesse estilo , porém vou dar prioridade ao Yahoo Respostas 
+que sem dúvida é o principal dentro dessa categoria de sites , podem acreditar , a 
+boa utilização do Yahoo Respostas pode alavancar suas vendas de maneiras 
+inimaginaveis. 
+Yahoo Respostas 
+Essa é a última técnica que eu irei ensinar nesse E-Book , entretanto ela é 
+EXTREMAMENTE poderosa ! 
+Só um gostinho para vocês sentirem do que eu estou falando : 
+Como um afiliado ganhou R$4.000,00 usando o Yahoo Respostas + 8 Dicas 
+Incrivel , não é mesmo ? 
+Olhe com cuidado esse artigo e absorva as dicas desse afiliado ! 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 21 
+Agora segue outro link , de outro afiliado do KitGanheDinheiroOnline que também 
+usou o Yahoo Respostas em conjunto com outras técnicas do livro Marketing 
+Poderoso e conseguiu uma ótima renda : 
+Como Ganhei Mais de R$ 7.000,00 com o KitGanheDinheiroOnLine 
+É realmente incrivel o poder dessa ferramenta , simplesmente por que ela é muito 
+bem rankeada pelo Google , se você conseguir a oportunidade certa muitas pessoas 
+irão ver sua resposta. 
+Você ainda tem a chance de ter sua resposta escolhida como “A melhor resposta” , 
+fixando permanentemente o seu link de afiliado. 
+Observações Importantes : 
+-Configure o seu perfil , ponha uma boa foto , edite suas informações isso aumentará          
+sua credibilidade. 
+-Não faça spam 
+-Não use respostas comuns , simples , no estilo Ctrl C + Ctrl V , isso não vai te ajudar 
+-Dê respostas extremamente personalizadas , o Yahoo Respostas contém um rígido 
+sistema de verificação , se por acaso eles perceberem que você está apenas com a 
+intenção de fazer divulgação , você terá sua conta suspensa sem dúvidas. 
+-O Yahoo Respostas contém um sistema de pontuação onde cada resposta que você 
+der para uma pessoa gera 2 pontos e caso ela seja escolhida como a melhor 
+respostas você ganhará um adicional de 10 pontos. 
+Você precisa chegar a 250 pontos para poder postar links clicáveis então responda 
+perguntas comuns para gerar pontos , entretanto , responda com o intuito de 
+resolver aquele problemas pois isso provavelmente vai fazer com que sua resposta 
+seja escolhida a melhor e então você ganhará o bônus e avançará mais rapidamente. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 22 
+Meu exemplo de utilização do Yahoo Respostas : 
+ 
+Acho que agora vocês tiveram uma boa noção de como utilizar essa ferramenta , 
+reparem na resposta extremamente personalizada que eu dei , o cuidado e a sutileza 
+de como colocar o link entre as palavras. 
+Usem e abusem dessa ferramenta , com um pouquinho de sorte você pode ir longe ! 
+ 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 23 
+Finalização do WebMarketing Básico 
+Eu mostrei a você as técnicas mais básicas de WebMarketing , são ótimas técnicas e 
+podem ser facilmente aplicadas , são técnicas que produzem efeito comprovado , 
+além disso você não gastou um centavo ! 
+Novamente venho frisar a importância do livro Marketing Poderoso do 
+KitGanheDinheiroOnline para o seu sucesso com o WebMarketing , é um livro 
+completo e eu considero um requisito para quem quer trabalhar com a Internet. 
+Então não perca tempo , compre logo esse Kit que além desse livro magnífico contém 
+o “Guia de Início Rápido” para você já ir ganhando um dinheirinho antes de se 
+aprofundar e usar técnicas mais complexas. 
+Você pode verificar a minha análise completa desse material no meu site. 
+Acesse esse link : Análise Completa 
+Lembrando que o WebMarketing representa 90% do seu trabalho , então vale a pena 
+, sem sombra de dúvidas esse pequeno INVESTIMENTO , porque tenho certeza que se 
+você trabalhar duro e se empenhar será recompensado tendo um ótimo lucro todo o 
+mês. 
+Não deixe de acompanhar o meu Blog , estarei postando tutoriais passo a passo de 
+como fazer um marketing EFICIENTE  , dicas de sites onde você pode gerar um bom 
+dinheiro e muito mais. 
+Acesse o meu Blog : http://www.blogfaturardinheirointernet.com/ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+ 
+F e r n a n d o L o p e s
+w w w . f a t u r a r d i n h e i r o i n t e r n e t . c o m
+Página 24 
+ 
+ 
+Considerações Finais 
+Muito obrigado por ler esse E-book , espero sinceramente que todo o tempo que eu 
+me dediquei para a elaboração deste trabalho te ajude muito e que você seja capaz 
+de realizar seus sonhos. 
+Não existe dinheiro fácil na Internet , agora você já sabe , existe trabalho na 
+Internet.Trabalho que vai exigir disposição , disciplina e empenho para se chegar em 
+algum lugar e quem sabe um dia todo esse trabalho que tinha como intenção obter 
+uma renda extra , se torne sua fonte de renda principal. 
+Entre nos links que eu postei aqui , verifique com calma todos os materiais , se 
+estiver com alguma dúvida entre em contato comigo , veja o meu Site e Blog você 
+encontrará muitas informações interessantes. 
+Meus contatos : 
+Facebook 
+Twitter 
+Google+  
+Blog - Contato 
+Lembre-se FOCO e DETERMINAÇÃO ! 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

@@ -1,0 +1,85 @@
+/* Feitiço Guiado V2 — visual de VIDRO místico (Claude, 02/12/2026; antes: "grimório de âmbar" de 01/12).
+   Pedido do doug: vidro, moderno, limpo e místico. Conforto visual: tons suaves, sem neon, nada piscando,
+   animações só lentas e curtas (e desligadas com "reduzir movimento"). */
+:root{
+  --fundo:#141325; --fundo2:#1d1a33;
+  --painel:rgba(255,255,255,.055); --painel2:rgba(255,255,255,.085); --linha:rgba(255,255,255,.13);
+  --texto:#ece8f4; --suave:#b7b0c9; --ambar:#e2c98f; --ambar2:#f0dfb6; --lavanda:#b9a7e6;
+  --fala:#8fb8a4; --pausa:#98a7cc; --cmd:#d2a98e; --erro:#e0a094; --ok:#9fcbad; --aviso:#e2c98f;
+  --sombra:0 8px 32px rgba(4,3,14,.45);
+  --tour-bg:#f2ecdf; --tour-fg:#2b2440; --tour-acc:#d9bf86;
+}
+*{box-sizing:border-box}
+html{background:var(--fundo)}
+body{margin:0;min-height:100vh;color:var(--texto);font:16px/1.55 "Segoe UI",system-ui,sans-serif;
+  background:radial-gradient(1200px 700px at 15% -10%,#2c2552 0%,transparent 60%),radial-gradient(900px 600px at 110% 20%,#25324a 0%,transparent 55%),
+             radial-gradient(900px 700px at 50% 120%,#2a2140 0%,transparent 60%),var(--fundo);background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:var(--mandala-fundo,none) center/min(110vh,110vw) no-repeat;opacity:.16;filter:blur(2px)}
+body.grande{font-size:19px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,"Times New Roman",serif;font-weight:500;margin:0;letter-spacing:.01em}
+button,select,input,textarea{font:inherit;color:inherit}
+::selection{background:rgba(226,201,143,.35)}
+
+/* barra superior de vidro */
+nav.topo{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:4px;padding:10px 22px;flex-wrap:wrap;
+  background:rgba(20,19,37,.55);backdrop-filter:blur(16px) saturate(125%);-webkit-backdrop-filter:blur(16px) saturate(125%);border-bottom:1px solid var(--linha)}
+nav.topo .marca{font-family:"Cormorant Garamond",Georgia,serif;font-size:25px;color:var(--ambar2);margin-right:14px;display:flex;align-items:center;gap:8px;text-decoration:none}
+nav.topo .marca i{display:inline-block;width:26px;height:26px;border-radius:50%;background:radial-gradient(circle,#f0dfb6 0 18%,transparent 20%),conic-gradient(from 0deg,#b9a7e6,#e2c98f,#9fcbad,#98a7cc,#b9a7e6);opacity:.85}
+nav.topo a{color:var(--suave);text-decoration:none;padding:6px 11px;border-radius:10px;font-size:15px;border:1px solid transparent}
+nav.topo a:hover{background:var(--painel2);color:var(--texto)}
+nav.topo a.ativa{background:var(--painel2);color:var(--ambar2);border-color:var(--linha)}
+nav.topo .esp{flex:1}
+nav.topo label{font-size:13px;color:var(--suave);cursor:pointer}
+.pagina{padding:18px 22px;max-width:1500px;margin:0 auto}
+
+/* caixas de vidro */
+.cx{background:var(--painel);border:1px solid var(--linha);border-radius:16px;padding:14px 16px;box-shadow:var(--sombra);
+  backdrop-filter:blur(14px) saturate(120%);-webkit-backdrop-filter:blur(14px) saturate(120%)}
+.cx h2{font-size:20px;color:var(--ambar2);margin-bottom:10px}
+.grade2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grade3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;align-items:start}
+@media(max-width:1000px){.grade2,.grade3{grid-template-columns:1fr}}
+
+.btn{background:var(--painel2);border:1px solid var(--linha);border-radius:10px;padding:8px 14px;cursor:pointer;transition:background .2s,border-color .2s}
+.btn:hover{border-color:var(--ambar);background:rgba(255,255,255,.12)}
+.btn.ambar{background:linear-gradient(180deg,#ead6a6,#d9bd82);color:#2a2236;border:0;font-weight:600}
+.btn.ambar:hover{filter:brightness(1.05)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.cx input,.cx select,.cx textarea{width:100%;background:rgba(10,9,24,.35);border:1px solid var(--linha);border-radius:10px;padding:8px 10px}
+.cx input[type=checkbox],.cx input[type=radio]{width:auto}
+.cx input:focus,.cx select:focus,.cx textarea:focus{outline:none;border-color:var(--ambar)}
+select option{background:#1d1a33;color:var(--texto)}
+label.c{display:block;font-size:13px;color:var(--suave);margin:10px 0 3px}
+.suave{color:var(--suave);font-size:14px}
+.etq{display:inline-block;font-size:12px;color:var(--suave);border:1px solid var(--linha);border-radius:99px;padding:1px 9px;margin-right:4px}
+.item{background:var(--painel2);border:1px solid var(--linha);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.item.sel{border-color:var(--ambar)}
+.item pre{white-space:pre-wrap;font-family:Georgia,serif;font-size:14px;color:var(--suave);margin:6px 0;max-height:130px;overflow:auto}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--linha);background:var(--painel2);border-radius:99px;padding:6px 14px;cursor:pointer;user-select:none}
+.chip.on{background:var(--ambar);color:#2a2236;border-color:var(--ambar)}
+.ok{border-left:4px solid var(--ok);background:var(--painel2);padding:7px 10px;border-radius:0 10px 10px 0}
+.prob{border-left:4px solid var(--erro);background:var(--painel2);padding:7px 10px;margin:6px 0;border-radius:0 10px 10px 0;font-size:14px}
+.prob.aviso{border-color:var(--aviso)}
+.selo{padding:10px 22px 24px;color:var(--suave);font-size:13px}
+table.t{width:100%;border-collapse:collapse;font-size:14px}
+table.t th{text-align:left;color:var(--suave);font-weight:normal;border-bottom:1px solid var(--linha);padding:6px 8px}
+table.t td{border-bottom:1px solid rgba(255,255,255,.06);padding:6px 8px;vertical-align:top}
+.mono{font-family:Consolas,monospace}
+a.btn{color:var(--texto);text-decoration:none;display:inline-block}
+.prob b{display:block;font-size:12px;letter-spacing:.04em;color:var(--suave)}
+audio{width:100%;border-radius:10px}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:rgba(255,255,255,.14);border-radius:10px}::-webkit-scrollbar-track{background:transparent}
+
+/* balão de dica ao passar o mouse (guia.js) */
+.dica-bal{position:fixed;z-index:9500;max-width:320px;padding:8px 12px;border-radius:12px;font:14px/1.4 "Segoe UI",sans-serif;color:#2b2440;
+  background:rgba(242,236,223,.97);box-shadow:0 6px 22px rgba(0,0,0,.45);pointer-events:none;opacity:0;transition:opacity .15s}
+.dica-bal.on{opacity:1}
+.dica-bal::before{content:"✦ ";color:#b08a3e}
+body.sem-movimento *{animation:none!important;transition:none!important}
+
+/* efeito vidro da janela do Windows (06/12/2026): painéis translúcidos com desfoque sobre um fundo de luz suave; sem brilho forte, sem animação */
+html.vidro body{background:radial-gradient(1100px 700px at 12% -5%,rgba(217,179,108,.22),transparent 60%),radial-gradient(900px 640px at 100% 105%,rgba(125,138,165,.20),transparent 60%),#16110c;background-attachment:fixed}
+html.vidro .cx,html.vidro nav.topo{background:rgba(52,43,32,.52);-webkit-backdrop-filter:blur(14px) saturate(1.15);backdrop-filter:blur(14px) saturate(1.15);border-color:rgba(236,210,154,.18)}
+html.vidro .item,html.vidro .prob,html.vidro .ok{background:rgba(70,58,44,.45)}
+html.vidro .cx input,html.vidro .cx select,html.vidro .cx textarea{background:rgba(30,24,18,.55)}

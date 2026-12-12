@@ -1,0 +1,58 @@
+ 
+    
+ Feitiço Guiado · Outra pessoa e casa  
+ .modos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.modo{cursor:pointer}.modo.on{border-color:var(--ambar)}
+.fogo{border-left:4px solid var(--aviso);background:var(--painel2);border-radius:0 8px 8px 0;padding:10px 14px;margin:10px 0}
+#previa{white-space:pre-wrap;font-family:Georgia,serif;background:var(--painel2);border-radius:8px;padding:12px;max-height:320px;overflow:auto}
+@media(max-width:900px){.modos{grid-template-columns:1fr}}   
+  
+ 
+   Outra pessoa e casa 
+   Para quem ouve, para quem pratica em favor de alguém, e para a casa. Aqui nada é gerado sem o que a regra pede, e o Feitiço Guiado  não gera pedido de dominar, obrigar ou prender uma pessoa , com ou sem consentimento. 
+     
+  
+    Consentimento (obrigatório) 
+    A outra pessoa precisa saber e concordar. O nome real dela não é guardado: use só um apelido neutro. 
+    Apelido neutro  
+      Esta pessoa sabe deste áudio e concordou. 
+    Registrar e seguir para Montar     
+    Como fica  Registrado o consentimento, você monta o texto em "Montar" como sempre. Para o modo  para ela ouvir , a voz fala com "você". Para o modo  por ela, à distância , escreva o alvo em terceira pessoa. O áudio exportado sai sem nenhuma informação do seu computador (aba abaixo).  
+  
+  
+    Percurso pela casa 
+     
+    Cômodos (na ordem em que você andaria)   
+    Intenção (opcional, uma frase curta)  
+     Montar percurso   Enviar para Revisar e gerar  
+      
+    Texto do percurso  Escolha os cômodos e monte.  
+  
+   Exportar áudio sem metadados 
+   Copia o áudio sem título, comentário nem caminho do computador, para mandar a outra pessoa. 
+      Baixar sem metadados  
+ 
+ Prática simbólica e de imaginação guiada; não promete efeito sobre outra pessoa. Velas e defumador: nunca deixe aceso sem supervisão. 
+ 
+const $=id=>document.getElementById(id);const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;',' ':'&gt;','"':'&quot;'}[c]));
+let modo='casa', escolhidos=new Set(), ultimo=null;
+async function get(u){return (await fetch(u)).json();}
+async function post(u,b){const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});return r.json();}
+function modoUI(){document.querySelectorAll('.modo').forEach(m=>m.classList.toggle('on',m.dataset.m===modo));$('blocoPessoa').style.display=modo==='casa'?'none':'grid';$('blocoCasa').style.display=modo==='casa'?'grid':'none';}
+(async()=>{
+  const d=await get('/api/v2/casa');$('fogo').textContent=d.aviso_fogo;
+  $('modos').innerHTML=Object.entries(d.modos).map(([k,v])=>`  ${k==='casa'?'Casa':(k==='para_ela_ouvir'?'Para ela ouvir':'Por ela, à distância')}  ${esc(v)}  `).join('');
+  document.querySelectorAll('.modo').forEach(m=>m.onclick=()=>{modo=m.dataset.m;modoUI();});
+  $('comodos').innerHTML=d.comodos.map(c=>` ${c} `).join('');
+  document.querySelectorAll('#comodos .chip').forEach(c=>c.onclick=()=>{c.classList.toggle('on');c.classList.contains('on')?escolhidos.add(c.dataset.c):escolhidos.delete(c.dataset.c);});
+  modoUI();
+  const e=await get('/api/estado');const b=e.biblioteca.slice().reverse();$('item').innerHTML=b.map(x=>` ${esc(x.titulo)} `).join('');
+  if(new URLSearchParams(location.search).get('demo')){['entrada','sala','quarto'].forEach(c=>document.querySelector('#comodos .chip[data-c="'+c+'"]').click());$('intencao').value='que esta casa seja leve e acolhedora';await $('montar').onclick();}
+  const att=()=>{$('exp').href='/api/v2/exportar?item='+encodeURIComponent($('item').value);};$('item').onchange=att;att();
+})();
+$('registrar').onclick=async()=>{const r=await post('/api/v2/casa/consentimento',{modo,alias:$('alias').value,consentiu:$('consente').checked});
+  if(r.ok){$('cmsg').innerHTML='Consentimento registrado.  Ir para Montar → ';}else{$('cmsg').innerHTML=' '+esc(r.erro)+' ';}};
+$('montar').onclick=async()=>{const r=await post('/api/v2/casa/percurso',{modo:'casa',comodos:[...escolhidos],intencao:$('intencao').value});
+  if(r.erro){$('cm').innerHTML=' '+esc(r.erro)+' ';return;}ultimo=r;$('previa').textContent=r.texto;
+  $('cm').textContent=r.bloqueios.length?'Bloqueios: '+r.bloqueios.map(b=>b.codigo).join(', '):'Sem bloqueios · '+(r.resumo.duracao_estimada_s/60).toFixed(1)+' min estimados';$('enviar').disabled=r.bloqueios.length>0;};
+$('enviar').onclick=()=>{sessionStorage.setItem('feitico_montar',JSON.stringify({texto:ultimo.texto,titulo:'Percurso pela casa',categoria:'Limpeza energética'}));location.href='/revisar';};
+   

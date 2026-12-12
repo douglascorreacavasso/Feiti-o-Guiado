@@ -1,0 +1,47 @@
+ 
+    
+ Feitiço Guiado · O que você sentiu  
+ .f{max-width:760px;margin:0 auto}.f .cx{margin-bottom:14px}
+.nit{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.nit .chip{text-align:center;padding:12px 6px;border-radius:12px}.nit .chip small{display:block;color:inherit;opacity:.8;font-size:12px}
+   
+  
+ 
+   O que você sentiu      
+   Nitidez da imagem 
+    
+   1 a 5, em que  1 = nenhuma imagem  e 5 = muito nítida. Atenção: é o  inverso do VVIQ  (lá 1 é "tão vívido quanto a visão" e 5 é "nenhuma imagem"). Não compare o seu número com a literatura. Quem não forma imagem pode marcar 1 sem problema.  
+   Momento mais forte    
+   Emoções    No corpo    
+   Incômodo e sono 
+    Algo me incomodou  Adormeci (isso não conta como falha)  
+   Se incomodou, o que foi? (opcional; não escreva nome de pessoa)    
+   Salvar  Pular (só registra que ouviu)  
+   
+ 
+ 
+const $=id=>document.getElementById(id);
+const q=new URLSearchParams(location.search);const pratica=q.get('pratica');
+let nit=null, momento=null; const emo=new Set(), cor=new Set();
+async function post(u,b){return (await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)})).json();}
+const N=[[1,'nenhuma imagem'],[2,'quase nada'],[3,'média'],[4,'nítida'],[5,'muito nítida']];
+$('nit').innerHTML=N.map(([n,t])=>`  ${n}  ${t}  `).join('');
+document.querySelectorAll('#nit .chip').forEach(c=>c.onclick=()=>{nit=+c.dataset.n;document.querySelectorAll('#nit .chip').forEach(x=>x.classList.toggle('on',x===c));});
+function chips(id,lista,set,unico){ $(id).innerHTML=lista.map(t=>` ${t} `).join('');
+  document.querySelectorAll('#'+id+' .chip').forEach(c=>c.onclick=()=>{
+    if(unico){momento=c.textContent;document.querySelectorAll('#'+id+' .chip').forEach(x=>x.classList.toggle('on',x===c));return;}
+    c.classList.toggle('on');c.classList.contains('on')?set.add(c.textContent):set.delete(c.textContent);});}
+chips('momento',['No começo','No meio','No fim','Não sei'],null,true);
+chips('emocoes',['Calma','Alegria','Gratidão','Esperança','Tristeza','Medo','Raiva','Sono','Nada em especial'],emo);
+chips('corpo',['Relaxado','Pesado','Leve','Calor','Frio','Formigamento','Tensão','Nada em especial'],cor);
+$('incomodo').onclick=()=>$('incomodo').classList.toggle('on');$('adormeci').onclick=()=>$('adormeci').classList.toggle('on');
+if(q.get('esc'))$('msg').innerHTML=' Você usou "Voltar ao corpo agora". Isso foi uma boa escolha. Marque só o que quiser; nada é obrigatório. ';
+async function enviar(pulou){
+  if(!pratica){$('res').textContent='Abra esta ficha pela tela Praticar.';return;}
+  const r=await post('/api/v2/ficha',{pratica,nitidez:pulou?null:nit,momento_forte:momento,emocoes:[...emo],corpo:[...cor],incomodo:$('incomodo').classList.contains('on'),
+    incomodo_texto:$('incTxt').value,adormeci:$('adormeci').classList.contains('on'),pulou});
+  $('res').innerHTML=r.ok?'Salvo no diário.  Ver o diário  ·  Montar outro ':'Erro: '+(r.erro||'não salvou');
+}
+$('salvar').onclick=()=>enviar(false);$('pular').onclick=()=>enviar(true);
+(async()=>{const d=await (await fetch('/api/v2/diario')).json();const p=d.praticas.find(x=>x.pratica===pratica);$('quem').textContent=p?p.titulo+' · '+(p.categoria||''):'';})();
+   

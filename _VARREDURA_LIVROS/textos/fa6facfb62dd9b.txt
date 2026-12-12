@@ -1,0 +1,128 @@
+ 
+    
+ Feitiço Guiado · Mesas do Laboratório  
+ 
+.abasM{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.abasM button{background:var(--painel2);border:1px solid var(--linha);color:var(--texto);border-radius:99px;padding:8px 16px;cursor:pointer;font-size:15px}
+.abasM button.on{border-color:var(--ambar2);color:var(--ambar2)}
+.gradeM{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.cartaoM{background:var(--painel2);border:1px solid var(--linha);border-radius:12px;padding:10px;text-align:center}
+.cartaoM.sel{border-color:var(--ambar2);box-shadow:0 0 0 1px var(--ambar2)}
+.cartaoM img{width:100%;max-width:170px;aspect-ratio:1;object-fit:contain;background:#1a1510;border-radius:8px}
+.cartaoM b{display:block;margin:6px 0 2px;color:var(--ambar2)}
+.cartaoM .suave{font-size:12px;min-height:30px}
+.grupoM{margin:14px 0 6px;color:var(--ambar2);font-family:Georgia,serif;font-size:18px}
+#escolhido{display:none;margin-top:10px}
+#escolhido.on{display:block}
+.rowM{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.rowM select{width:auto;max-width:100%}
+   
+  
+ 
+  
+   Mesas: sigilos, pontos riscados e gráficos de radiestesia 
+   As três mesas moram no  Laboratório Esotérico  (lá se cria, se compara e se testa). Aqui você só  escolhe um desenho pronto  e leva para o seu feitiço: ele aparece na tela Praticar enquanto o áudio toca. Nada é escrito no Laboratório e a frase de um sigilo nunca vem para cá. 
+   
+    Abrir as mesas do Laboratório 
+    conferindo o Laboratório… 
+   
+    
+  
+
+  
+   Escolhido:      tirar 
+   
+    Levar para o próximo feitiço (Montar) 
+    ou anexar a um áudio que já existe: 
+     
+    Anexar a este áudio 
+   
+    
+  
+
+  
+   
+    Sigilos  Pontos riscados (estudo)  Gráficos de radiestesia 
+   
+    
+    Método de desenho: 
+      
+    
+  
+ 
+ Treino de atenção e de símbolos: o programa não mede nem promete efeito no mundo. Pontos riscados são símbolos sagrados de tradições vivas (como a Umbanda): aqui aparecem só como estudo de composição, nunca como ponto de verdade. 
+ 
+const $=id=>document.getElementById(id);
+const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;',' ':'&gt;','"':'&quot;'}[c]));
+let SIG=null, GRA=null, aba='sigilos', ESC=null;
+const uri=svg=>'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
+async function get(u){const r=await fetch(u);return {status:r.status,dados:await r.json()};}
+async function post(u,b){const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});return {status:r.status,dados:await r.json()};}
+function guardarEscolha(e){ESC=e;if(e)sessionStorage.setItem('feitico_anexo',JSON.stringify(e));else sessionStorage.removeItem('feitico_anexo');mostrarEscolha();desenhar();}
+function mostrarEscolha(){$('escolhido').classList.toggle('on',!!ESC);if(ESC)$('escNome').textContent=ESC.nome;}
+async function estado(){
+  const {dados}=await get('/api/v2/lab/estado');
+  $('estadoLab').textContent=dados.aberto?'Laboratório aberto: as mesas estão disponíveis.':'Laboratório fechado: clique em "Abrir as mesas do Laboratório" e espere uns segundos.';
+  return dados.aberto;
+}
+$('abrirLab').onclick=async()=>{
+  $('estadoLab').textContent='abrindo…';const {dados}=await post('/api/v2/lab/abrir',{});
+  if(dados.erro){$('estadoLab').textContent=dados.erro;return;}
+  let n=0;const iv=setInterval(async()=>{n++;const ok=await estado();if(ok||n>20){clearInterval(iv);if(ok)carregar();}},1500);
+};
+async function carregar(){
+  const a=await get('/api/v2/lab/sigilos'),b=await get('/api/v2/lab/graficos');
+  if(a.status!==200||b.status!==200){$('conteudo').innerHTML=` ${esc((a.dados&&a.dados.erro)||(b.dados&&b.dados.erro)||'não foi possível ler o Laboratório')} `;return;}
+  SIG=a.dados;GRA=b.dados;
+  $('avisoGeral').textContent=SIG.aviso_sigilo;
+  const ms=Object.entries(SIG.metodos).filter(([k])=>k!=='ponto');
+  $('metodo').innerHTML=ms.map(([k,v])=>` ${esc(v.nome)}: ${esc(v.resumo)} `).join('');
+  desenhar();
+}
+function cartaoSigilo(it,metodo){
+  const sel=ESC&&ESC.tipo==='sigilo'&&ESC.ref===it.id&&ESC.metodo===metodo;
+  const nome=`${it.nome} · ${SIG.metodos[metodo].nome}`;
+  return `   ${esc(it.nome)}  ${esc(SIG.metodos[metodo].nome)} 
+    Usar  `;
+}
+async function cartaoGrafico(g){
+  const sel=ESC&&ESC.tipo==='grafico'&&ESC.ref===g.id;
+  return `   ${esc(g.nome)}  ${g.posicoes} posições · ${esc(g.para_que).slice(0,70)} 
+    Usar  `;
+}
+async function desenhar(){
+  document.querySelectorAll('#abasM button').forEach(b=>b.classList.toggle('on',b.dataset.a===aba));
+  if(!SIG){return;}
+  $('metodoBox').style.display=aba==='sigilos'?'flex':'none';
+  let html='';
+  if(aba==='sigilos'){
+    $('notaAba').textContent='16 finalidades prontas, desenhadas por fórmula no Laboratório. Cada método dá um desenho diferente para a mesma finalidade.';
+    html=` ${SIG.itens.map(it=>cartaoSigilo(it,$('metodo').value||'letras')).join('')} `;
+  }else if(aba==='pontos'){
+    $('notaAba').textContent=SIG.aviso_ponto;
+    html=` ${SIG.itens.map(it=>cartaoSigilo(it,'ponto')).join('')} `;
+  }else{
+    $('notaAba').textContent=GRA.aviso;
+    const grupos={};GRA.graficos.forEach(g=>(grupos[g.grupo]=grupos[g.grupo]||[]).push(g));
+    for(const [gr,l] of Object.entries(grupos)){html+=` ${esc(gr)}  ${(await Promise.all(l.map(cartaoGrafico))).join('')} `;}
+  }
+  $('conteudo').innerHTML=html;
+  document.querySelectorAll('#conteudo .btn[data-t]').forEach(b=>b.onclick=()=>guardarEscolha({tipo:b.dataset.t,ref:b.dataset.r,metodo:b.dataset.m||null,nome:b.dataset.n}));
+  document.querySelectorAll('#conteudo img[data-g]').forEach(async im=>{const {dados}=await get('/api/v2/lab/grafico?id='+encodeURIComponent(im.dataset.g)+'&largura=260');if(dados.svg)im.src=uri(dados.svg);});
+}
+document.querySelectorAll('#abasM button').forEach(b=>b.onclick=()=>{aba=b.dataset.a;desenhar();});
+$('metodo').onchange=desenhar;
+$('tirar').onclick=()=>guardarEscolha(null);
+$('anexar').onclick=async()=>{
+  if(!ESC){return;}const item=$('audioDestino').value;if(!item){$('msgAnexo').textContent='Escolha um áudio.';return;}
+  const {status,dados}=await post('/api/v2/anexo',{item,tipo:ESC.tipo,ref:ESC.ref,metodo:ESC.metodo});
+  $('msgAnexo').textContent=status===200?'Anexado. Ele aparece na tela Praticar quando você escolher este áudio.':(dados.erro||'não foi possível anexar');
+};
+(async()=>{
+  try{ESC=JSON.parse(sessionStorage.getItem('feitico_anexo')||'null');}catch(e){ESC=null;}mostrarEscolha();
+  const e=await get('/api/v2/estado');const bib=(e.dados.biblioteca||[]).slice().reverse();
+  $('audioDestino').innerHTML=bib.map(x=>` ${esc(x.titulo)} — ${esc(x.categoria)} `).join('');
+  const q=new URLSearchParams(location.search).get('item');if(q)$('audioDestino').value=q;
+  if(await estado())carregar();else $('conteudo').innerHTML=' As mesas aparecem aqui quando o Laboratório estiver aberto. ';
+})();
+   

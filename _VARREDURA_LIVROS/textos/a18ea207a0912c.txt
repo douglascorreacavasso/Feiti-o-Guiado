@@ -1,0 +1,43 @@
+ 
+    
+ Feitiço Guiado · Configurações    
+  
+ 
+  
+    Som 
+    Valores usados na mixagem de cada áudio novo. Fora da faixa, o programa recusa. 
+     
+     Salvar   Voltar ao padrão      
+   
+     Segurança (sempre ligada) 
+     Aviso de cuidado em toda tela e no rodapé  Botão fixo "Voltar ao corpo agora" (Esc) na prática 
+     Conferência que bloqueia antes de gerar  Selo "não vender" nas vozes XTTS (licença CPML) 
+     Estas proteções não têm botão de desligar.  
+     Motor de voz    
+     Lote noturno    
+   
+  
+  
+    Pastas      
+    Cópias  Copia o catálogo, o diário, as configurações, as categorias, os votos e a pronúncia para uma pasta com a data. 
+     Fazer cópia agora     
+  
+ 
+ Prática simbólica e de imaginação guiada; ferramenta de bem-estar, não substitui profissional. 
+ 
+const $=id=>document.getElementById(id);const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;',' ':'&gt;','"':'&quot;'}[c]));
+const ROT={alvo_lufs:'Volume final (LUFS)',teto_dbtp:'Teto do pico (dBTP)',ducking_db:'Queda do fundo quando a voz fala (dB)',ataque_ms:'Ducking: ataque (ms)',soltura_ms:'Ducking: soltura (ms)',fade_entrada_s:'Fade de entrada do fundo (s)',fade_saida_s:'Fade de saída (s)',velocidade:'Velocidade da fala (palavras/min)',pausa_entre:'Pausa entre falas (s)'};
+let PAD=null;
+async function post(u,b){const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});return r.json();}
+async function carregar(){
+  const d=await (await fetch('/api/v2/config')).json();PAD=PAD||d.config;
+  $('campos').innerHTML=Object.entries(d.faixas).map(([k,[lo,hi]])=>` ${ROT[k]}  (${lo} a ${hi})   `).join('');
+  $('motor').innerHTML=`XTTS (neural, placa de vídeo):  ${d.motor.xtts?'disponível':'indisponível'}  Piper (experimental):  ${d.motor.piper?'disponível':'indisponível'}  Voz do Windows:  sempre  FFmpeg (MP3 e medidas):  ${d.ffmpeg?'achado':'não achado'} `;
+  const f=d.ficha_308;$('lote').innerHTML=`Os 308 áudios dos roteiros entram pela fila do executor (uma geração por vez, respeitando a trava de processo pesado), nunca por um processo próprio. Estado da ficha agora:  ${esc(f.status||'—')}  — ${esc(f.motivo||'')}. Sem a placa livre o lote espera a trava.`;
+  $('pastas').innerHTML=Object.entries(d.pastas).map(([k,v])=>`  ${k}  ${esc(v)}  `).join('');
+}
+$('salvar').onclick=async()=>{const o={};document.querySelectorAll('#campos input').forEach(i=>o[i.dataset.k]=i.value);const r=await post('/api/v2/config',o);$('msg').textContent=r.ok?'Salvo.':r.erros.join('; ');carregar();};
+$('padrao').onclick=async()=>{const r=await post('/api/v2/config',{alvo_lufs:-16,teto_dbtp:-1,ducking_db:6,ataque_ms:80,soltura_ms:600,fade_entrada_s:2,fade_saida_s:5,velocidade:112,pausa_entre:3});$('msg').textContent=r.ok?'Padrão restaurado.':r.erros.join('; ');carregar();};
+$('copia').onclick=async()=>{const r=await post('/api/v2/copia',{});$('cm').textContent=r.ok?`Cópia feita (${r.arquivos} arquivos) em ${r.pasta}`:r.erro;};
+carregar();
+   

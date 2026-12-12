@@ -1,0 +1,951 @@
+{\rtf1\ansi\ansicpg1252\uc1 \deff28\deflang1046\deflangfe1046{\fonttbl{\f0\froman\fcharset0\fprq2{\*\panose 02020603050405020304}Times New Roman{\*\falt Times New Roman};} 
+{\f28\fswiss\fcharset0\fprq2{\*\panose 020b0604030504040204}Verdana{\*\falt Verdana};}{\f29\froman\fcharset238\fprq2 Times New Roman CE{\*\falt Times New Roman};}{\f30\froman\fcharset204\fprq2 Times New Roman Cyr{\*\falt Times New Roman};} 
+{\f32\froman\fcharset161\fprq2 Times New Roman Greek{\*\falt Times New Roman};}{\f33\froman\fcharset162\fprq2 Times New Roman Tur{\*\falt Times New Roman};}{\f34\froman\fcharset177\fprq2 Times New Roman (Hebrew){\*\falt Times New Roman};} 
+{\f35\froman\fcharset178\fprq2 Times New Roman (Arabic){\*\falt Times New Roman};}{\f36\froman\fcharset186\fprq2 Times New Roman Baltic{\*\falt Times New Roman};}{\f253\fswiss\fcharset238\fprq2 Verdana CE{\*\falt Verdana};} 
+{\f254\fswiss\fcharset204\fprq2 Verdana Cyr{\*\falt Verdana};}{\f256\fswiss\fcharset161\fprq2 Verdana Greek{\*\falt Verdana};}{\f257\fswiss\fcharset162\fprq2 Verdana Tur{\*\falt Verdana};}{\f260\fswiss\fcharset186\fprq2 Verdana Baltic{\*\falt Verdana};}} 
+{\colortbl;\red0\green0\blue0;\red0\green0\blue255;\red0\green255\blue255;\red0\green255\blue0;\red255\green0\blue255;\red255\green0\blue0;\red255\green255\blue0;\red255\green255\blue255;\red0\green0\blue128;\red0\green128\blue128;\red0\green128\blue0; 
+\red128\green0\blue128;\red128\green0\blue0;\red128\green128\blue0;\red128\green128\blue128;\red192\green192\blue192;\red63\green93\blue93;\red67\green93\blue93;}{\stylesheet{\ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0  
+\f28\fs24\lang1046\langfe1046\cgrid\langnp1046\langfenp1046 \snext15 Normal;}{\s1\ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang1046\langfe1046\cgrid\langnp1046\langfenp1046 \sbasedon15 \snext15 heading 1;}{\*\cs10 \additive  
+Default Paragraph Font;}{\s15\ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\cf1\lang1046\langfe1046\cgrid\langnp1046\langfenp1046 \snext15 Default;}{\s16\ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0  
+\f28\fs24\lang1046\langfe1046\cgrid\langnp1046\langfenp1046 \sbasedon15 \snext15 Body Text;}{\*\cs17 \additive \cf1 Hyperlink;}{\s18\ql \li0\ri0\sb100\sa100\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang1046\langfe1046\cgrid\langnp1046\langfenp1046  
+\sbasedon15 \snext15 Normal (Web);}}{\info{\title Feitios & Rituais}{\author Sophie Sch\'e4fer}{\operator rafael}{\creatim\yr2004\mo4\dy16\hr12\min3}{\revtim\yr2004\mo11\dy16\hr19\min33}{\version2}{\edmins1}{\nofpages24}{\nofwords6698}{\nofchars38179} 
+{\nofcharsws46886}{\vern8249}}\margl1701\margr1701\margt1417\margb1417 \widowctrl\ftnbj\aenddoc\hyphhotz425\noxlattoyen\expshrtn\noultrlspc\dntblnsbdb\nospaceforul\hyphcaps0\horzdoc\dghspace120\dgvspace120\dghorigin1701\dgvorigin1984\dghshow0\dgvshow3 
+\jcompress\viewkind1\viewscale83\viewzk2\nolnhtadjtbl \fet0\sectd \linex0\sectdefaultcl {\*\pnseclvl1\pnucrm\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl2\pnucltr\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl3 
+\pndec\pnstart1\pnindent720\pnhang{\pntxta .}}{\*\pnseclvl4\pnlcltr\pnstart1\pnindent720\pnhang{\pntxta )}}{\*\pnseclvl5\pndec\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl6\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}} 
+{\*\pnseclvl7\pnlcrm\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl8\pnlcltr\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}{\*\pnseclvl9\pnlcrm\pnstart1\pnindent720\pnhang{\pntxtb (}{\pntxta )}}\pard\plain  
+\ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang1046\langfe1046\cgrid\langnp1046\langfenp1046 {\cf1   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par }\pard\plain \s1\qc \li0\ri0\nowidctlpar\faauto\outlinelevel0\rin0\lin0\itap0 \f28\fs24\lang1046\langfe1046\cgrid\langnp1046\langfenp1046 {\b\fs84\cf1 Feiti\'e7os & Rituais }{\fs84\cf1  
+\par }\pard\plain \s16\qc \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang1046\langfe1046\cgrid\langnp1046\langfenp1046 {\b\fs28\cf1  }{\b\fs26\cf1  }{\fs26\cf1  
+\par }{\b\fs28\cf1  }{\fs28\cf1  
+\par }{\b\fs28\cf1  }{\fs28\cf1  
+\par }{\b\fs28\cf1  }{\fs28\cf1  
+\par }{\b\fs28\cf1  }{\fs28\cf1  
+\par }{\b\fs28\cf1  }{\fs28\cf1  
+\par }{\b\fs28\cf1  }{\fs28\cf1  
+\par }{\b\fs28\cf1  }{\fs28\cf1  
+\par }\pard\plain \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang1046\langfe1046\cgrid\langnp1046\langfenp1046 {\f0\cf1  
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par }\pard\plain \s18\qr \li0\ri0\sb100\sa100\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang1046\langfe1046\cgrid\langnp1046\langfenp1046 {\b\f0\fs68\cf1  }{\f0\fs68\cf1  
+\par }\pard \s18\qj \li0\ri0\sb100\sa100\nowidctlpar\faauto\rin0\lin0\itap0 {\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }{\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }\pard \s18\qr \li0\ri0\sb100\sa100\nowidctlpar\faauto\rin0\lin0\itap0 {\fs20\cf1 Este documento \'e9 dedicado a todos aqueles   
+\par que buscam a Verdade, a Paz,   
+\par a Harmonia, e o Amor   
+\par em suas vidas,   
+\par por interm\'e9dio da Grande M\'e3e   
+\par e Seu Consorte.   
+\par Sem causar mal a ningu\'e9m.  
+\par Que assim seja.  
+\par }\pard \s18\qj \li0\ri0\sb100\sa100\nowidctlpar\faauto\rin0\lin0\itap0 {\b\f0\fs28\cf1  }{\f0\fs28\cf1  
+\par }\pard \s18\qr \li0\ri0\sb100\sa100\nowidctlpar\faauto\rin0\lin0\itap0 {\b\f0\fs68\cf1  }{\f0\fs68\cf1  
+\par }{\b\f0\fs68\cf1  }{\f0\fs68\cf1  
+\par }\pard\plain \ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\lang1046\langfe1046\cgrid\langnp1046\langfenp1046 {\fs20\cf1   
+\par   
+\par  }{\b\fs20\cf1 Feiti\'e7os - Diversos }{\fs20\cf1  
+\par }\pard \qj \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 {\fs20\cf1   
+\par }{\fs20\ul\cf1 Para quebrar um feiti\'e7o lan\'e7ado contra voc\'ea }{\fs20\cf1  
+\par   
+\par Ingredientes:  
+\par   
+\par - 1 punhado de cascas de alho;  
+\par - 1 punhado de resina de mirra;  
+\par - 1 punhado de resina de benjoim;  
+\par - 1 pil\'e3o;  
+\par - 1 folha de papel;  
+\par - 1 l\'e1pis;  
+\par   
+\par Dia para realiza\'e7\'e3o: 1\'ba Dia da Lua Minguante  
+\par   
+\par Pegue a folha de papel e com o l\'e1pis escreva o nome da pessoa que lan\'e7ou um feiti\'e7o sobre voc\'ea e reserve; Coloque no pil\'e3o todos os ingredientes e triture at\'e9 virar p\'f3. Feito isto, reserve.  
+\par   
+\par Espalhe o p\'f3 sobre o nome da pessoa. Enquanto faz isso mentalize a pessoa. Quando tiver espalhado o p\'f3 diga em voz alta com toda sua for\'e7a: "Lua poderosa que mingua, desfa\'e7a a imundice que contra mim (Nome da Pessoa) lan\'e7 
+ou Troco? ...quem sou eu para devolver? Deixo nas m\'e3os dos Antigos para que decidam pelo que \'e9 certo fazer! Pelo poder do 3 vezes o 3 Que assim seja e assim se fa\'e7a".  
+\par   
+\par Feito isto, embrulhe o p\'f3 no papel e queime no caldeir\'e3o. Quando tudo estiver bem queimado, recolha e jogue tudo num jardim ou bosque distante de sua casa. Deixe o local sem olhar para tr\'e1s.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o contra um cora\'e7\'e3o partido }{\fs20\cf1  
+\par   
+\par N\'e3o d\'e1 para trabalhar bem quando se est\'e1 com o cora\'e7\'e3o partido. Se o corpo emocional n\'e3o estiver bem, certamente, afetar\'e1 o f\'edsico com dores de cabe\'e7a, resfriados, ou v\'e1rios outros desconfortos. Todos esses estados s\'e3o met 
+\'e1foras f\'edsicas de um cora\'e7\'e3o infeliz.  
+\par Se voc\'ea ficou decepcionada com algu\'e9m, se terminou algum relacionamento e est\'e1 se sentindo s\'f3 e tra\'edda, fa\'e7a este pequeno feiti\'e7o. Pegue \'f3leo de l\'edrio (n\'e3o o qu\'edmico, mas o natural). Ponha numa pequena bola de algod\'e3 
+o, segure-a, v\'e1 at\'e9 a janela e olhe a lua   
+\par crescente ou minguante. Inale o perfume do l\'edrio no algod\'e3o aquecido pela sua m\'e3o e diga:  
+\par   
+\par "Nunca estou s\'f3.  
+\par Estou rodeada de amor da Divina M\'e3e,  
+\par a Senhora das florestas, das fontes e das flores.  
+\par Nunca me desespero,  
+\par Pois sou amada pela Divina M\'e3e,  
+\par E ela est\'e1 sempre me enviando suas b\'ean\'e7\'e3os.  
+\par Nunca estou s\'f3 ou desesperada.  
+\par Os esp\'edritos de meus ancestrais me guardam.  
+\par Sou amada e aben\'e7oada para todo o sempre."  
+\par   
+\par N\'e3o se apresse ao inalar o perfume. Esse feiti\'e7o deve ser feito com calma. Se quiser, pode usar o perfume de l\'edrio durante o dia para n\'e3o se esquecer de quem \'e9 voc\'ea. Esse perfume \'e9 indicado para as pessoas que n\'e3 
+o conseguem mostrar seus sentimentos, dividi-los com os outros ou pedir ajuda. O l\'edrio \'e9 a flor preferida da Deusa, que sobrevive aos tempos modernos como s\'edmbolo sagrado da Virgem Aben\'e7oada.  
+\par   
+\par Fonte: 'A Deusa no Escrit\'f3rio', de Zsuzsanna Budapest, p\'e1g. 56  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para quebrar um feiti\'e7o a voc\'ea lan\'e7ado }{\fs20\cf1  
+\par   
+\par Ingredientes:  
+\par    
+\par - 1 punhado se s\'e2ndalo mo\'eddo  
+\par - 1 punhado de folhas trituradas de mirra  
+\par - 1 folha de papel com o nome de seus inimigos.  
+\par   
+\par Realize este feiti\'e7o no primeiro dia da lua minguante,de prefer\'eancia quando ela se encontrar no signo de Escorpi\'e3o.Pegue a folha de papel e sobre ela espalhe o p\'f3 de s\'e2ndalo e a mirra,repetindo por nove vezes o seguinte encantamento:  
+ 
+\par   
+\par \'93Lua que tudo leva  
+\par Lua que tudo desfaz  
+\par Leva longe toda treva  
+\par E o n\'f3 do feiti\'e7o desfaz!\'94  
+\par   
+\par Ap\'f3s ter repetido por noves vezes este encantamento,leve a folha de papel at\'e9 um jardim distante de sua casa e enterre bem fundo.Volte para sua casa sem olhar para tr\'e1s.Com toda certeza,o feiti\'e7o lan\'e7ado contra voc\'ea voltar\'e1 para as m 
+\'e3os de quem enviou.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o do vento }{\fs20\cf1  
+\par (para maldi\'e7\'f5es jogadas oralmente, as tradicionais pragas)  
+\par   
+\par Um dia com muito vento, pegue um pouco de a\'e7\'facar , sal e farinha de trigo, coloque tudo na palma da m\'e3o e enquanto o vento leva, repita: "VENTO QUE SOPRA NOS CAMPOS , VENTO QUE CARREGA AS SEMENTES, LEVA A MALDI\'c7\'c3 
+O A MIM ENVIADA E QUE A ALEGRIA NA MINHA VIDA TU VENTES. E QUE ASSIM SEJA E QUE ASSIM SE FA\'c7A"  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Para repelir energias negativas }{\fs20\cf1  
+\par   
+\par Material necess\'e1rio:  
+\par   
+\par - Espelho  
+\par - Vela preta  
+\par - Vela branca  
+\par - Incenso  
+\par   
+\par Coloque um espelho diante de si. Sente-se \'e0 sua frente. Acenda as duas velas em frente ao espelho e medite durante um momento, concentrando-se em purificar as suas energias. Repita isto durante tr\'eas noites seguidas. Tente tamb\'e9 
+m queimar pau de canela, gard\'eanias ou incenso de s\'e2ndalo. Lembre-se que as velas devem ser apagadas com os dedos. Depois da terceira e \'faltima noite, enterre a cera que sobrou das velas.  
+\par   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Prote\'e7\'e3o Espiritual  }{\fs20\cf1  
+\par   
+\par Podemos buscar a prote\'e7\'e3o do Mundo dos Esp\'edritos de tr\'eas formas tradicionais: atrav\'e9s da ora\'e7\'e3o, do ritual e do retiro. A ora\'e7\'e3o estabele\'e7a uma conversa entre a alma do Homem e a Alma da Natureza. O ritual \'e9 
+ a conversa da alma da Natureza com a alma do Homem. O retiro, que deve ser feito no campo, \'e9 a volta do Homem para o aconchego do seio da Grande M\'e3e.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Defesa \'cdntima }{\fs20\cf1  
+\par   
+\par Para proteger o quarto de m\'e1s influencias ferva uma rosa vermelha junto com folhas de limoeiro e borrife pelos quatro cantos e na cama onde voc\'ea dorme. Isso transforma o quarto num lugar seguro e defendido.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Magia Mim\'e9tica }{\fs20\cf1  
+\par   
+\par Sente-se no ch\'e3o e coloque os joelhos o mais pr\'f3ximo poss\'edvel da cabe\'e7a. Cruze os bra\'e7os em torno das pernas e feche os olhos. Sinta-se como um ouri\'e7o e seus espinhos, uma serpente enrodilhada ou uma p\'e9rola dentro da ostra... Esta  
+\'e9 uma postura de prote\'e7\'e3o m\'e1gica. Use-a sempre acompanhada da imagem mental desses animais quando necessitar de isolamento e concentra\'e7\'e3o.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Sortil\'e9gio Protetor do Lar }{\fs20\cf1  
+\par   
+\par Melhor dia: ter\'e7a-feira  
+\par Melhor lua: minguante  
+\par   
+\par Material necess\'e1rio:   
+\par   
+\par - 1 vidro com tampa, pintado de preto   
+\par - v\'e1rios instrumentos de ferro e metal pontiagudos   
+\par - 1 turmalina negra   
+\par - 1 obsidiana   
+\par - 1 \'f4nix   
+\par - 1 vela preta  
+\par   
+\par Procedimento:   
+\par   
+\par Coloque tudo que foi dito no vidro. Feche-o. Acenda a vela preta sobre a tampa, ent\'e3o diga:  
+\par    
+\par "Eu pe\'e7o aos Deuses da prote\'e7\'e3o   
+\par Para que estejam presentes comigo.   
+\par Que este feiti\'e7o seja atado, Para proteger a minha casa   
+\par E todos aqueles que vivem comigo.   
+\par Pelo poder do 3 vezes o 3 , Que assim seja , E que assim se fa\'e7a!"  
+\par    
+\par Coloque o vidro em cima da porta de entrada de sua casa. Jamais revele aquilo que existe dentro dele.  
+\par   
+\par   
+\par   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Para afastar um mal que nos incomoda}{\fs20\cf1  
+\par   
+\par Escreva as palavras-chaves desse problema em uma vela branca, de prefer\'eancia com mais de 20cm. Acenda a vela e pe\'e7a aos seres do fogo que queimem esse mal que voc\'ea quer destruir. Quando a vela acabar, seus problemas terminar\'e3 
+o. Assim conta uma antiga tradi\'e7\'e3o da bruxaria galesa.  
+\par   
+\par   
+\par Toda planta possui seu elemental pr\'f3prio. Se voc\'ea tem vasos com plantas em casa e quer conquistar a simpatia do duende que ali habita coloque no vaso balinhas coloridas, amoras ou outras pequenas frutinhas. Dizem que assim eles ficam t\'e3 
+o felizes que trazem alegria e prote\'e7\'e3o para o lar.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Amuleto contra mau-olhado }{\fs20\cf1  
+\par   
+\par Guarde pregos, agulhas e outros objetos pontiagudos dentro de um pote fosco e lacre-o hermeticamente. Coloque-o em um lugar bem vis\'edvel da sua casa, mas jamais revele seu conte\'fado. Este \'e9 um dos mais potentes amuletos contra   
+\par mau-olhado para nosso lar ou ambiente de trabalho.  
+\par   
+\par   
+\par Dois pedacinhos de canela colocados em forma de cruz na porta ou atr\'e1s da escrivaninha formam um bom amuleto protetor para seu local de trabalho. A canela \'e9 consagrada ao Sol e esta afasta as trevas.  
+\par   
+\par   
+\par Uma boa maneira de afugentar as energias negativas de sua casa \'e9 colocando na porta de entrada o desenho de uma espiral ou pendurando uma espiral de prata. A espiral \'e9 um s\'edmbolo da Deusa e funciona como uma armadilha que aprisiona todas as for 
+\'e7as negativas.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para a prote\'e7\'e3o do lar }{\fs20\cf1  
+\par   
+\par Este feiti\'e7o aprisionar\'e1 entidades negativas antes que possam afetar a harmonia de sua casa. Apanhe um peda\'e7o de papel branco. Ao escrever as palavras abaixo nele, escreva-as em espiral, da borda externa para o centro   
+\par do papel.  
+\par   
+\par Escreva: "Todos voc\'eas esp\'edritos intrusos e desarmoniosos, s\'e3o atra\'eddos para esta armadilha. Do centro voc\'eas s\'f3 pode retornar para o local de onde vieram".  
+\par   
+\par Deixe-o sob o capacho da sua porta frontal. Se algu\'e9m entrar trazendo tais criaturas, eles ser\'e3o aprisionados na porta. Esse \'e9 um sistema muito antigo, usado pelos povos da Mesopot\'e2mia.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Canto Protetivo }{\fs20\cf1  
+\par   
+\par Visualize um c\'edrculo triplo de luz arroxeada ao redor de seu corpo enquanto canta:  
+\par   
+\par Estou Protegido por seu poder,  
+\par \'d3 Graciosa Deusa, de dia e \'e0 noite.  
+\par   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Gesto Protetor  }{\fs20\cf1  
+\par   
+\par Voc\'ea est\'e1 num lugar p\'fablico e sente que precisa isolar-se do ambiente. O que fazer? Ponha as m\'e3os para tr\'e1s e segure com a m\'e3o esquerda o polegar direito e com a m\'e3o direita o polegar esquerdo. Aperte bem para sentir a pulsa\'e7\'e3 
+o. Pronto, voc\'ea fechou-se interiormente e est\'e1 em seguran\'e7a. Sinta o pulsar dos dedos e a tranq\'fcilidade crescendo, crescendo...  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Talism\'e3 para neutralizar feiti\'e7os }{\fs20\cf1  
+\par   
+\par Melhor dia: segunda-feira ou ter\'e7a-feira   
+\par Melhor lua: minguante ou Lua nova (3 dias ou mais ap\'f3s sua entrada)  
+\par   
+\par Material necess\'e1rio:    
+\par   
+\par - 1 saquinho preto   
+\par - 1 turmalina negra   
+\par - 1 quartzo branco   
+\par - 1 obsidiana   
+\par - 1 pedra da lua   
+\par - 1 hematita   
+\par - 1 pedra olho de gato   
+\par - 1 granada   
+\par - mandr\'e1gora ou ginseng   
+\par - artem\'edsia seca   
+\par - alfazema   
+\par - alecrim   
+\par - louro   
+\par - verbena   
+\par - erva doce   
+\par - 1 pentagrama pequeno de metal   
+\par - fita e linha preta  
+\par   
+\par Procedimento:   
+\par   
+\par Energize todas as pedras deixando-as 24h. na \'e1gua com sal, 24h. em baixo da terra e 10 minutos no sol. Ap\'f3s energiz\'e1-las, coloque-as no saquinho pedindo aos Deuses que todos os malef\'edcios e energias e energias   
+\par negativas sejam afastados do seu caminho. E ent\'e3o, colocando pedra, por pedra no saquinho diga para cada uma: \'93 Turmalina negra, para neutraliza\'e7\'e3o das energias negativas, Quartzo branco, para estabilidade Obsidiana, para absor\'e7\'e3 
+o das energias mal\'e9ficas Pedra da Lua, para poder e magia Hematita, para combater as influ\'eancias contr\'e1rias Olho de gato, para prote\'e7\'e3o Granada, para supera\'e7\'e3o das dificuldades\'94 Coloque ent\'e3o as ervas no saquinho, pedindo  
+para que elas possam trabalhar energeticamente \'e0 seu favor, lhe protegendo. De 7 n\'f3s na fita preta pedindo prote\'e7\'e3o, coloque-a no saquinho e feche-o. Com a linha preta costure o pentagrama de metal do lado de fora, de forma que fique bem vis 
+\'edvel. Consagre magicamente este talism\'e3.  
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Para prote\'e7\'e3o }{\fs20\cf1  
+\par   
+\par A melissa afasta os pesadelos e confere sonhos alegres quando colocada debaixo do travesseiro. Ela deve ser usada seca e guardada num saquinho de algod\'e3o ou seda branca. Com ela se fabrica tamb\'e9m uma coroa de ramos secos para ser usada em medita\'e7 
+\'e3o e trabalhos m\'e1gicos. Esta coroa vegetal evita maus pensamentos e protege contra influ\'eancias estranhas vindas de fora.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para achar um emprego }{\fs20\cf1  
+\par   
+\par Ser\'e3o necess\'e1rios:  
+\par   
+\par - 1 vela astral para representar voc\'ea mesma  
+\par - 1 vela verde para a prosperidade  
+\par - 1 vela preta para remover obst\'e1culos e  
+\par - 1 vela marrom para o emprego propriamente dito.  
+\par (Cada vela deve ser colocada num suporte).  
+\par - \'f3leo de patchuli e de canela para as velas.  
+\par   
+\par Acenda um bom incenso de prosperidade. Unte a vela preta da base ao pavio com o \'f3leo de patchuli; coloque-a num suporte. Limpe o \'f3leo de patchuli das m\'e3os; ele n\'e3o deve estar nas outras velas. Unte as velas verde, marrom e astral do pavio \'e0 
+ base com o \'f3leo de canela e coloque-as num suportes. Coloque a vela preta no centro de seu local de trabalho, a marrom \'e0 esquerda e a verde \'e0 direita. Deixe a vela astral acima da vela preta. As velas devem estar sobre uma superf\'ed 
+cie segura, pois dever\'e3o queimar por completo.  
+\par   
+\par Acenda a vela astral e diga:  
+\par   
+\par "Eu pe\'e7o mudan\'e7as; \'e9 meu direito. Abra caminho, limpe minha vis\'e3o".  
+\par   
+\par Acenda a vela preta e diga:  
+\par   
+\par "O azar foge. Os obst\'e1culos caem. Os invejosos desaparecem! Ou\'e7am meu chamado!"  
+\par   
+\par Acenda a vela verde e diga:  
+\par   
+\par "Boa sorte e prosperidade s\'e3o minhas. Ajudem-me, \'f3 Grandes. Venham a mim".  
+\par   
+\par Acenda a vela marrom e diga:  
+\par   
+\par "Vejo oportunidades ,trabalho e recompensas. E o que desejo dever\'e1 acontecer".  
+\par   
+\par Deixe as velas queimando completamente e livre-se da cera depois. Todas as noites, durante uma semana, ou at\'e9 que a vela se acabe, acenda uma segunda vela marrom por nove minutos enquanto medita e obt\'e9m equil\'ed 
+brio preparando-se para o bem, e certamente o emprego vir\'e1. Durante esse per\'edodo procure ativamente por um emprego. Ou\'e7a suas premoni\'e7\'f5es e siga qualquer dica.  
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para obter sucesso financeiro }{\fs20\cf1  
+\par   
+\par Ingredientes:  
+\par   
+\par - Uma nota de qualquer valor  
+\par - Uma pequena pedra de pirita  
+\par - Um punhado de Sal  
+\par   
+\par Preparo:  
+\par   
+\par Deixe a pirita dormir por tr\'eas dias imersa no sal, no 4\'ba dia segure-a com firmeza imagine a pedra vibrando em sua m\'e3o e fa\'e7a seu pedido, voc\'ea sentir\'e1 uma leve tontura, agrade\'e7a a m\'e3 
+e Terra coloque a nota em baixo da pirita, e logo o dinheiro esperado vir\'e1 deixe em um local secreto at\'e9 que consiga a quantia desejada.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o de Amor }{\fs20\cf1  
+\par   
+\par - 1 garrafa de vinho tinto   
+\par - 1 colher de sopa de mel   
+\par - 10 gramas de p\'e9talas frescas de rosa vermelhas   
+\par - 2 pequenos quartzo rosa   
+\par - 9 gotas de orvalho   
+\par - 1 pitada de canela em p\'f3   
+\par   
+\par Procedimento:   
+\par   
+\par Realize esse feiti\'e7o numa noite de lua crescente ,  de prefer\'eancia quando ela se encontra no seu signo de escorpi\'e3o.   
+\par Retire todo vinho da garrafa e coloque-o em seu caldeir\'e3o .Aos poucos acrescente os outros ingredientes , tomando o cuidado de, a a cada um colocado , repetir o seguinte encantamento:   
+\par   
+\par "Que a lua enfeitice a bebida,   
+\par que as estrelas a tragam pra mim.   
+\par Que Circe nela habite, rosa no jardim!"   
+\par   
+\par Ap\'f3s colocar o ultimo ingrediente, pegue sua colher de pau e misture a bebida por nove vezes , repetindo o mesmo encantamento. Coloque tudo de volta \'e0 
+ garrafa , arrolhando-a muito bem . deixe a garrafa tomar sereno de sete luas retirando-a sempre antes do nascer do sol.  Passado o per\'edodo de tempo exigido , coe a bebida, recolocando depo 
+is o  vinho coado na garrafa, com as duas  pedrinhas de quartzo. Arrolhe e guarde-a em um lugar longe do alcance de terceiros, ofere\'e7a esse vinho a pessoa desejada, lembrando-se de repetir o encantamento na hora em servi-lo . com certeza voc\'ea 
+ conquistara  quem deseja!   
+\par   
+\par Tamb\'e9m n\'e3o deves esquecer a lei tr\'edplice...   
+\par   
+\par Obs.: o encantamento apresentado pode ser substitu\'eddo por um outro que voc\'ea mesmo pode escrever.  
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Glamour }{\fs20\cf1  
+\par   
+\par No filme "The Craft" de 1996 podemos ver um feiti\'e7o que permitia que uma pessoa mudasse radicalmente as caracter\'edsticas da apar\'eancia para se disfar\'e7ar. Elas se referiram ao feiti\'e7o como "glamour", e fizeram parecer muito f\'e1 
+cil. Como a maioria das coisas retratadas por Hollywood, o feiti\'e7o muito simplificado, embora continue baseado num principio celta.  
+\par   
+\par Quando os celtas chegaram \'e0 Irlanda, as lendas nos dizem que eles encontraram a Emerald Isle habitada por uma ra\'e7a divina de seres chamados de Tuatha De Danaan. Incapazes de impedir a invas\'e3o, os Tuatha f 
+oram para o subsolo da terra e se tornaram uma ra\'e7a fe\'e9rica m\'edtica da Irlanda. Existem est\'f3rias sobre seres m\'e1gicos que andam entre os homens e se disfar\'e7am em momentos de perigo.  
+\par   
+\par Isto ficou conhecido como glamoury, o v\'e9u de ilus\'e3o que os Danaan usavam quando precisavam se proteger dos humanos. A palavra se modernizou para o ingl\'eas glamour, um termo usado geralmente para mulheres bem arrumadas, ou seja, usando um v\'e9 
+u de ilus\'e3o.  
+\par   
+\par O glamoury ainda faz parte dos feiti\'e7os celtas. Mesmo que o prop\'f3sito original tenha sido esquecido. Esta era a vers\'e3o celta da shapeshifting . Enquanto sob o v\'e9 
+u encantado do glamour nos podemos nos tornar as deidades dentro de um ritual. Podemos usa-lo para nos mesclar ao ch\'e3o, ficando praticamente invis\'edveis, ou nos mudar de forma que realcemos nosso carisma.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 O Feiti\'e7o }{\fs20\cf1  
+\par   
+\par Para fazer este ultimo tipo de glamour voc\'ea precisar\'e1:  
+\par   
+\par 1. de um espelho (de prefer\'eancia um utilizado apenas para prop\'f3sitos m\'e1gikos),  
+\par 2. uma vela vermelha  
+\par 3. uma vela verde  
+\par 4. alguma coisa que possa ser o talism\'e3 que ativar\'e1 o feiti\'e7o. Um colar \'e9 o ideal, pois ele fica no centro do corpo e pode ser visto por todos. Pe\'e7as de prata funcionam bem e tamb\'e9m j\'f3 
+ias com diamantes, opalas e jade. Seu perfume preferido tamb\'e9m funciona bem neste caso.  
+\par   
+\par Procedimento  
+\par   
+\par Fa\'e7a o feiti\'e7o \'e0 noite, com tanta escurid\'e3o quanto for poss\'edvel. Feche um pequeno circulo e sente-se no meio, de frente para o oeste, o centro tradicional celta para os Tuatha.  
+\par   
+\par Coloque o espelho na sua frente com as velas atr\'e1s de voc\'ea, uma de cada lado, formando um tri\'e2ngulo com voc\'ea no meio.  
+\par   
+\par A vela verde \'e9 a vela do planeta V\'eanus, que rege a beleza pessoal.  
+\par   
+\par A vela vermelha tem a cor da paix\'e3o e ir\'e1 ajudar a projetar seu carisma.  
+\par   
+\par Mantenha essas associa\'e7\'f5es em mente, mas mantenha as velas fora de vista. A id\'e9ia \'e9 ter um pouco de luz para que se veja no espelho, mas n\'e3o o suficiente para que ela esteja clara no reflexo.  
+\par   
+\par Peque o amuleto e o segure firme entre as m\'e3os, respire fundo algumas vezes e relaxe, olhe ent\'e3o para o espelho e visualize sua imagem mudando para aquilo que voc\'ea 
+ quer. Ao fazer isso, jogue a energia no amuleto a medida em que sua imagem muda, pois este amuleto ser\'e1 o que ativar\'e1 o feiti\'e7o.  
+\par   
+\par N\'e3o se assuste se a imagem parecer tomar vida pr\'f3pria.  
+\par   
+\par Quando estiver satisfeita com a imagem que voc\'ea moldou no espelho, coloque o amuleto sobre a \'e1rea card\'edaca e jogue a energia dentro dele. Visualize que ele se torna o ativador do feiti\'e7o sempre usa-lo. Sele o feiti\'e7o repetindo a rima:  
+ 
+\par   
+\par }{\fs20\cf1\lang1033\langfe1046\langnp1033 "From burrow dark and lake-world deep,  
+\par Faeries slumbering rise from sleep,  
+\par Sometimes here, now sometimes there,  
+\par What I will is the face I wear".  
+\par   
+\par }{\fs20\cf1 Apague as velas as proteja para que a energia n\'e3o disperse at\'e9 que o feiti\'e7o seja feito novamente. Repita o feiti\'e7o sempre que achar necess\'e1rio para refor\'e7ar a imagem que voc\'ea quer projetar.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Sortil\'e9gio das velas pretas para dinheiro }{\fs20\cf1  
+\par   
+\par Melhor dia: sexta-feira ou quinta-feira   
+\par Melhor lua: cheia ou crescente   
+\par   
+\par Material necess\'e1rio:   
+\par   
+\par - 2 velas pretas   
+\par - \'f3leo essencial de s\'e2ndalo, cravo ou alm\'edscar   
+\par   
+\par Procedimento:   
+\par   
+\par Com o Punhal, grave nas duas velas palavras ligadas \'e0 estabilidade material como: DINHEIRO, FORTUNA, RIQUEZAS, SUCESSO, PROSPERIDADE, etc. Acenda as duas velas e segure-as nas 2 m\'e3os fortemente, sempre mentalizando aquilo que voc\'ea 
+ quer. Quando os dedos come\'e7arem \'e0 pulsar apague as duas velas, sem assopr\'e1-las. Repita o processo com as mesmas velas durante 7 dias, seguidos, ap\'f3s os quais elas dever\'e3o queimar at\'e9 o fim.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Sortil\'e9gio do vinho para dinheiro }{\fs20\cf1  
+\par   
+\par Melhor dia: quinta-feira   
+\par Melhor lua: cheia ou crescente   
+\par   
+\par Material necess\'e1rio:   
+\par   
+\par - 5 velas azul marinho   
+\par - 1 pratinho com canela em pau   
+\par - 1 pratinho com canela em p\'f3   
+\par - 5 moedas   
+\par - Ta\'e7a do altar com vinho   
+\par   
+\par Procedimento:   
+\par   
+\par Coloque as 5 moedas sobre o altar em forma de Pentagrama, em cima de cada moeda coloque uma vela. Dentro da estrela formada pelas velas, coloque a Ta\'e7a com o vinho. Ponha o pratinho com a canela em pau do lado direito da estrela e a canela em p\'f3 
+ do lado esquerdo. Fa\'e7a o seguinte encantamento: \'93Deusa e Deus M\'e3e e Pai, Pe\'e7o que a Cornuc\'f3pia da Prosperidade Esteja presente em  
+minha vida. Que eu conquiste sucesso, riquezas e fartura. Que eu seja feliz. Que tudo isso seja correto e para o bem de todos, Pelo poder do 3 vezes o 3, Que assim seja , E que assim se fa\'e7a.\'94 
+ Beba um pouco do vinho, mentalizando uma forte luz que entra pelo Chacra Coron\'e1rio e percorre todo o seu corpo. Imagine essa luz envolvendo todo o seu ser, e o local onde voc\'ea est\'e1 e aos poucos ela se torna dourada. recoloque a ta\'e7a no lugar  
+ 
+\par   
+\par   
+\par }{\fs20\ul\cf1 Talism\'e3 para neutralizar feiti\'e7os }{\fs20\cf1  
+\par   
+\par Melhor dia: segunda-feira ou ter\'e7a-feira   
+\par Melhor lua: minguante ou Lua nova (3 dias ou mais ap\'f3s sua entrada)  
+\par   
+\par Material necess\'e1rio:   
+\par   
+\par - 1 saquinho preto   
+\par - 1 turmalina negra   
+\par - 1 quartzo branco   
+\par - 1 obsidiana   
+\par - 1 pedra da lua   
+\par - 1 hematita   
+\par - 1 pedra olho de gato   
+\par - 1 granada   
+\par - mandr\'e1gora ou ginseng   
+\par - artem\'edsia seca   
+\par - alfazema   
+\par - alecrim   
+\par - louro   
+\par - verbena   
+\par - erva doce   
+\par - 1 pentagrama pequeno de metal   
+\par - fita e linha preta  
+\par   
+\par Procedimento:   
+\par   
+\par Energize todas as pedras deixando-as 24h. na \'e1gua com sal, 24h. em baixo da terra e 10 minutos no sol. Ap\'f3s energiz\'e1-las, coloque-as no saquinho pedindo aos Deuses que todos os malef\'ed 
+cios e energias e energias negativas sejam afastados do seu caminho. E ent\'e3o, colocando pedra, por pedra no saquinho diga para cada uma: \'93Turmalina negra, para neutraliza\'e7\'e3 
+o das energias negativas, Quartzo branco, para estabilidade Obsidiana, para absor\'e7\'e3o das energias mal\'e9ficas Pedra da Lua, para poder e magia Hematita, para combater as influ\'eancias contr\'e1rias Olho de gato, para prote\'e7\'e3o Granada, pa 
+ra supera\'e7\'e3o das dificuldades\'94 Coloque ent\'e3o as ervas no saquinho, pedindo para que elas possam trabalhar energeticamente \'e0 seu favor, lhe protegendo. De 7 n\'f3s na fita preta pedindo prote\'e7\'e3 
+o, coloque-a no saquinho e feche-o. Com a linha preta costure o pentagrama de metal do lado de fora, de forma que fique bem vis\'edvel. Consagre magicamente este talism\'e3.  
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o Neutralizador }{\fs20\cf1  
+\par   
+\par Esse \'e9 um feiti\'e7o que se destina a quebrar feiti\'e7os mandados por outra pessoa. Deve ser sempre realizado pela pessoa atingida. Voc\'ea vai precisar de um vidro com tampa de metal, um pouco de \'e1gua de fonte, doze agulhas de a\'e7 
+o virgens e um pequeno fogareiro. Encha o vidro com a \'e1gua, coloque dentro todas as agulhas e tampe-o muito bem. Deposite p vidro sobre as brasas do fogareiro e deixe-o esquecer at\'e9 
+ que o vidro exploda. Quando colocar o vidro no fogareiro, repita o seguinte encantamento: }{\b\fs20\cf1 Que minha vida a \'e1gua purifique, Que todo pesar v\'e1 embora, Que forte como a\'e7 
+o eu fique, E que o bem retorne agora! E que assim seja, E assim se fa\'e7a! }{\fs20\cf1 Nunca realize esse feiti\'e7o dentro de casa, nem pr\'f3ximo a ningu\'e9m, pois, com a explos\'e3o, as agulhas e os cacos de vidro voar\'e3o. portanto, nem voc\'ea 
+ dever\'e1 estar perto. Depois de explodido o vidro, recolha tudo, embrulhe num pequeno pano branco e enterre na mata.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Prote\'e7\'e3o para antes de Feiti\'e7os  }{\fs20\cf1  
+\par   
+\par Voc\'ea precisa de 2 velas azuis, uma outra de qualquer cor (representa voc\'ea) e \'f3leo de alguma madeira, visualize voc\'ea entrando em transe, coloque sua vela no centro e unte as velas com o \'f3 
+leo e coloque uma vela azul do lado direito da sua, e outra do esquerdo, acenda as velas azuis, depois a sua e diga:  
+\par   
+\par "Guias espirituais, protetores dos seres, me escutem   
+\par Venham at\'e9 mim e me protejam   
+\par Observem-me durante esse ritual e me cubram com sua prote\'e7\'e3o".   
+\par     
+\par Sente-se em uma posi\'e7\'e3o confort\'e1vel. Limpe sua mente de pensamentos. Inspire e expire profundamente. Relaxe e feche os olhos.Fa\'e7a seu terceiro olho mudar de cor, em ordem: vermelho, laranja, amarelo, verde, azul, bege, roxo e branco. Conte at 
+\'e9 5 antes de mudar de cor. Visualize sua respira\'e7\'e3o ritmada em forma de ondas e traga seu anjo protetor ou guardi\'e3o) at\'e9 voc\'ea, chame-o Visualize uma porta se abrir em um lago, entre na porta e quando encontrar seu guardi\'e3 
+o, converse com ele, confie em suas respostas. Saia da porta, feche-a e diga:    
+\par   
+\par "Voltei \'e0 Terra,   
+\par Obrigado Guardi\'f5es e meu protetor!"  
+\par   
+\par Apague sua vela e depois as azuis.   
+\par     
+\par Esse feiti\'e7o b\'e1sico \'e9 \'f3timo para quando se for fazer um feiti\'e7o avan\'e7ado.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7os de prote\'e7\'e3o }{\fs20\cf1  
+\par   
+\par Para afastar o mal que nos incomoda escreva as palavras-chave desse problema em uma vela branca , de prefer\'eancia com mais de vinte e seis cent\'edmetros. Acenda a vela e pe\'e7a aos seres do fogo que queimem esse mal que voc\'ea 
+ quer destruir. quando a vela acabar seus problemas terminar\'e3o. Assim conta uma antiga tradi\'e7\'e3o da bruxaria galesa .   
+\par   
+\par Para atrair criaturas pequeninas como Gnomos, Fadas e Elfos coloque em seu altar mel , leite , gengibre e cristais.   
+\par   
+\par   
+\par   
+\par Uma boa maneira de afugentar as energias negativas de sua casa e colocando na porta de entrada o desenho de uma espiral ou pendurando uma espiral de prata. A espiral e um s\'edmbolo da Deusa e funciona como uma armadilha que aprisiona todas as for\'e7 
+as negativas.  
+\par   
+\par Para atrair os esp\'edritos guardi\'f5es costuma-se enfeitar a casa no ultimo m\'eas do ano com um arranjo feito com todos os tipos de conchas. Coloque no centro do arranjo uma vela verde. Quando o final do ano se aproximar acenda a vela e pe\'e7 
+a que seus guardi\'f5es m\'e1gicos protejam seu lar durante todo o ano que vai entrar.   
+\par   
+\par Para proteger o quarto de mas influencias ferva uma rosa vermelha junto com folhas de limoeiro e borrife pelos quatro cantos e na cama onde voc\'ea dorme. Isso transforma o quarto num lugar seguro e definido.   
+\par   
+\par A melissa afasta os pesadelos e confere sonhos alegres quando colocada debaixo do travesseiro. Ela deve ser usada seca e guardada num saquinho de algod\'e3o ou seda branca. Com ela se fabrica tamb\'e9m uma coroa de ramos secos para ser usada em medita\'e7 
+\'e3o e trabalhos m\'e1gicos. Estas coroa vegetal evita maus pensamentos e protege contra influencias estranhas vindas de fora.   
+\par   
+\par Visualize um circulo triplo de luz arroxeada ao redor de seu corpo enquanto canta:   
+\par   
+\par "Estou protegido(a) por seu poder, o graciosa Deusa, de dia e a noite. "  
+\par   
+\par Outro semelhante: visualize um circulo triplo e entoe:   
+\par   
+\par "Tr\'eas vezes ao redor do circulo, que o mal afunde no solo."  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o da paz e felicidade pessoal }{\fs20\cf1  
+\par   
+\par Este feiti\'e7o aprisionar\'e1 entidades negativas antes que possam afetar a harmonia de sua casa. Apanhe um peda\'e7o de papel branco. Ao escrever as palavras abaixo dele, escreva-as em espiral, da borda externa para o centro do papel.   
+\par   
+\par Escreva: "Todos voc\'eas esp\'edritos intrusos e desarmoniosos, s\'e3o atra\'eddos para esta armadilha. Do centro voc\'ea s\'f3 pode retornar para o local de onde vieram".   
+\par   
+\par Deixe-o sob o capacho da sua porta frontal.Se algu\'e9m entrar trazendo tais criaturas,eles ser\'e3o aprisionados na porta. Esse \'e9 um sistema muito antigo,usado pelos povos da Mesopot\'e2mia.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o de amor para o Halloween }{\fs20\cf1  
+\par   
+\par Conforme a lenda, faz sonhar com a pessoa que ser\'e1 sua pr\'f3xima paix\'e3o  
+\par   
+\par Na noite de 31 de outubro coma uma ma\'e7\'e3 e separe as sementes. Pegue sete ramos de artem\'edsia (estrag\'e3o). Coloque um na janela, em oferecimento \'e0 
+s divindades do amor. Guarde os outros seis debaixo do travesseiro, junto com as sementes. Tome um banho em \'e1gua com p\'e9talas de rosa e tr\'eas gotas de ess\'eancia de verbena. Antes de dormir, segure a artem\'edsia e as sementes na m\'e3 
+o e invoque as divindades do amor assim:  
+\par   
+\par   
+\par   
+\par   
+\par 'Sagrada Artem\'edsia  
+\par Sementes da magia  
+\par Revelem-me o amor  
+\par Com todo o seu ardor'  
+\par   
+\par Fonte: Revista \'c9poca - }{\field{\*\fldinst {\fs20\cf1 HYPERLINK "http://revistaepoca.globo.com/Epoca"}{\fs20\cf1 {\*\datafield  
+00d0c9ea79f9bace118c8200aa004ba90b0200000003000000e0c9ea79f9bace118c8200aa004ba90b4800000068007400740070003a002f002f007200650076006900730074006100650070006f00630061002e0067006c006f0062006f002e0063006f006d002f00450070006f00630061000000}}}{\fldrslt { 
+\cs17\fs20\ul\cf17 http://revistaepoca.globo.com/Epoca}}}{\fs20\cf1  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Magia com aux\'edlio dos Gnomos }{\fs20\cf1  
+\par   
+\par Fa\'e7a uma caixinha com uma casca de Noz e coloque ali 3 trevos de tr\'eas folhas, 3 gr\'e3os de milho, e um cristal, enterre o tesouro e ofere\'e7a aos gnomos da terra. Eles ficar\'e3o t\'e3o felizes com o presente que retribuir\'e3 
+o generosamente com a energia da Prosperidade.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para conseguir um emprego }{\fs20\cf1  
+\par   
+\par Use um quadrado de tecido verde. Encha-o com louro e alfazema. Adicione quatro outras ervas regidas por: *Merc\'fario - para um emprego que envolva comunica\'e7\'e3o. * Lua - para um emprego que envolva a cura, sa\'fa 
+de ou trabalho de mulheres ou psicologia.* J\'fapiter - para um emprego que envolva lideran\'e7a e responsabilidade ou a lei. *Marte - para um emprego que exija a\'e7\'e3o agressiva e positiva. * Sol - para um emp 
+rego ao ar livre, em agricultura, ou na natureza, ou trabalho agrad\'e1vel e calmo. * Saturno- para arquitetura, hist\'f3ria ou qualquer outro emprego onde voc\'ea estar\'e1 limitando a a\'e7\'e3 
+o ou a liberdade de outros (trabalho policial, por exemplo.) Adicione uma moeda de prata, para a fortuna, e retratos e quaisquer instrumentos importantes que voc\'ea possa usar em seu trabalho. Amarre-o com um fio roxo.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para ter Harmonia no Amor }{\fs20\cf1  
+\par   
+\par Escreva num papel com l\'e1pis vermelho o seu nome e o nome da pessoa que ama, desenhe um cora\'e7\'e3 
+o em volta dos nomes. Dobre o papel formando um quadrado, enterre-o num lugar onde crescem plantas silvestres e fale: "Amor na verdade, verdade na beleza, beleza no amor". Repita essa frase duas vezes por dia, durante dois dias.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para fazer uma boa escolha amorosa }{\fs20\cf1  
+\par   
+\par Coloque p\'e9talas de rosas secas num saquinho de seda cor-de-rosa, amarre-o. Acenda duas velas cor-de-rosa e diga: "Este ou aquele, tenho que escolher. Deusa, guie minha escolha, para eu n\'e3o me perder", sinta o suave perfume das p\'e9 
+talas de rosas e use o saquinho junto ao corpo.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para resolver um problema amoroso }{\fs20\cf1  
+\par   
+\par Fa\'e7a um altar pondo sobre uma mesa uma toalha vermelha, uma vela branca no Sul, um incenso no Leste, uma ta\'e7a com \'e1 
+gua no Oeste e um cristal no Norte, representando os quatro elementos. Concentre-se no desejo que queira ver realizado. Acenda a vela e leve o incenso at\'e9 a sua chama e diga: "Assim como transformo fogo em cinzas, vou transformar ..... em ....."  
+ 
+\par   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para encontrar um amor }{\fs20\cf1  
+\par   
+\par Numa noite de Lua Nova segure meia casca de ovo e balance-a sobre um prato com terra. Encha a casca de ovo com a terra e ponha nela uma semente qualquer e diga: "Vou plantar a semente do meu sonho na terra f\'e9 
+rtil e fazer uma colheita de amor e felicidade".  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o se perdeu um amor }{\fs20\cf1  
+\par   
+\par Queime um pouco de s\'e1liva e na sua fuma\'e7a segure uma pena branca. Com ela varra o seu corpo todo, de cima para baixo, para limpar sua aura. Mude a posi\'e7\'e3o de seus an\'e9is, pulseira, rel\'f3 
+gio, invertendo o processo de receber e dar energia (o lado direito d\'e1 e o lado esquerdo recebe energia) por uma semana. Durante este per\'edodo mentalize o desejo de transformar tristeza em alegria. Este encantamento faz com que voc\'ea inicie  
+um processo de renova\'e7\'e3o.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para atrair amor }{\fs20\cf1  
+\par   
+\par Num dia de Lua Nova acenda uma vela roxa. Ponha perto um copo de \'e1gua. Acenda um incenso de rosa ou jasmim. Pense num cora\'e7\'e3o cor-de-rosa, pulsante, e diga: "Quando penso neste cora\'e7\'e3o t\'e3o cheio de alegria, sinto o come\'e7 
+o do amor e da felicidade percorrendo o meu ser".  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o do Amor de Afrodite }{\fs20\cf1  
+\par   
+\par Em uma sexta feira de lua cheia pegue:  
+\par   
+\par - 7 velas vermelhas,uma ta\'e7a de mel  
+\par - uma corda grande o suficiente para dar 7 nos  
+\par - uma fita vermelha  
+\par - petalas de rosas   
+\par - um objeto pessoal da pessoa que deseja enfeiti\'e7ar (anel, cord\'e3o...).   
+\par   
+\par Pegue a corda e d\'ea 7 nos, sendo que o primeiro dever\'e1 se unir ao ultimo, para cada n\'f3 que der repita um dos 7 versos do encantamento de Afrodite (que est\'e1 no final do feiti\'e7o). Junte uma ponta a outra formando um circulo, jogue as p\'e9 
+talas dentro dele e no meio o c\'e1lice com mel. Coloque o objeto do seu amado dentro do c\'e1lice, pegue as velas e para cada n\'f3 acenda uma come\'e7ando pelo primeiro, para cada ve 
+la repita um verso do encantamento de Afrodite, depois de acender todas fa\'e7a a seguinte ora\'e7\'e3o: "Que as for\'e7as do c\'e9u e da terra, da \'e1gua e do fogo levem a minha mensagem a Afrodite pelo poder de tr\'eas vezes, toda verdade vira a\'e7 
+\'e3o, pelo poder de tr\'eas vezes, tr\'eas dos meus pedidos se realizar\'e3o. Que assim seja!\'94   
+\par   
+\par Deixe as velas queimarem at\'e9 o final, tire o objeto do mel e o enrole na fita dando sete n\'f3s, para cada n\'f3 um dos versos do Encantamento de Afrodite para completar o poder de tr\'eas vezes tr\'eas. Jogue o mel e as p\'e9talas em \'e1 
+gua corrente, enterre o objeto com a fita e guarde a corda, se desejar desfazer o feiti\'e7o tire os sete n\'f3s da corda.  
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Encantamento de Afrodite }{\fs20\cf1  
+\par   
+\par "Que ressalte em mim os encantamentos de Afrodite"   
+\par "Para tornar-me vinho da embriagues de .... (Nome da Pessoa)".   
+\par "Para torna-me fonte \'fanica para curar sua sede"   
+\par "Que minha voz seja o canto da sereia"   
+\par "Para tornar-me guia do seu cora\'e7\'e3o"   
+\par "Que seja devolvida a ta\'e7a que lhe servi"   
+\par "Para que venha me procurar"  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para conquista qualquer pessoa }{\fs20\cf1  
+\par   
+\par Pegue 1 x\'edcara de p\'e9talas de rosas de jardim, 1 pauzinho de canela, 2 colheres de mel e 2 x\'edcaras de \'e1gua. Em uma noite de lua cheia, ferver as p\'e9talas de rosas, a canela, e o mel fazendo um tipo de ch\'e1....beber ainda quente que voc\'ea 
+ ficar\'e1 irresist\'edvel.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Encantamento para afastar energias negativas }{\fs20\cf1  
+\par   
+\par Fa\'e7a um ch\'e1 com casca de ma\'e7\'e3, hortel\'e3 e mel. Tome o ch\'e1 e concentre-se que as energias negativas est\'e3o indo embora.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para saber as inten\'e7\'f5es }{\fs20\cf1  
+\par   
+\par Se voc\'ea quer saber se aquela pessoa te ama, ou se est\'e1 apenas querendo se divertir com voc\'ea, \'e9 simples: quando ele te der flores, coloque-as em \'e1gua fria e pe\'e7a a elas que te digam. Se o presente for de cora\'e7\'e3 
+o, as flores abrir!ao, felizes. Se for ilus\'e3o, morrer\'e3o, ou os bot\'f5es n\'e3o se abrir\'e3o. Agrade\'e7a de qualquer forma.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Encantamento para afastar a tristeza }{\fs20\cf1  
+\par   
+\par Colha uma rosa e leve-a para um canteiro ou vaso \'e0 meia-noite. Cave um buraco na terra e diga: "V\'e1 embora, tristeza. Coragem, cora\'e7\'e3o! Pois toda a minha dor est\'e1 sob este ch\'e3o." Enterre a rosa. Afaste-se sem olhar para tr\'e1s.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Encantamento para intui\'e7\'e3o }{\fs20\cf1  
+\par   
+\par Para comunica\'e7\'e3o ps\'edquica: fa\'e7a um ch\'e1 de roseira, sente-se numa cadeira confort\'e1vel, enquanto toma o ch\'e1, pense em algumas pessoas que podem estar precisando de sua ajuda. Sinta uma onda de sentimentos delicados saindo de voc\'ea 
+ e indo para elas.  
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Reverter Feiti\'e7o }{\fs20\cf1  
+\par   
+\par Ingredientes:   
+\par   
+\par - 1 punhado se s\'e2ndalo mo\'eddo  
+\par - 1 punhado de folhas trituradas de mirra   
+\par - 1 folha de papel com o nome de seus inimigos.   
+\par   
+\par Procedimento:   
+\par   
+\par Realize este feiti\'e7o no primeiro dia da lua minguante,de prefer\'eancia quando ela se encontrar no signo de Escorpi\'e3o.Pegue a folha de papel e sobre ela espalhe o p\'f3 de s\'e2ndalo e a mirra,repetindo por nove vezes o seguinte encantamento:   
+ 
+\par   
+\par Lua que tudo leva   
+\par Lua que tudo desfaz   
+\par Leva longe toda treva   
+\par E o n\'f3 do feiti\'e7o desfaz!   
+\par   
+\par Ap\'f3s ter repetido por noves vezes este encantamento,leve a folha de papel at\'e9 um jardim distante de sua casa e enterre bem fundo.Volte para sua casa sem olhar para tr\'e1s.Com toda certeza,o feiti\'e7o lan\'e7ado contra voc\'ea voltar\'e1 para as m 
+\'e3os de quem enviou.   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o do Amor }{\fs20\cf1  
+\par   
+\par Feiti\'e7o para quando se quer um amor   
+\par   
+\par Ingredientes:   
+\par   
+\par - 1 anel de sua prefer\'eancia  
+\par - 30 gramas de flores frescas de mil folhas  
+\par - 3 p\'ealos de um c\'e3o de ca\'e7a  
+\par - 9 gotas de ess\'eancia de rosas  
+\par - 9 gotas de orvalho  
+\par - 1 pequena ametista  
+\par - 2 copos de \'e1gua da fonte.   
+\par   
+\par Modo de fazer: Realize este feiti\'e7o no primeiro dia da Lua Nova,de prefer\'eancia quando V\'eanus se encontrar no signo de Aqu\'e1rio.Coloque a \'e1gua em seu caldeir\'e3o e leve ao fogo at\'e9 que ferva.Quando estiver fervendo,abaixe bem o fogo e v 
+\'e1 colocando os ingredientes,um a um,lembrando-se que deve,a cada ingrediente colocado,repetir o seguinte encantamento:   
+\par   
+\par \'d3 Lua senhora de todos os amantes   
+\par Me traz um amor encantado.   
+\par Que ele chegue o quanto antes.   
+\par Por mim perdidamente apaixonado!   
+\par   
+\par Ap\'f3s ter colocado o \'faltimo ingrediente,apague o fogo e coloque o seu caldeir\'e3o para tomar o sereno da lua,retirando-o no dia seguinte antes do nascer do sol.Coe todo o l\'ed 
+quido e coloque-o dentro de um vidro,junte ao anel e a ametista.Enterre o restante ao p\'e9 de uma \'e1rvore e deixe o vidro enterrado ao p\'e9 de uma laranjeira por tr\'eas dias.Ao final do per\'ed 
+odo exigido,desenterre o vidro,pegue o anel e coloque imediatamente no dedo.Enterre a ametista ao p\'e9 de uma roseira e despeje o l\'edquido do vidro em \'e1gua corrente,de prefer\'ea 
+ncia em um pequeno riacho.Lave muito bem o vidro e guarde-o para futuros feiti\'e7os.   
+\par   
+\par Com certeza um novo amor surgir\'e1 em sua vida muito antes que a pr\'f3xima lua nova retorne!   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Para Atrair Dinheiro   }{\fs20\cf1  
+\par   
+\par Esse feiti\'e7o deve ser realizado apenas pelo pr\'f3prio interessado, isto \'e9, sem que haja qualquer pessoa presente. Assim que tiver obtido o resultado, deve-se pass\'e1-lo a algu\'e9m que esteja necessitando. Voc\'ea 
+ vai precisar de um pequeno pote de barro, tinta dourada, 10 moedas e um \'edm\'e3. Como esse feiti\'e7o deve ser realizado no per\'edodo da Lua crescente, pinte o pote com a tinta dourada alguns dias antes de realizar o feiti\'e7 
+o, para que seque completamente.  
+\par   
+\par Na terceira noite da Lua crescente, leve o pote e o restante dos ingredientes para fora de casa. Quem mora em apartamento poder\'e1 fazer o feiti\'e7o na janela. Coloque, ent\'e3 
+o, dentro do pote as moedas uma a uma repetindo para cada moeda colocada o seguinte encantamento: Lua me d\'ea ouro, riqueza e dinheiro.  
+\par   
+\par Quando tiver colocado a d\'e9cima moeda, pegue o \'edm\'e3 e coloque por cima de tudo. Deixe que o feiti\'e7o pegue o sereno da Lua, at\'e9 a terceira noite da Lua cheia, n\'e3o se esquecendo de todos os dias recolh\'ea-lo antes que o sol nas\'e7 
+a. Durante o dia, o feiti\'e7o dever\'e1 ficar escondido num lugar escuro, onde ningu\'e9m o veja ou toque.   
+\par   
+\par Cabe ressaltar que ningu\'e9m sai por a\'ed dando dinheiro, assim, voc\'ea precisa envolver-se em projetos que possam vir a gerar esse dinheiro.   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Afastar Pessoas Indesej\'e1veis  }{\fs20\cf1  
+\par   
+\par \'c9 preciso esclarecer que esse feiti\'e7o de forma alguma ir\'e1 causar qualquer tipo de dano a pessoa que se quer longe de nossa vida; apenas a afastar\'e1 
+ de nosso caminho. Compre um bife e retire toda e qualquer gordura. Escreva numa folha pequena de papel o nome da pessoa que quer afastada de sua vida. Coloque o pequeno papel sobre o bife e enrole a carne, ocultando o papel. Amarre com linha preta. \'c0 
+ noite, saia de casa levando o bife e procure o primeiro cachorro de rua que seja completamente preto. D\'ea a carne para ele e pense que o c\'e3o est\'e1 agora levando embora essa pessoa. Volte para casa sem olhar para tr\'e1s.   
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o da Sedu\'e7\'e3o }{\fs20\cf1  
+\par   
+\par Na \'faltima sexta-feira do m\'eas, quando estiver anoitecendo, ofere\'e7a 3 rosas vermelhas e um pouco de cravo e canela \'e0 "Sereia-rainha", dizendo: "Sereia-rainha, mais bela do mar, me ensine o segredo de sua sedu\'e7\'e3o; sentirei com voc\'ea 
+ o gosto de cravo e da canela e me perfumarei com o cheiro dos dois. Enfeitarei mei quarto at\'e9 amanh\'e3 com suas rosas e antes de dormir lhe darei boa-noite". Nodia seguinte , leve as rosas, o cravo e a canela para o mar.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Simpatia contra o Medo }{\fs20\cf1  
+\par   
+\par Toda vez que estiver com medo de alguma coisa em particular, desenhe um boneco numa folha, recorte-o e escreva nele qual \'e9 o seu medo. Em seguida, \'e0s 7horas da noite, acenda uma pequena vela cor-de-rosa e queime o boneco dentro de um c\'e1 
+lice transparente, deixando a fuma\'e7a seguir na dire\'e7\'e3o da lua.Diga, ent\'e3o, para a lua e para voc\'ea mesma:"Eu sei que esse medo \'e9 de papel.Preciso me livrar dela agora, mas pe\'e7o \'e0 lua que o receba, em fuma\'e7 
+a, e guarde-o para quando eu precisar dele, n\'e3o para me assustar, mas para me alertar."  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o do Amor  }{\fs20\cf1  
+\par   
+\par De manh\'e3 bem cedo, na hora do sol nascer, fique de frente para ele, de olhos fechados, e diga 13 vezes o nome da pessoa que voc\'ea quer que a ame, segurando 13 p\'e9 
+talas de qualquer flor amarela.Em seguida, fale com o sol: "Raio de sol que desperta o dia , desperte nele[o nome da pessoa]o amor que eu espero e posso retribuir". Ofere\'e7a as p\'e9talas ao sol em sinal de gratid\'e3o por t\'ea-la escutado.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Feiti\'e7o para curar um cora\'e7\'e3o partido }{\fs20\cf1  
+\par   
+\par Use um c\'edrculo de tecido azul, cheio de valeriana, brotos de abeto bals\'e2mico, matric\'e1ria, murta e p\'e9talas de rosas (branca). Pegue um cora\'e7\'e3o de feltro branco cortado em dois peda\'e7 
+os, costure as duas partes com fio azul enquanto carrega o amuleto e adicione ao mesmo tempo as ervas. Coloque uma moeda de cobre para atrair um novo amor. Amarre-o com um fio branco. Retirado do livro "A Dan\'e7a C\'f3smica das Feiticeiras"  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Encantamento para a cura }{\fs20\cf1  
+\par   
+\par Amarre nove n\'f3s num peda\'e7o de barbante vermelho e use ao redor do pesco\'e7o para auxiliar na cura de males e doen\'e7as. Especialmente eficaz com dores de cabe\'e7a. Retirado do livro "Magia Natural".  
+\par   
+\par   
+\par }{\fs20\ul\cf1 A Pirita atrai dinheiro }{\fs20\cf1  
+\par   
+\par A pirita, ou "ouro dos trouxas", \'e9 um mineral muito bonito de se ver, com estrutura geom\'e9trica c\'fabica e a cor brilhante do ouro. Embora de escasso valor monet\'e1rio, possui uma incr\'ed 
+vel capacidade de atrair dinheiro. Compre uma pirita e mantenha-a por tr\'eas dias em um copo com sal: dessa forma, as eventuais negatividades ser\'e3o expulsas. No terceiro dia, numa h 
+ora diurna, pegue a pirita e segure-a por alguns minutos, sem pensar em nada espec\'edfico, por\'e9m considerando-a parte de sua aura. Voc\'ea sentir\'e1 a pirita esquentar e vibrar: nesse ponto, diga as seguintes palavras dirigidas ao DEVA (esp\'ed 
+rito) do mineral: "Obrigado, Deva da pirita, por teres acolhido ao meu esp\'edrito e por ter me doado o teu. Eu, (fale seu nome), pe\'e7o-te que satisfa\'e7a este meu desejo (fa\'e7 
+a o seu pedido com clareza). Confio a ti e a tua energia o meu desejo. Obrigado, obrigado, obrigado". Embaixo da pirita (que n\'e3o deve ser fechada numa gaveta) coloque uma c\'e9dula de dinheiro de qualquer valor. Os resultados surgir\'e3 
+o rapidamente. Quando perceber que n\'e3o tem mais necessidade da pirita, agrade\'e7a a ela por tudo o que fez por voc\'ea e d\'ea de presente a algu\'e9m que possa usufruir seu poder.  
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par   
+\par }{\b\fs20\cf1 Rituais \endash  Diversos }{\fs20\cf1  
+\par }{\b\fs20\cf1  }{\fs20\cf1  
+\par }{\fs20\ul\cf1 Ritual de Amor com o Trevo de Quatro Folhas }{\fs20\cf1  
+\par   
+\par No Antigo Egito, o trevo de quatro folhas era considerado s\'edmbolo de \'cdsis, a Grande Deusa, e utilizado nos Rituais de Inicia\'e7\'e3o e em Rituais para o Amor e para a Sorte. Se voc\'ea encontrar um trevo de quatro folhas e quiser fazer um talism 
+\'e3 para o amor, proceda da seguinte forma: Apanhe-o, agradecendo aos esp\'edritos por t\'ea-lo feito achar, e n\'e3o o mostre a ningu\'e9m. Escreva com tinta vermelh 
+a numa folha de papel branco, seu desejo de amor, quer se trate de encontrar o amor ou se refira a uma pessoa em especial. Seja conciso e preciso no pedido. Embrulhe o trevo com o papel e coloque-o dentro de um envelope verde. Esconda-o em um lugar secret 
+o e todas as noites, antes de se deitar, segure com as m\'e3os a folha de papel que cont\'e9m o trevo, concentrando-se no seu desejo. Antes de recoloc\'e1-lo no envelope, diga estas palavras: "\'cdsis, Grande Deusa, eu, (seu nome), agrade\'e7 
+o-te o presente que me deste e rogo-te para que satisfa\'e7as o meu grande desejo de amor. Guardarei este teu s\'ed 
+mbolo, mesmo quando tiver conseguido aquilo que desejo, em nome do amor que tenho por ti. Obrigado, Minha Senhora". Satisfeito o desejo, retire o trevo da folha de papel e coloque-o novamente no envelope.  
+\par   
+\par   
+\par }{\fs20\ul\cf1 Ritual de Athena para ir bem em provas }{\fs20\cf1  
+\par   
+\par Fa\'e7a o ritual em uma lua crescente ou cheia, se poss\'edvel numa quarta feira, hora de J\'fapiter ou Sol.   
+\par   
+\par - 9 Velas brancas ou amarelas   
+\par - um cristal de quartzo rutilado um cristal tabular cristais achatados   
+\par - um potinho com azeitonas, azeite de oliva, folhas de oliveira  
+\par - 1 pena de coruja   
+\par - alecrim  
+\par - incenso de alecrim  
+\par - um saquinho de pano branco ou amarelo,  
+\par - um cord\'e3o prateado  
+\par - vinho tinto   
+\par   
+\par Trace o circulo, unte as velas com azeite de oliva e acenda-as, e tamb\'e9m os incensos. Invoque a Deusa Athena visualizando a Senhora da Sabedoria. Veja-a vestida de branco com armadura e capacete, sua lan\'e7a e a coruja pousada em seu ombro. 
+ Converse com a Deusa, diga de seus esfor\'e7os no estudo e pe\'e7a a Ela que aumente sua capacidade de memoriza\'e7\'e3o, sua capacidade de compreens\'e3o e de racioc\'ednio. Tamb\'e9m pe\'e7a a Ela que conceda a voc\'ea 
+ a capacidade de comunicar com clareza e precis\'e3o seu conhecimento. Por fim, pe\'e7a que Ela tranq\'fcilidade, calma e perseveran\'e7a para usar na prova que voc\'ea vai fazer. A cada pedido fa\'e7 
+a uma pausa e escute o que a Deusa vai te aconselhar. Veja que a Deusa Athena manda sua coruja pousar em voc\'ea e quando ela sai de seu ombro deixa uma pena. Voc\'ea pega a pena. A Deusa sopra a energia Dela em dois cristais e entrega a voc\'ea 
+. Ela beija sua testa e voc\'ea sente a energia dela em voc\'ea. Sua testa brilha com a energia da Deusa. VC se despede, agradecendo. Pegue os materiais do feiti\'e7 
+o e coloque a pena, os cristais e as ervas dentro do saquinho, energize colocando na testa, passando ao feiti\'e7o a energia que voc\'ea captou da Deusa Athena e amarre com 4 n\'f3s (para concretiza\'e7\'e3o). Trace um pent\'e1culo de invoca\'e7\'e3 
+o da Terra sobre o saquinho com o azeite de oliva. Coma algumas azeitonas ritualmente, agradecendo a Deusa e fa\'e7 
+a oferenda de algumas sobre a Terra. Consagre beba o vinho, ofertando um pouco para a Terra. Dance e cante em honra de Athena. Erga o cone de poder. Encerre o circulo e o ritual. Use o saquinho sempre perto do corpo, especialmente quando}{\f0\cf1  }{ 
+\fs20\cf1 voc\'ea estiver estudando e na hora da prova. Esse saquinho pode ser reenergizado e guardado por bastante tempo.  
+\par   
+\par   
+\par Ritual para conseguir um namorado, com Freya  
+\par   
+\par Freya, a Deusa N\'f3rdica da beleza e do amor pode compartilhar seu poder com voc\'ea para que voc\'ea consiga um namorado adequado e que a  fa\'e7a feliz.  
+\par   
+\par Junte em um recipiente que voc\'ea considere bonito p\'e9talas de rosa vermelha, paus de canela, manjeric\'e3o e penas brancas (essa De 
+usa muitas vezes era representada com asas brancas) . No Dia dos Namorados ou em uma Sexta feira de Lua Crescente ou Cheia, misture essas ervas e as penas no recipiente escolhido. Mostre o recipiente  para a Lua e as estrelas e diga:  
+\par   
+\par "Freya, M\'e3e dos Deuses,  
+\par Deusa da Cria\'e7\'e3o,   
+\par Luz que ilumina,   
+\par Traga amor pro meu cora\'e7\'e3o  
+\par Traga-me os dons da beleza,   
+\par Traga-me os dons da paix\'e3o,  
+\par Traga-me os dons da riqueza,  
+\par Oh Freya,   
+\par Dons de sua natureza"  
+\par   
+\par (Letra de Claudiney Prieto)  
+\par   
+\par V\'e1 repetindo os versos muitas vezes at\'e9 que voc\'ea fa\'e7a um c\'e2ntico com eles. Repita at\'e9 que voc\'ea se sinta bem com a sonoridade produzida. Quando voc\'ea 
+ sentir o poder de Freya fluindo, vire-se para o Norte e  jogue um punhado da mistura, soprando as penas, pedindo que os  poderes do norte tragam seu namorado. Fa\'e7a o mesmo ao leste, sul e oeste. Agrade\'e7a \'e0 
+ Deusa e espere os resultados. Tenha em mente ao   
+\par realizar o pedido a pessoa adequada a voc\'ea, mas n\'e3o fa\'e7a esse feiti\'e7o para uma pessoa determinada.  
+\par   
+\par   
+\par Ritual para conseguir uma namorada, com Baldur  
+\par   
+\par Baldur era um Deus n\'f3rdico chamado por todos o Deus Belo, brilhante como o Sol da manh\'e3, ele era amado por todas. Consiga 9 pequenos peda\'e7os de top\'e1zio e nove velas amarelas. Tenha uma mistura de folhas de louro trituradas , gengibre em p\'f3 
+, canela e ess\'eancia de alm\'edscar.  Sente no ch\'e3o, fa\'e7a um c\'edrculo a sua volta com as velas e os top\'e1zios ao lado. Respire profundamente e perceba que voc\'ea se   
+\par transformou no Sol e conecte-se com Baldur dizendo:  
+\par   
+\par "Baldur Deus bem amado,   
+\par traga-me seu poder,   
+\par Que a terra me conceda   
+\par Uma amada e , com amor, o prazer  
+\par Que ela seja feliz ao meu lado   
+\par E que eu seja seu namorado  
+\par Que o Sol brilhe em mim  
+\par E que Ela me encontre enfim  
+\par Que o Amor brilhe agora   
+\par E que Ela chegue sem demora"  
+\par   
+\par Repita a mentaliza\'e7\'e3o ou recite os versos at\'e9 sentir que a energia est\'e1 adequada. Encerre o ritual agradecendo ao Deus Baldur.  
+\par   
+\par   
+\par Obs.: Todos os feiti\'e7os foram enviados atrav\'e9s das Listas de Discuss\'f5es:  
+\par }{\fs20\cf1\lang1034\langfe1046\langnp1034 - Abrawicca \endash  }{\field{\*\fldinst {\fs20\cf1\lang1034\langfe1046\langnp1034 HYPERLINK "http://br.groups.yahoo.com/group/abrawicca"}{\fs20\cf1 {\*\datafield  
+00d0c9ea79f9bace118c8200aa004ba90b0200000003000000e0c9ea79f9bace118c8200aa004ba90b5600000068007400740070003a002f002f00620072002e00670072006f007500700073002e007900610068006f006f002e0063006f006d002f00670072006f00750070002f0061006200720061007700690063006300 
+61000000}}}{\fldrslt {\cs17\fs20\ul\cf18\lang1034\langfe1046\langnp1034 http://br.groups.yahoo.com/group/abrawicca}}}{\fs20\cf1\lang1034\langfe1046\langnp1034  
+\par }{\fs20\cf1 - Caminho da Deusa \endash  }{\field{\*\fldinst {\fs20\cf1 HYPERLINK "http://br.groups.yahoo.com/group/caminhodadeusa"}{\fs20\cf1 {\*\datafield  
+00d0c9ea79f9bace118c8200aa004ba90b0200000003000000e0c9ea79f9bace118c8200aa004ba90b6000000068007400740070003a002f002f00620072002e00670072006f007500700073002e007900610068006f006f002e0063006f006d002f00670072006f00750070002f00630061006d0069006e0068006f006400 
+6100640065007500730061000000}}}{\fldrslt {\cs17\fs20\ul\cf18 http://br.groups.yahoo.com/group/caminhodadeusa}}}{\fs20\cf1  
+\par }{\b\fs20\cf1  }{\fs20\cf1 \sect }\sectd \sbknone\linex0\sectdefaultcl \pard\plain \s15\ql \li0\ri0\nowidctlpar\faauto\rin0\lin0\itap0 \f28\fs24\cf1\lang1046\langfe1046\cgrid\langnp1046\langfenp1046 {\fs20\cf0  
+\par }}

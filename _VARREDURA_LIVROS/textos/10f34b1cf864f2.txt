@@ -1,0 +1,1073 @@
+
+Dedico esse livro a todos que fazem o papel de 
+mentores e facilitam o processo de encontrarmos 
+a nossa melhor versão.
+Aos meus mentores: obrigada por ampliarem os 
+meus horizontes. Flávio Augusto, Edmilson Motta, 
+Reinaldo Normand, Sonia Hess, Veronica Serra, 
+Daniela Rogatis, Jorge Paulo Lemann, Sidnei 
+Oliveira e Paulo Lerner: vocês mudaram minhas 
+referências para sempre. 
+
+AGRADECIMENTOS
+   Esse livro fala da importância de buscar a sua melhor 
+versão. Na minha vida, tive a alegria de ver centenas e mais 
+centenas de pessoas cruzarem meu caminho e contribuírem 
+para que eu quisesse crescer a cada dia. São tantas pessoas 
+a agradecer. Mentores como Flávio Augusto, Edmilson 
+Motta, Reinaldo Normand, Sonia Hess, Veronica Serra, 
+Daniela Rogatis, Jorge Paulo Lemann, Sidnei Oliveira e 
+Paulo Lerner. Amigos de longa data como Bianca Frezatti, 
+Alexandre Oliveira e Carolina Fiordelisio. Amigos recentes 
+que sei que chegaram para ficar como Tenny Pinheiro. 
+Profissionais fantásticos como Milton Jung, com quem 
+tenho o prazer de trabalhar na rádio CBN, e Naná Gonçalves, 
+com quem tive a alegria de criar um jogo de cartas junto 
+a COPAG. Minha irmã e sócia, Bruna Pesce, a quem já 
+dediquei meu terceiro livro explicando que ela é o melhor 
+presente que a vida já me deu. Minha família. Toda minha 
+equipe na FazINOVA. E tanta gente mais.
+     Sempre senti que deveria abrir uma editora. Seguindo 
+meus instintos, como prego na série Meu Código Aberto, ela 
+nasce junto com esse livro, o primeiro publicado pela Enkla 
+Editora . Não só esse livro, mas também essa editora não 
+teriam se tornado realidade sem o total comprometimento 
+e profissionalismo de Natália Geraldi, a quem sou grata 
+todo dia por tamanho amor e dedicação que coloca em cada 
+projeto que fazemos juntas. Nati, é um presente trabalhar 
+contigo. Obrigada por sempre acreditar que sonhos são 
+possíveis e trabalhar arduamente para torná-los realidade.   
+      Agradeço também profundamente à Juliana Neri por 
+
+nos auxiliar com cada detalhe da abertura dessa nova 
+editora. Agradeço muito também a Thiago Henry Carvalho 
+e toda equipe da Onigrama por seus trabalhos de altíssima 
+qualidade. A capa do livro, diagramação e projeto gráfico, 
+além da linda identidade da Enkla Editora, foram feitos com 
+muito carinho por essa equipe.
+      Recentemente, tivemos a grande honra de conhecer um 
+ilustrador e tanto em nossas aulas da FazINOVA. Na hora, 
+ficamos encantados com o talento daquele nosso aluno do 
+Laboratório de Sonhos. E o sonho dele era o nosso também. 
+Gleyton Ladislau, obrigada por criar cada arte desse livro. 
+Você é fantástico!
+    Junto com o livro, estamos lançando o aplicativo Meu 
+Código Aberto, para iOS e Android, um super trabalho da 
+Designa. Obrigada, Michel Amaral e toda equipe, pelo super 
+trabalho. Quero também deixar um agradecimento especial 
+a alguém que nos últimos anos virou uma grande amiga, e 
+que nos ajudou a revisar cada mínimo detalhe desse livro. 
+Raquel Maldonado, você é demais.
+     Finalmente, um agradecimento do fundo do meu coração a 
+alguém que conheci por causa de um curso que fiz na NASA. 
+Quanto mais conhecia essa pessoa, mais perplexa eu ficava 
+com sua imensa curiosidade sobre todos os aspectos da vida, 
+sempre disposto a aprender mais e mais. Luigi Baricelli, não 
+tinha pessoa melhor para escrever o prefácio desse livro. A sua 
+busca incansável por ser a sua melhor versão me inspira muito. 
+	
+E, claro, um agradecimento carinhoso a cada leitor. 
+Obrigada por acreditar que a sua melhor versão te leva além.   	
+	
+                                                                                                                     
+	
+	
+	
+	
+	
+	
+                Bel Pesce
+
+SUMÁRIO
+CADA UM É CADA UM, MAS TODOS 
+PODEM APRENDER COM TODOS
+13
+INTRODUÇÃO
+07
+06
+PREFÁCIO
+DOIS DE VOCÊ
+16
+ESQUEÇA O MELHOR E AS MÉDIAS
+27
+100% FIEL AOS SEUS VALORES
+33
+PARÂMETROS CLAROS PARA DECISÕES
+36
+SABER BEM COMO VOCÊ É
+42
+SABER BEM AONDE QUER CHEGAR
+47
+SUA META NÚMERO 1
+51
+INTERESSES CRESCEM E EVOLUEM
+56
+FOCO: SONHOS CONECTADOS
+62
+PENSANDO EM CAMADAS
+67
+NOVOS DESAFIOS PARA AMPLIAR A SUA MISSÃO
+71
+GRANDES TRANSFORMAÇÕES SÃO OK
+76
+SENDO HONESTO
+80
+
+6
+PREFÁCIO
+   Gigante pela própria natureza, quem encontra pela 
+primeira vez a Bel já se dá conta o quão grande é o seu 
+amor pelo conhecimento, pelas pessoas, sua compaixão 
+e vontade em dividir com todos, sem exceção, os seus 
+conhecimentos.
+    Essa brasileira, com muito orgulho, depois de 7 anos 
+de estudos e trabalho nos Estados Unidos voltou ao Brasil 
+para despertar o gigante que há em você.
+       Mignon, de cabelos lisos, pretos, compridos e de sorriso 
+fácil, esta jovem que tem um curriculum invejável abre seu 
+código decifrando, através de sua vivência e visão, o mundo 
+que nos cerca. Bel inspira com sua energia todo ambiente 
+por onde passa, seja físico ou virtual.
+       Código aberto é compartilhar valores, é ser colaborativo, 
+é ser inovador na essência, pois fazer velhas coisas de 
+maneira diferente já não é mais um diferencial. É preciso ir 
+além e a definição é a humanização de processos.
+       Abrir o seu código humaniza qualquer processo criativo, 
+deixando fluir aquilo que de verdade é você.
+    É você quem dá sentido à sua vida. Sem propósitos, ela 
+não tem sentido algum. Então, aproveite a leitura deste 
+livro, inspire-se. 
+    Abra o seu código para a vida e diga sim a ela.
+Luigi Baricelli
+
+7
+	
+A vida é um grande presente, com milhões 
+de funções. Porém, recebemos esse presente sem um 
+detalhado manual de instruções. Cabe a cada um explorar, 
+sentir, aprender e fazer da nossa vida a jornada mais 
+incrível possível. Mas, espera aí, o que é a jornada mais 
+incrível? Ela é extremamente subjetiva e depende de cada 
+um de nós. Não é a toa que não existe um manual comum 
+a todos.
+	
+Durante toda a minha vida, tive um foco muito 
+grande em agarrar todos os momentos em busca de entender 
+qual o meu manual de instruções e como eu poderia 
+transformar cada dia em um evento inesquecível. Não digo 
+manual pensando que somos mecânicos ou que sempre 
+respondemos igualmente a certas situações. Claramente 
+não somos assim. Mas acredito que cada um de nós saiba, 
+de uma maneira ou de outra, quais os aprendizados que 
+mais contribuíram para as suas vidas. Chamemos esse 
+manual então de “Manual de Aprendizados”. 
+	
+Alguns dos nossos aprendizados de vida ficam 
+guardados a sete chaves, ou às vezes estamos tão ocupados 
+que não paramos para organizar o que aprendemos. Vivemos 
+em um mundo no qual diferentes meios de comunicação, e 
+diferentes pessoas que fazem parte das nossas vidas estão 
+constantemente querendo nos convencer sobre o melhor 
+caminho a tomarmos, mas a verdade é que não há um 
+melhor absoluto. O grande desafio é encontrar o melhor 
+para você.
+INTRODUÇÃO
+
+8
+	
+Antes de ser gestora, sou engenheira elétrica e 
+cientista da computação. Nesse meu mundo original, há 
+um grande movimento sobre código-aberto, o movimento 
+open source. Engenheiros levantaram a bandeira de deixar 
+aberto o código-fonte de alguns projetos e programas, no 
+espírito de que o acesso universal traz diversas vantagens. 
+Uma delas é que um projeto aberto está sempre em 
+constante evolução, já que todos podem contribuir com 
+sugestões próprias. Gosto muito dessa ideia de constante 
+evolução.
+	
+Eu 
+acredito 
+na 
+filosofia 
+open 
+source 
+e, 
+consequentemente, em disponibilizar aprendizados da 
+forma mais aberta possível. Por isso lancei meus livros 
+gratuitamente, por isso tenho milhares de vídeos abertos 
+na web e até mesmo diversos cursos online gratuitos. 
+Acreditar em um mundo mais aberto ajudou minhas 
+palestras, livros e vídeos a alcançarem mais de 10 milhões 
+de pessoas ao redor do mundo ao longo de dois anos. 
+Extremamente poderoso.
+	
+Faz um tempo que me pergunto algo que pode 
+parecer maluco, mas acredito ser na sua essência 
+extremamente poderoso também. Em um mundo cada vez 
+mais open source, será que não saberíamos viver melhor 
+se os nossos aprendizados de vida fossem totalmente 
+abertos também? E se cada um de nós tentasse entender 
+profundamente as maiores lições que aprendeu, e as 
+deixasse abertas, para que outros pudessem contribuir 
+tanto com a distribuição dessas lições quanto com a 
+evolução delas?
+
+9
+	
+Decidi, então, transformar a minha vida em uma 
+verdadeira sequência de aprendizados totalmente abertos. 
+Já dei alguns passos importantes nessa direção nos últimos 
+anos. Meus livros “A Menina do Vale”, “Procuram-se Super-
+-Heróis” e “A Menina do Vale 2” têm versões gratuitas em 
+www.livrosdabel.com.br. O canal “Caderninho da Bel” conta 
+com centenas de vídeos com dicas rápidas de crescimento 
+pessoal e profissional (www.caderninhodabel.com.br). A 
+minha escola, a FazINOVA (www.fazinova.com.br), oferece 
+dezenas de cursos e séries online gratuitos. A rede social 
+que criei, BeDream (www.bedream.me), oferece conteúdos 
+e ferramentas que ajudam pessoas a darem passos em 
+direção a dezenas de sonhos diferentes, de viajar o mundo 
+a correr a maratona, passando por como ser uma boa mãe. 
+O meu livro de histórias em quadrinhos, “Aventuras da Bel”, 
+tem boa parte do seu conteúdo disponível gratuitamente 
+no site www.aventurasdabel.com.br. Tenho diversas 
+palestras gratuitas em www.palestrasdabel.com.br  e, 
+constantemente, compartilho minha vida por meio de 
+hangouts (www.hangoutsdabel.com.br).
+	
+Mas o grande passo acontece agora, com esse livro. 
+Esse livro será um mergulho na minha mente e na minha 
+vida. Sim, vivo ligada nos 220 Volts e com a cabeça a mil por 
+hora, mas há uma estrutura bem clara que sigo todo dia, 
+baseada em grandes aprendizados que fui acumulando ao 
+longo de minha jornada, e isso é o que quero compartilhar 
+com vocês. 
+	
+Ao longo das duas últimas décadas, observei e 
+vivi a vida com muita intensidade e me deliciei com cada 
+
+1 0
+momento. Percebi que houveram alguns aprendizados 
+que fizeram com que eu aproveitasse cada minuto para 
+gerar oportunidades e também para ser mais feliz e 
+mais completa. Nesse livro, compartilharei com vocês 
+conhecimentos e vivências específicas que me definem 
+muito bem e explicam como eu vivo todo dia.
+	
+Bem-vindo ao meu mundo. Abro de peito aberto a 
+minha mente e coração na expectativa de que compartilhar 
+um pouco de como penso e como vivo seja proveitoso 
+para vocês. E que também os motive a compartilhar como 
+vivem e como pensam. Acredito que um movimento nessa 
+direção ajude as pessoas a encontrarem qual o melhor para 
+elas. Então lancei o movimento “Meu Código Aberto”.
+	
+Como parte do movimento, lanço esse livro. Aqui 
+descreverei bastante do que penso e faço, e sempre que 
+possível também explicarei como faço e, principalmente, o 
+porquê por trás de tudo isso. Tem coisas que são tão nossas 
+que às vezes não conseguimos explicar o “como” e não 
+paramos para pensar no “porque”, e mais uma vantagem 
+de participar desse movimento é a chance de se entender 
+melhor.
+	
+Em um mundo conectado como o de hoje, e cada 
+vez mais democrático, cabe a nós organizarmos nossas 
+vidas para realmente tirarmos do papel cada projeto que 
+é relevante para nós e também criarmos um dia a dia que 
+exalte os valores nos quais acreditamos.
+	
+Convido todos vocês a fazerem parte do movimento 
+#MeuCodigoAberto, a ter coragem de agarrar o que é o 
+melhor para você e ser você mesmo, e a transformar seus 
+
+1 1
+maiores aprendizados em conteúdo aberto para o mundo. 
+Use o que aprendeu e gere valor para todos. 
+	
+Como participar? Um ótimo primeiro passo 
+é parar para se observar, e procurar entender o seu 
+código. Um segundo passo é abrir esse código. Pelo 
+nosso aplicativo “Meu Código Aberto” e pelo nosso site 
+www.meucodigoaberto.com.br você pode criar listas 
+de aprendizados abertos ou posts especiais que te 
+representem. 
+	
+Juntos, de forma aberta, podemos ajudar com que 
+cada um encontre a sua jornada mais incrível possível.
+Com todo carinho,
+Bel Pesce
+
+1 2
+
+_CADA UM É CADA 
+UM, MAS TODOS 
+PODEM APRENDER 
+COM TODOS.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+1 4
+_ C A D A  U M  É  C A D A  U M,  M A S  T O D O S  P O D E M  A P R E N D E R  C O M  T O D O S.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+1 5
+_ C A D A  U M  É  C A D A  U M,  M A S  T O D O S  P O D E M  A P R E N D E R  C O M  T O D O S.
+Tenho reparado que os melhores aprendizados 
+que temos com outras pessoas não são 
+planejados. Eles aparecem em longas e 
+honestas conversas sobre a vida. Aquelas 
+conversas com tantas ramificações e tantos 
+assuntos para falar, que os dois lados geram 
+uma conexão muito forte e se abrem um com 
+outro de uma forma linda e transparente. Uma 
+dica simples e poderosa é marcar conversas 
+informais com as pessoas, e se mostrar 
+genuinamente interessado em aprender mais 
+sobre a vida delas.
+PAPOS 
+SOBRE A 
+VIDA.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+1 6
+_ E S Q U E Ç A  O  M E L H O R  E  A S  M É D I A S.
+_DOIS
+DE VOCÊ.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+1 7
+_ D O I S  D E  V O C Ê.
+HÁ UM 
+VALOR 
+INESTIMÁVEL 
+EM TER 
+CLAREZA 
+SOBRE QUEM 
+VOCÊ É.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+1 8
+_ D O I S  D E  V O C Ê.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+1 9
+_ D O I S  D E  V O C Ê.
+Entre tantas observações, é fácil 
+esquecer o que vemos. Por isso, ando 
+sempre com um caderno no qual anoto 
+insights sobre mim mesma. Chamo-o 
+de Caderninho do Autoconhecimento. 
+Ele me ajuda a nunca perder algo 
+interessante que observei sobre 
+mim mesma, e me possibilita voltar, 
+analisar cada pensamento com mais 
+profundidade e desenhar a melhor 
+decisão para conseguir incorporar em 
+minha vida ações que transformem 
+aquele aprendizado em algo positivo 
+para mim e para todos a minha volta.
+CADERNINHO DO
+AUTOCONHECIMENTO.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+2 0
+_ D O I S  D E  V O C Ê.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+2 1
+_ D O I S  D E  V O C Ê.
+Quem já experienciou ouvir de peito 
+aberto um outro alguém sabe o quanto 
+uma conversa honesta pode ensinar. 
+Agora, por que não replicar isso em 
+uma conversa consigo mesmo? Papo 
+de louco? Não, papo de quem quer 
+entender melhor quem é.
+CONVERSAS 
+CONSIGO 
+MESMO.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+2 2
+_ D O I S  D E  V O C Ê.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+2 3
+_ D O I S  D E  V O C Ê.
+Às vezes, quando assisto ao meu 
+próprio reality show, gosto de fazer uma 
+brincadeira. No final do dia, retomo os 
+acontecimentos e escrevo uma espécie 
+de script do dia. Gosto de reler e pensar 
+se eu poderia ter transformado o script 
+em algo mais rico com ações simples. 
+Sempre surgem ideias legais. Em cima 
+disso, gosto de, logo depois, escrever o 
+script de amanhã, que vira um roteiro-
+base com ideias do que posso fazer 
+para transformar o próximo 
+episódio da minha vida em algo 
+mais completo.
+SCRIPT 
+DE ONTEM, 
+SCRIPT DE 
+AMANHÃ.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+2 4
+_ D O I S  D E  V O C Ê.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+2 5
+_ D O I S  D E  V O C Ê.
+Outra maneira eficaz de se observar é 
+anotar como você se sente em certos 
+momentos e também o que fez antes 
+daquele momento. Isso nos permite 
+entender a ligação entre como algumas 
+situações determinam aquilo que 
+sentimos. 
+Um teste legal também é pegar um 
+momento no qual você está muito bem 
+ou muito mal, testar uma ação, e ver 
+como estará no momento seguinte. 
+Pouco a pouco, você descobrirá o que 
+altera o seu humor e como cada ação 
+altera seus sentimentos.
+MEDIDOR 
+DE HUMOR.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+2 6
+_ D O I S  D E  V O C Ê.
+
+_ESQUEÇA O
+MELHOR E AS 
+MÉDIAS.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+2 8
+_ E S Q U E Ç A  O  M E L H O R  E  A S  M É D I A S.
+CERTO PARA MIM É 
+SABER VALORIZAR
+O QUE VOCÊ TEM 
+DE MELHOR, 
+SABER ALINHAR 
+OPORTUNIDADES 
+QUE APROVEITEM 
+O MELHOR DE VOCÊ 
+E AO MESMO TEMPO 
+TE APROXIMEM DOS 
+MAIORES SONHOS 
+QUE VOCÊ TEM.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+2 9
+_ E S Q U E Ç A  O  M E L H O R  E  A S  M É D I A S.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+3 0
+_ E S Q U E Ç A  O  M E L H O R  E  A S  M É D I A S.
+Você já parou para pensar quais foram 
+as grandes decisões da sua vida e quais 
+parâmetros pesaram no momento da 
+sua decisão? Está aí um exercício que eu 
+adoro: listar as grandes decisões que já 
+fiz e o que as influenciou.
+LISTAR 
+AS 
+GRANDES 
+DECISÕES 
+DA SUA 
+VIDA.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+3 1
+_ E S Q U E Ç A  O  M E L H O R  E  A S  M É D I A S.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+3 2
+_ E S Q U E Ç A  O  M E L H O R  E  A S  M É D I A S.
+É fácil perdermos o contexto do quanto 
+queremos algo. Conheci muita gente 
+que sonhou dia e noite, por anos, em 
+passar no vestibular, e daí quando 
+finalmente passou, aquilo virou normal. 
+Quando conquistamos algo, é comum 
+nos acostumarmos que já temos aquilo 
+para a nossa vida e focar em outros 
+desejos. Mas se você rebobinar a fita 
+da sua vida e procurar por momentos 
+nos quais queria algo que parecia 
+extremamente grandioso, que nunca 
+imaginou ser possível fazer e depois fez, 
+tenho certeza que encontrará alguns 
+exemplos. Voltar para esse momento e 
+pensar em todos os detalhes sobre como 
+você transformou algo que 
+parecia impossível em uma realidade, 
+pode te dar um norte precioso sobre 
+como ultrapassar obstáculos.
+COMO FIZ O 
+QUE FIZ?
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+3 3
+_ 1 0 0 %  F I E L  A O S  S E U S  V A L O R E S.
+_100% FIEL
+AOS SEUS
+VALORES.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+3 4
+_ 1 0 0 %  F I E L  A O S  S E U S  V A L O R E S.
+NÃO EXISTEM 
+DESCULPAS. 
+QUEM QUER,   
+FAZ. SE VOCÊ 
+ACHA QUE PODE 
+CONSEGUIR AS 
+COISAS OU NÃO, 
+DE  UMA FORMA 
+OU DE OUTRA, 
+ESTÁ CERTO.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+3 5
+_ 1 0 0 %  F I E L  A O S  S E U S  V A L O R E S.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+3 6
+_ 1 0 0 %  F I E L  A O S  S E U S  V A L O R E S.
+Quais as frases que representam os 
+valores pelos quais você vive? Não será 
+de um momento para outro que criará 
+essa lista, mas vale criar um Desafio do 
+Mês, no qual todo dia você resume em 
+uma frase algum sentimento forte pelo 
+qual você vive. 
+LISTA 
+DE
+VALORES
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+3 7
+_ 1 0 0 %  F I E L  A O S  S E U S  V A L O R E S.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+3 8
+_ E S Q U E Ç A  O  M E L H O R  E  A S  M É D I A S.
+_PARÂMETROS 
+CLAROS PARA 
+DECISÕES.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+3 9
+_ P A R Â M E T R O S  C L A R O S  P A R A  D E C I S Õ E S.
+MOTIVAÇÃO 
+É UM 
+PARÂMETRO 
+REAL PARA 
+AS MINHAS 
+DECISÕES, 
+POIS AFLORA 
+O  MELHOR
+DE MIM.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+4 0
+_ P A R Â M E T R O S  C L A R O S  P A R A  D E C I S Õ E S.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+4 1
+_ P A R Â M E T R O S  C L A R O S  P A R A  D E C I S Õ E S.
+Assim como esse teste simples que criei, 
+vale a pena você criar miniprojetos que 
+podem testar as suas motivações. Esses 
+testes podem te ajudar a encontrar os 
+maiores parâmetros da sua vida.
+CRIANDO 
+TESTES 
+DE TIRAR 
+O SONO.
+
+_SABER BEM
+COMO VOCÊ É.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+4 3
+_ S A B E R  B E M  C O M O  V O C Ê  É.
+ESTAR VIVA 
+É TER 
+ACESSO A 
+UM BELO 
+MEIO PARA 
+PRATICAR 
+A ARTE DE 
+VIVER.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+4 4
+_ S A B E R  B E M  C O M O  V O C Ê  É.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+4 5
+_ S A B E R  B E M  C O M O  V O C Ê  É.
+Um exercício bem interessante é colocar 
+no papel quem você acredita ser. Nas 
+próximas semanas, anote em um 
+Caderninho como se sente ou reage em 
+diversas situações. Depois compare se 
+essas anotações vão mesmo de encontro 
+ao que você acredita ser. Busque 
+padrões: quando você está bem, quando 
+está cansado, quando sente medo? Para 
+saber bem quem você é, vale a pena 
+anotar como se sente em diversas 
+situações, e depois buscar esses 
+padrões. Foi assim que aprendi melhor 
+quem eu sou.
+VOCÊ É 
+QUEM 
+ACHA 
+QUE É?
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+4 6
+_ S A B E R  B E M  C O M O  V O C Ê  É.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+4 7
+_ S A B E R  B E M  O N D E  Q U E R  C H E G A R.
+_SABER BEM 
+ONDE QUER 
+CHEGAR.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+4 8
+_ S A B E R  B E M  O N D E  Q U E R  C H E G A R.
+QUANTO MAIS 
+ESPECÍFICA 
+FOR A SUA 
+META, 
+MAIS VOCÊ 
+CONSEGUIRÁ 
+SENTIR 
+O QUÃO 
+INCRÍVEL 
+SERÁ 
+CHEGAR NELA.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+4 9
+_ S A B E R  B E M  O N D E  Q U E R  C H E G A R.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+5 0
+_ S A B E R  B E M  O N D E  Q U E R  C H E G A R.
+Sem impor porém ou receios, escreva 
+em um papel tudo que gostaria de 
+realizar em um ano, cinco anos e dez 
+anos. Não pense se aquilo será fácil ou 
+difícil, ou se é uma ideia maluca. Um 
+mês depois, faça o mesmo, sem olhar 
+os papéis anteriores. Faça isso por 
+alguns meses, e compare os papéis. Será 
+interessante ver como eles mudaram. 
+Mas terão algumas metas que sempre 
+estarão em todos os papéis. Planeje 
+com muito carinho como pode alcançar 
+essas metas.
+ESCREVA SEUS 
+PLANOS PARA 
+DAQUI UM ANO, 
+CINCO ANOS 
+E DEZ ANOS. 
+VÁRIAS VEZES.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+5 1
+_ S U A  M E T A  N Ú M E R O  1.
+_SUA META 
+NÚMERO 1.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+5 2
+_ S U A  M E T A  N Ú M E R O  1.
+PARE E 
+PENSE: QUAL 
+O OBJETIVO 
+MAIS 
+IMPORTANTE 
+DA SUA VIDA?
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+5 3
+_ S U A  M E T A  N Ú M E R O  1.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+5 4
+_ S U A  M E T A  N Ú M E R O  1.
+Essa não é uma resposta fácil. Só 
+vivendo intensamente e entendendo 
+como cada momento te faz sentir é que 
+você conseguirá priorizar suas metas. 
+Algo que ajuda é olhar para as metas 
+que já tem e, para cada uma delas, 
+entender o porquê dessa meta estar em 
+sua lista. Por que você decidiu que tem 
+que colocar energia e trabalho naquele 
+objetivo? O que ele diz sobre você, o que 
+ele traz para você? Pouco a pouco, seus 
+porquês ficarão mais claros. Com suas 
+razões em mãos, por que não desenhar 
+a meta que mais se alinha com todas 
+essas razões? Normalmente, a 
+grande meta que engloba as maiores 
+de suas razões acaba por ser a sua meta 
+número 1. 
+DEFINA SEUS 
+PORQUÊS E 
+SUA META 
+NÚMERO 1
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+5 5
+_ S U A  M E T A  N Ú M E R O  1.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+5 6
+_ I N T E R E S S E S  C R E S C E M  E  E V O L U E M.
+_INTERESSES 
+CRESCEM E 
+EVOLUEM.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+5 7
+_ I N T E R E S S E S  C R E S C E M  E  E V O L U E M.
+INTERESSES 
+CRESCEM E 
+EVOLUEM. 
+E ISSO É 
+ÓTIMO.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+5 8
+_ I N T E R E S S E S  C R E S C E M  E  E V O L U E M.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+5 9
+_ I N T E R E S S E S  C R E S C E M  E  E V O L U E M.
+Mergulhe nos últimos cinco anos da sua 
+vida: o que mudou? Quais interesses 
+cresceram? Quais novos interesses 
+apareceram? Como você quer levar 
+esses interesses adiante nos 
+próximos cinco anos?
+ANALISE 
+SEUS 
+ÚLTIMOS 
+CINCO ANOS 
+E SEUS 
+PRÓXIMOS 
+CINCO 
+ANOS.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+6 0
+_ I N T E R E S S E S  C R E S C E M  E  E V O L U E M.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+6 1
+_ I N T E R E S S E S  C R E S C E M  E  E V O L U E M.
+Quais são as coisas que você sempre 
+quis aprender, mas nunca deu o 
+primeiro passo? Talvez seja desenhar, 
+correr, cozinhar. Talvez seja tocar um 
+instrumento, talvez seja aprender 
+vendas. Qualquer que seja seu interesse, 
+coloque no papel novas coisas que 
+gostaria de aprender nos próximos 
+cinco anos.
+BUSQUE 
+NOVOS 
+INTERESSES.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+6 2
+_ F O C O:  S O N H O S  C O N E C T A D O S.
+_FOCO: SONHOS 
+CONECTADOS.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+6 3
+_ F O C O:  S O N H O S  C O N E C T A D O S.
+FOCO É SABER 
+CONECTAR 
+SEUS SONHOS 
+PARA QUE 
+VOCÊ POSSA 
+EVOLUÍ-LOS 
+DA MELHOR 
+MANEIRA 
+POSSÍVEL.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+6 4
+_ F O C O:  S O N H O S  C O N E C T A D O S.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+6 5
+_ F O C O:  S O N H O S  C O N E C T A D O S.
+Um dos exercícios de que gosto de fazer 
+é pegar três folhas de papel ou três 
+cartolinas, e primeiro preencher duas 
+delas com o seguinte:
+Cartolina 1: todos os meus projetos atuais.
+Cartolina 2: os meus maiores sonhos.
+A partir disso, faço o exercício de tentar 
+conectar meus projetos atuais com 
+os meus maiores sonhos. Se eu não 
+achar conexões, tenho que rever a lista 
+de projetos e sonhos. Algumas vezes 
+encontro conexões distantes, e há alguns 
+buracos que têm que ser preenchidos 
+para realmente ligar melhor os projetos a 
+aonde quero chegar. A terceira 
+cartolina é para anotar esses projetos 
+futuros que poderiam agregar aos 
+projetos atuais e ligar melhor todos os 
+projetos a todos os sonhos.
+O MAPA 
+DA SUA 
+VIDA.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+6 6
+_ F O C O:  S O N H O S  C O N E C T A D O S.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+6 7
+_ P E N S A N D O  E M  C A M A D A S.
+_PENSANDO 
+EM CAMADAS.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+6 8
+_ P E N S A N D O  E M  C A M A D A S.
+CAMADAS 
+AJUDAM A 
+PENSAR EM 
+ESCALA E EM 
+PROFUNDIDADE.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+6 9
+_ P E N S A N D O  E M  C A M A D A S.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+7 0
+_ P E N S A N D O  E M  C A M A D A S.
+Pegue as cartolinas do exercício do 
+capítulo anterior e desenhe as conexões 
+em camadas.
+AS 
+CAMADAS 
+DOS 
+SEUS 
+SONHOS.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+7 1
+_ N O V O S  D E S A F I O S  P A R A  A M P L I A R  A  S U A  M I S S Ã O.
+_NOVOS DESAFIOS 
+PARA AMPLIAR A  
+SUA MISSÃO.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+7 2
+_ N O V O S  D E S A F I O S  P A R A  A M P L I A R  A  S U A  M I S S Ã O.
+VALE 
+RESSALTAR 
+QUE NENHUM 
+NOVO TEMA 
+SUBSTITUIU 
+TEMAS 
+ANTERIORES.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+7 3
+_ N O V O S  D E S A F I O S  P A R A  A M P L I A R  A  S U A  M I S S Ã O.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+7 4
+_ N O V O S  D E S A F I O S  P A R A  A M P L I A R  A  S U A  M I S S Ã O.
+Talvez você não perceba, mas, ao 
+viver, pode estar acumulando alguns 
+interesses e aprendizados que são 
+capazes de ampliar a sua missão. 
+Por exemplo, eu tenho um amigo 
+que é comediante e tem um curso de 
+criatividade. O cara é fera. Muito do 
+seu conteúdo é gerado ao observar o 
+mundo. Em breve, ele será pai. Isso 
+poderá ampliar sua missão de professor 
+de criatividade? Totalmente, mas 
+poucos veriam isso. Ele percebeu, 
+e inclusive já está modelando um 
+novo curso sobre como criar crianças 
+criativas. E você? Como poderia 
+ampliar a sua missão por interesses ou 
+novos desafios que já tem ou em breve 
+terá em sua vida?
+COMO VOCÊ 
+PODERIA 
+AMPLIAR A 
+SUA MISSÃO?
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+7 5
+_ N O V O S  D E S A F I O S  P A R A  A M P L I A R  A  S U A  M I S S Ã O.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+7 6
+_ G R A N D E S  T R A N S F O R M A Ç Õ E S  S Ã O  O K.
+_GRANDES 
+TRANSFORMAÇÕES 
+SÃO OK.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+7 7
+_ G R A N D E S  T R A N S F O R M A Ç Õ E S  S Ã O  O K.
+GRANDES 
+TRANSFORMAÇÕES 
+SÃO TOTALMENTE 
+ACEITÁVEIS SE 
+TE LEVAREM 
+MAIS PERTO
+DE FAZER O SEU 
+MELHOR E SER 
+A SUA MELHOR 
+VERSÃO.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+7 8
+_ G R A N D E S  T R A N S F O R M A Ç Õ E S  S Ã O  O K.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+7 9
+_ G R A N D E S  T R A N S F O R M A Ç Õ E S  S Ã O  O K.
+Como eu descobri que gostava de 
+comunicação? Eu sempre quis escrever 
+um livro, mas era algo que eu sempre 
+adiava, já que meu foco estava em 
+aprender a programar software. Um 
+belo dia, decidi que ia fazer o livro, 
+mas de forma simplificada. Ia escrever 
+no meu computador mesmo, lançar 
+em formato PDF e disponibilizar 
+gratuitamente pela internet. Simplificar 
+algo que você sempre quis fazer pode te 
+ajudar a dar os primeiros passos. E, 
+daí, se era algo que realmente queria 
+fazer, voará nos próximos passos. O 
+que é que você sempre quis fazer? 
+Simplifique e faça.
+ALGO QUE 
+SEMPRE 
+QUIS 
+FAZER.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+8 0
+_ S E N D O  H O N E S T O  C O N S I G O  M E S M O.
+_SENDO HONESTO 
+CONSIGO MESMO.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+8 1
+_ S E N D O  H O N E S T O  C O N S I G O  M E S M O.
+SER 
+ALGUÉM 
+QUE VOCÊ 
+NÃO É, É 
+DESPERDIÇAR 
+QUEM VOCÊ É.
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+8 2
+_ S E N D O  H O N E S T O  C O N S I G O  M E S M O.
+_DICA
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+8 3
+_ S E N D O  H O N E S T O  C O N S I G O  M E S M O.
+Faça uma lista de características suas 
+das quais tem orgulho e nunca gostaria 
+de mudar.
+O QUE 
+NÃO 
+QUER 
+MUDAR?
+
+M E U  C Ó D I G O  A B E R T O  |  B E L  P E S C E
+8 4
+_ S E N D O  H O N E S T O  C O N S I G O  M E S M O.
+
+Para saber mais sobre a autora, acesse o site: 
+www.belpesce.com.br 
+Você também pode curtir as redes sociais da Bel 
+para ficar por dentro das novidades e acompanhar 
+o dia a dia da empreendedora.
+Conheça os cursos disponíveis na escola da Bel em 
+www.fazinova.com.br
+Leia os outros livros, confira os audiolivros e baixe versões 
+gratuitas em www.livrosdabel.com.br
+Veja algumas palestras da Bel pelo Brasil e pelo mundo em 
+www.palestrasdabel.com.br
+Acompanhe dicas rápidas sobre crescimento pessoal e 
+profissional em www.caderninhodabel.com.br
+www.facebook.com/belpesce
+www.twitter.com/belpesce
+www.instagram.com/belpesce 
+Snapchat: @belpesce
+Periscope: @belpesce
+QUER CONHECER 
+TODOS OS 
+PROJETOS DA 
+BEL PESCE?
+
+Fique por dentro de nossos títulos, autores, lançamentos e 
+eventos.
+Visite o site www.enkla.com.br, cadastre-se para receber as 
+novidades e curta nossas redes sociais para ter acesso 
+a conteúdo exclusivo . 
+Se quiser receber informações por e-mail, basta se 
+cadastrar em nosso site ou enviar uma mensagem 
+para contato@enkla.com.br
+www.enkla.com.br 
+www.facebook.com/editoraenkla  
+www.twitter.com/enklaeditora 
+www.instagram.com/enklaeditora  
+QUER SABER 
+MAIS SOBRE 
+A ENKLA?

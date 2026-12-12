@@ -1,0 +1,223 @@
+# -*- coding: utf-8 -*-
+"""Fala das instruções e dos trechos com as vozes do HIPNO·LAB (Claude, 02/12/2026).
+
+O botão "Ouvir" pede uma fala. A primeira resposta sai na hora com a voz do Windows que o HIPNO·LAB
+já usa (Maria para a feminina, Daniel para a masculina). Em seguida, uma fila de fundo refaz a mesma fala
+com a voz neural do HIPNO·LAB (Nova feminina, Aaron masculino) SÓ quando a trava de processo pesado
+estiver livre (regra do revezamento da vaga pesada). Quando a neural fica pronta, ela passa a ser a usada.
+Tudo fica guardado em cache_fala/ (o mesmo texto não é sintetizado duas vezes).
+"""
+from __future__ import annotations
+import hashlib
+import os
+import re
+import threading
+import time
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+try:
+    from . import repeticao as REP
+except ImportError:            # rodando solto
+    import repeticao as REP
+PASTA = os.environ.get("FEITICO_CACHE_FALA") or os.path.join(AQUI, "cache_fala")
+GENEROS = {
+    "feminina": {"neural": "xtts_nova", "reserva": "feminina", "nome": "Nova (feminina, HIPNO·LAB)", "nome_reserva": "Maria (feminina, HIPNO·LAB)"},
+    "masculina": {"neural": "xtts_aaron", "reserva": "masculina_hipnose", "nome": "Aaron (masculina, HIPNO·LAB)", "nome_reserva": "Daniel (masculina, HIPNO·LAB)"},
+}
+VELOCIDADE = 112
+_LK = threading.Lock()
+PEDIDOS: dict[str, dict] = {}
+_PEND_NEURAL: dict[str, tuple] = {}       # id -> (texto, genero)
+_TTS = None
+
+
+def ligar(tts_mod):
+    """recebe o módulo tts_voz do HIPNO·LAB (já importado pelo motor)."""
+    global _TTS
+    _TTS = tts_mod
+    os.makedirs(PASTA, exist_ok=True)
+    threading.Thread(target=_fila_neural, daemon=True).start()
+
+
+def spec(g: str) -> dict:
+    """'feminina'/'masculina' ou o id de qualquer voz do HIPNO·LAB (para a lista de vozes ouvir cada uma)."""
+    if g in GENEROS:
+        return GENEROS[g]
+    P = (_TTS.PERFIS if _TTS else {}).get(g)
+    if not P:
+        return GENEROS["feminina"]
+    rot = P.get("rotulo", g)
+    res = g if P.get("motor") != "xtts" else ("feminina" if P.get("genero") == "female" else "masculina_hipnose")
+    return {"neural": g if P.get("motor") == "xtts" else None, "reserva": res, "nome": rot, "nome_reserva": rot if res == g else rot + " (reserva do Windows até a placa ficar livre)"}
+
+
+def limpar(texto: str) -> str:
+    """tira as marcas do roteiro para a voz não ler colchetes nem chaves."""
+    t = REP.expandir(texto or "", " ... ")           # «Diga três vezes: X» vira X dito três vezes (o guia FAZ, não lê a instrução)
+    t = re.sub(r"\[\s*pausa[^\]]*\]", " ", t, flags=re.I)
+    t = t.replace("{", "").replace("}", "").replace("«", "").replace("»", "")
+    t = re.sub(r"[#*_`>|]", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def chave(texto: str, genero: str, lento: bool = False) -> str:
+    return hashlib.sha1((genero + "|" + ("L|" if lento else "") + limpar(texto) + "|t2").encode("utf-8")).hexdigest()[:16]
+
+
+# ---- tratamento da voz (06/12/2026, doug: "extremamente robotizada, não foi nem um pouco tratada")
+# Cadeia suave do efeitos_voz (FFmpeg): calor nos graves, menos aspereza, compressão leve, um pouco de sala (reverb curto).
+# Depois volume nivelado (−19 LUFS, mais baixo que o áudio final porque o guia fala perto do ouvido) com teto de pico.
+TRATAMENTO = {"corpo": 2.5, "presenca": -1.2, "lp": 9500, "comp": 35, "reverb": 14}
+
+
+def tratar_wav(caminho: str) -> bool:
+    try:
+        import numpy as np
+        from . import efeitos_voz as FX, loudness as LD
+        x = FX._wav_ler(caminho)
+        if x is None or len(x) < 2000:
+            return False
+        y = FX.aplicar(x, dict(TRATAMENTO))
+        try:
+            lu = LD.lufs_integrado(y, FX.SR)
+            if lu > -70:
+                y = y * np.float32(10 ** ((-19.0 - lu) / 20.0))
+        except Exception:
+            pass
+        pico = float(np.max(np.abs(y))) or 1.0
+        if pico > 0.89:
+            y = y * np.float32(0.89 / pico)
+        FX._wav_escrever(y.astype(np.float32), caminho)
+        return True
+    except Exception as e:
+        print("[fala] tratamento não aplicado:", str(e)[:120])
+        return False
+
+
+def _arq(fid: str, neural: bool) -> str:
+    return os.path.join(PASTA, fid + ("_neural" if neural else "_windows") + ".wav")
+
+
+def _ok(p):
+    return os.path.exists(p) and os.path.getsize(p) > 2000
+
+
+def estado(fid: str) -> dict:
+    with _LK:
+        p = dict(PEDIDOS.get(fid) or {})
+    if not p:
+        for neural in (True, False):
+            if _ok(_arq(fid, neural)):
+                return {"id": fid, "estado": "pronta", "neural": neural}
+        return {"id": fid, "estado": "desconhecida"}
+    if _ok(_arq(fid, True)):
+        p.update(estado="pronta", neural=True, voz=spec(p["genero"])["nome"])
+    return p
+
+
+def arquivo(fid: str):
+    for neural in (True, False):
+        if _ok(_arq(fid, neural)):
+            return _arq(fid, neural)
+    return None
+
+
+def pedir(texto: str, genero: str = "feminina", lento: bool = False, so_neural: bool = False) -> dict:
+    if genero not in GENEROS and not (_TTS and genero in _TTS.PERFIS):
+        genero = "feminina"
+    t = limpar(texto)
+    if not t:
+        raise ValueError("não há texto para falar")
+    if len(t) > 4000:
+        t = t[:4000]
+    fid = chave(t, genero, lento)
+    with _LK:
+        if fid in PEDIDOS and PEDIDOS[fid]["estado"] in ("gerando", "pronta"):
+            pass
+        else:
+            PEDIDOS[fid] = {"id": fid, "genero": genero, "lento": lento, "estado": "gerando", "neural": False, "voz": spec(genero)["nome_reserva"], "erro": None}
+            if _ok(_arq(fid, True)):
+                PEDIDOS[fid].update(estado="pronta", neural=True, voz=spec(genero)["nome"])
+            elif _ok(_arq(fid, False)):
+                PEDIDOS[fid].update(estado="pronta")
+                if spec(genero)["neural"]:
+                    _PEND_NEURAL[fid] = (t, genero, lento)
+            elif so_neural and spec(genero)["neural"]:
+                PEDIDOS.pop(fid, None)                       # aquecimento: só entra na fila da voz neural, sem gastar a voz do Windows
+                _PEND_NEURAL[fid] = (t, genero, lento)
+            else:
+                threading.Thread(target=_gerar_windows, args=(fid, t, genero), daemon=True).start()
+                if spec(genero)["neural"]:
+                    _PEND_NEURAL[fid] = (t, genero, lento)
+    return estado(fid)
+
+
+def _gerar_windows(fid, texto, genero):
+    try:
+        pasta = os.path.join(PASTA, "_tmp_" + fid)
+        os.makedirs(pasta, exist_ok=True)
+        r = _TTS.sintetizar_lote([texto], spec(genero)["reserva"], VELOCIDADE + 20, 0.9, pasta=pasta)[0]
+        if not r:
+            raise RuntimeError("a voz do Windows não respondeu")
+        os.replace(r, _arq(fid, False))
+        tratar_wav(_arq(fid, False))
+        with _LK:
+            PEDIDOS[fid].update(estado="pronta")
+    except Exception as e:
+        with _LK:
+            PEDIDOS[fid].update(estado="erro", erro=str(e)[:200])
+
+
+def trava_livre() -> bool:
+    try:
+        import json
+        d = json.load(open(r"C:\Users\Douglas\Downloads\ARCH-NEURAL 3D-MNLS v3\FORJA\TRAVA_PROCESSO_PESADO.json", encoding="utf-8"))
+        return not d.get("dono")
+    except (OSError, ValueError):
+        return True
+
+
+def pendentes_neurais() -> int:
+    with _LK:
+        return len(_PEND_NEURAL)
+
+
+def _fila_neural():
+    """refaz com Nova/Aaron em lote quando a placa de vídeo está livre; nunca toma a vaga de ninguém. Cada clipe pronto passa pelo tratamento de voz."""
+    while True:
+        time.sleep(45)
+        if _TTS is None or not getattr(_TTS, "TEM_XTTS", False) or not trava_livre():
+            continue
+        with _LK:
+            lote = list(_PEND_NEURAL.items())[:24]
+        for genero, lento in sorted({(v[1], v[2]) for _, v in lote}):
+            if not spec(genero)["neural"]:
+                continue
+            itens = [(v[0], _arq(fid, True), fid) for fid, v in lote if v[1] == genero and v[2] == lento and not _ok(_arq(fid, True))]
+            if not itens:
+                continue
+            try:
+                _TTS._lote_xtts([(t, a) for t, a, _ in itens], spec(genero)["neural"], VELOCIDADE, espera_trava=20)
+                for _t, a, _f in itens:
+                    if _ok(a):
+                        tratar_wav(a)
+            except Exception as e:
+                print("[fala] XTTS não deu agora:", str(e)[:120])
+        with _LK:
+            for fid, _ in lote:
+                if _ok(_arq(fid, True)):
+                    _PEND_NEURAL.pop(fid, None)
+                    if fid in PEDIDOS:
+                        PEDIDOS[fid].update(estado="pronta", neural=True, voz=spec(PEDIDOS[fid]["genero"])["nome"])
+
+
+def aquecer(falas, genero="feminina"):
+    """põe na fila da voz neural (sem gastar a voz do Windows) os trechos que o guia vai falar, para ficarem prontos quando a placa estiver livre."""
+    n = 0
+    for f in falas:
+        try:
+            pedir(f["texto"], genero, bool(f.get("lento")), so_neural=True)
+            n += 1
+        except ValueError:
+            pass
+    return n

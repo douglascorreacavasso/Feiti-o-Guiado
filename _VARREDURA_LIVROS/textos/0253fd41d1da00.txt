@@ -1,0 +1,597 @@
+ERVA
+PLANETA
+ELEMENTO
+ATRIBUTO MÁGICO
+Abacate
+Vênus
+Água
+Amor, beleza e luxúria
+Abacaxi
+Sol
+Fogo
+Sorte, dinheiro, castidade
+Abóbora
+Lua
+Água
+Proteção contra espíritos
+Açafrão
+Sol
+Fogo
+Cura, felicidade, sucesso e dinheiro
+Aipo
+Mercúrio
+Ar
+Poderes psíquicos, sono
+Alcaçuz 
+Vênus
+Água
+Amor, prosperidade
+Alcaparra
+Vênus
+Ar
+Fortalecer a sexualidade e amor
+Alecrim
+Mercúrio
+Ar
+Fortalecer a saúde, o amor, proteção espiritual
+Alface
+Lua
+Água
+Proteção, divinação, amor, sono
+Alfafa
+Vênus
+Terra
+prosperidade, alegria
+Algodão
+Lua
+Água
+Proteção espiritual, saúde, sorte
+Alho
+Marte
+Fogo
+Proteção, cura, purificação, energia, coragem
+Almeirão
+Sol
+Fogo
+Romper obstáculos, abrir caminhos e obter sucesso
+Ameixa
+Vênus
+Água
+Amor, proteção.
+Amêndoa
+Mercúrio
+Terra
+Dinheiro, prosperidade
+Amora
+Vênus
+Água
+Dinheiro, proteção, cura
+Anis Estrelado
+Júpter
+Ar
+Sorte, poderes psíquicos, prosperidade
+Arroz
+Sol
+Ar
+Fertilidade, prosperidade e proteção contra energias negativas
+Arruda
+Marte
+Fogo
+Cura, elimina energias negativas, exoscismo, atrai proteção
+Artemísia
+Vênus
+Terra
+Sonhos proféticos, conhecimentos psíquicos, realização de projetos
+Aveia
+Vênus
+Terra
+Prosperidade, sucesso
+Azevinho
+Sol
+Fogo
+Atrair sorte, prosperidade e proteção
+Babosa
+Lua
+Água
+Sorte, amor e proteção
+Bambu
+Lua
+Água
+Realização dos desejos, atração e proteção
+Banana
+Vênus
+Água
+Fertilidade, potência, prosperidade.
+Batata
+Lua
+Terra
+Cura, visões.
+Baunilha
+Vênus
+Água
+Poder mental, amor e desejo sexual
+Beladona
+Saturno
+Terra
+Proteção, amor
+Benjoim
+Sol
+Ar
+Purificação, energia mágica, prosperidade
+Bergamota
+Mercúrio
+Ar
+Paz, alegria, contra insônia, estresse, dinheiro
+Beterraba
+Saturno
+Terra
+Paixão
+Bétula
+Vênus
+Terra
+Ritos de exorcismos, purificação, proteção
+Café
+Marte
+Fogo
+Mente consciente, energia mágica.
+Caju
+Sol
+Fogo
+Dinheiro.
+Camomila
+Sol
+Água
+Purificação, meditação, paz, bom sono, dinheiro.
+Cana de Açúcar
+Vênus
+Água
+Amor e luxúria.
+Canela
+Sol
+Fogo
+Energia, conhecimentos psíquicos, cura, prosperidade, amor.
+Cânfora
+Lua
+Água
+Purificação, energia.
+Capim limão
+Mercúrio
+Ar
+Percepção extrassensorial, força mágica.
+Cardamomo
+Vênus
+Água
+Amor, sexo
+Cardo Santo
+Marte
+Fogo
+Proteção, saúde, aumento do desejo sexual.
+Carvalho
+Saturno
+Terra
+Prosperidade.
+Cascara Sagrada
+Saturno
+Terra
+Justiça, prosperidade, atração de proteção.
+Castanha
+Mercúrio
+Ar
+Amor
+Cavalinha
+Saturno
+Terra
+Fertilidade.
+Cebola
+Marte
+Fogo
+Prosperidade, purificação, cura e coragem.
+Cedro
+Sol
+Fogo
+Autocontrole, espiritualidade, exorcismos.
+Cenoura
+Marte
+Fogo
+Favorecer a fertilidade e potência sexual.
+Cereja
+Vênus
+Água
+Amor, aumento da clarevidência.
+Cevada
+Vênus
+Terra
+Cura, amor, proteção.
+Chuchu
+Lua
+Água
+Favorecer a fertilidade, felicidade e o amor
+Cinco em rama
+Júpter
+Fogo
+Afastar adversidades, sorte, harmoniza o campo áurico.
+Cipreste
+Saturno
+Terra
+Saúde e tranquilidade.
+Coco
+Lua
+Água
+Purificação, proteção, castidade.
+Coentro
+Marte
+Fogo
+Amor, paixão, saúde e cura.
+Cominho
+Marte
+Fogo
+Proteger contra assaltos, acidentes e ataques, luxúria e saúde.
+Confrei
+Saturno
+Terra
+Segurança, viagens bem sucedidas e dinheiro.
+Cravo da Índia
+Júpter
+Fogo
+memória, coragem, proteção, cura, prosperidade, exorcismo.
+Curry
+Marte
+Fogo
+Proteção
+Damasco
+Vênus
+Ar
+Favorece o amor.
+Dente de Leão
+Júpter
+Ar
+Divinação, chama espíritos, realização de desejos.
+Erva Cidreira
+Lua
+Água
+Cura, amor, sucesso e purificação.
+Erva Doce
+Júpter
+Fogo
+Proteção, purificação e juventude.
+Ervilha
+Vênus
+Água
+Fertilidade e amor.
+Estragão
+Marte
+Fogo
+Elimina doenças e atrai proteção.
+Eucalipto
+Mercúrio
+Ar
+Saúde e proteção.
+Eufrásia
+Sol
+Fogo
+Esclarecer situações, revelar segredos e poderes psíquicos
+Fala Negra
+Saturno
+Terra
+Realizar desejos.
+Feijão
+Mercúrio
+Ar
+Bane energias negativas, reconcilia pessoas e atrai amor
+Figueira
+Júpter
+Fogo
+Clarividência, energia sexual e amor.
+Framboesa
+Vênus
+Água
+Amor, conquista de desejos e proteção.
+Freixo
+Sol
+Fogo
+Proteção, prosperidade e saúde.
+Gengibre
+Marte
+Fogo
+Energia para magia, sexo, amor, dinheiro, coragem e potencializador
+Gergelim
+Marte
+Fogo
+Dinheiro e luxúria.
+Ginseng
+Sol
+Fogo
+Favorece o amor, saúde, beleza. Realiza desejos e atrai proteção.
+Grama
+Poderes psíquicos.
+Hera
+Saturno
+Terra
+Proteção, saúde e amor.
+Hibisco
+Vênus
+Água
+Luxúria, amor, divinação.
+Hipérico
+Marte
+Fogo
+Exoscismo,  sonhos proféticos, afastar os pesadelos.
+Hortelã
+Mercúrio
+Fogo
+Poderes psíquicos, purificação, sono, otimismo, alegria.
+Jacinto
+Vênus
+Água
+Amor, paz, bom sono.
+Jasmim
+Lua
+Água
+Amor, paz, espiritualidade, sexo, bom sono.
+Junípero
+Sol
+Fogo
+Proteção, purificação e recuperação.
+Laranja
+Sol
+Fogo
+Energia mágica, purificação e descontração.
+Lavanda
+Mercúrio
+Ar
+Sono, amor, paz e proteção.
+Limão
+Lua
+Água
+Amor, purificação e energia física.
+Losna / Absinto
+Marte
+Fogo
+Proteção e amor.
+Louro
+Sol
+Fogo
+Purificação, cura, proteção, prosperidade e poderes psíquicos.
+
+Lúpulo
+Marte
+Água
+Saúde e proteção.
+Maçã
+Vênus
+Água
+Amor, paz, alegria e cura.
+Madressilva
+Júpter
+Terra
+Dinheiro, prosperidade, conhecimentos ocultos.
+Malva
+Vênus
+Água
+Ritos de amor, afastar a negatividade.
+Malvisco
+Lua
+Água
+Aumentar poderes psíquicos e atrair proteção.
+Mamão
+Lua
+Água
+Amor e proteção.
+Mamona
+Saturno
+Terra
+Absorve a negatividade e traz proteção.
+Mandrágora
+Saturno
+Terra
+Ritos de amor, fortalecer o poder mágico, obter desejos e atrai sorte.
+Manjericão
+Marte
+Fogo
+Amor, exorcismo, clarevidência, cura dos males e dinheiro.
+Manjerona
+Mercúrio
+Ar
+Paz e bom sono.
+Maracujá
+Vênus
+Água
+Atrair paz, harmonia e fortalecer as amizades.
+Mate
+Fidelidade, amor e luxúria.
+Melão
+Lua
+Água
+Saúde.
+Menta
+Mercúrio
+Ar
+Energia física e prosperidade.
+Milefólio
+Vênus
+Água
+Amor e ritos de exorcismo.
+Milho
+Sol
+Fogo
+Atrair proteção e sorte.
+Mirra
+Lua
+Água
+Cura, meditação e espiritualidade.
+Morango
+Vênus
+Água
+Atrai o amor, a sorte e fortalece as amizades.
+Mostarda
+Sol
+Fogo
+Atrai proteção, prosperidade e fertilidade.
+Murta
+Vênus
+Terra
+Conceder vitória e garantir o amor
+Nenúfar
+Lua
+Água
+Provocar sonhos lúcidos, visões e facilitar a progeção consciente.
+Nogueira
+Sol
+Fogo
+Saúde e conquista de objetivos.
+Noz  
+Fertilidade, prosperidade, amor e sorte.
+Noz Moscada
+Júpter
+Fogo
+Energia mágica, dinheiro, energia física.
+Oliveira
+Sol
+Fogo
+Paz, cura, harmonia e proteção.
+Orégano
+Mercúrio
+Terra
+Atrair prosperidade, proteção, saúde e amor.
+Papoula Negra
+Saturno
+Terra
+Afastar pessoas negativas, atrair sorte, proteção e dinheiro.
+Patchouli
+Saturno
+Terra
+Sexo, energia e prosperidade.
+Pepino
+Lua
+Água
+Atrair cura, saúde, fertilidade e castidade.
+Pera
+Vênus
+Água
+Saúde, amor e luxúria.
+Pervinca
+Vênus
+Água
+Preparação de filtros do amor.
+Pêssego
+Vênus
+Água
+Atrair amor, longevidade e afastar más energias.
+Pimenta
+Marte
+Fogo
+Proteção e exorcismo.
+Pinheiro/Pinho
+Marte
+Ar
+Saúde, purificação, proteção, prosperidade e dinheiro.
+Poejo
+Marte
+Fogo
+Atrair força, proteção e paz.
+Prímula
+Vênus
+Ar
+Conservar juventude e fortalecer a saúde.
+Quelidônia
+Sol
+Fogo
+Clarividêndia e aumentar a percepção extrassensorial.
+Rabanete
+Marte
+Fogo
+Proteção e luxúria.
+Romã
+Mercúrio
+Terra
+Atrair fertilidade, realização de desejos e amor.
+Sabogueiro
+Lua
+Água
+Proteger em viagens e favorecer o aprendizado mágico.
+Salgueiro
+Lua
+Água
+Amor, proteção e cura.
+Salsa
+Mercúrio
+Terra
+Ritos de purificação e proteção.
+Salvia
+Júpter
+Ar
+Sabedoria, proteção, euforia e calmante.
+Samambaia
+Júpter
+Fogo
+Atrair prosperidade e afastar a negatividade.
+Sandalo
+Lua
+Água
+Saúde, espiritualidade, conceder desejos.
+Tâmara
+Sol
+Fogo
+Ritos e sortilégios de fertilidade, fortalecer o desejos sexual.
+Tanchagem
+Vênus
+Terra
+Fortalecer a força de vontade, saúde, proteção e afastar pessoas 
+indesejáveis.
+Tomate
+Vênus
+Água
+Atrair amor, proteção espiritual e prosperidade.
+Tomilho
+Sol
+Água
+Coragem e consciência.
+Trevo
+Mercúrio
+Ar
+2 folhas - Encontrar amor. 3 folhas - Amor e proteção. 4 folhas - 
+Riqueza, poderes psíquicos, amor.
+Trigo
+Vênus
+Terra
+Atrair fertilidade, prosperidade e abundância.
+Urtiga
+Marte
+Fogo
+Afastar energias maléficas, pessoas indesejadas e fortalecer a 
+saúde.
+Uva
+Lua
+Água
+Fertilidade e prosperidade.
+Valeriana
+Vênus
+Ar
+Proteção, amor, purificação e reconciliação de casais.
+Verbasco
+Saturno
+Terra
+Atrair proteção espiritual, fortalecer a saúde e afastar energias 
+negativas.
+Verbena
+Mercúrio
+Ar
+Amor e purificação.
+Vertiver
+Vênus
+Terra
+Proteção, dinheiro e amor.
+Violeta
+Vênus
+Terra
+Proteção e espiritualidade.
+Visco
+Sol
+Fogo
+Fecundidade, sorte, prosperidade, proteger a casa e afastar raios e 
+tempestades
+Zimbro
+Sol
+Fogo
+Atrair proteção, amor, saúde e fortalecer a energia sexual masculina.
+por Calidora Severa e Mijorn

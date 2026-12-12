@@ -1,0 +1,398 @@
+11
+Índice
+Prefácio: O Grimório e o Grey Council .............................................................. 15
+Grimório para o Aprendiz de Feiticeiro .............................................................. 19
+Prólogo: Um Solilóquio de Feitiçaria................................................................... 21
+Introdução............................................................................................................ 25
+Primeiro Curso: Feitiçaria ............................................................................. 29
+Primeira Aula: Sobre os Feiticeiros .................................................................... 31
+Segunda Aula: Tornando-se um Feiticeiro.......................................................... 45
+Terceira Aula: Fundamentos da Magia .............................................................. 58
+Quarta Aula: Artes Mágicas ............................................................................... 74
+Quinta Aula: Talentos Mágicos ........................................................................... 88
+Sexta Aula: Talvez Sonhar .................................................................................103
+Sétima Aula: Padrões de Magia ........................................................................ 113
+Segundo Curso: Natureza .............................................................................127
+Primeira Aula: Mistérios Naturais .....................................................................129
+Segunda Aula: A alma da Natureza ...................................................................143
+Terceira Aula: Os Elementos .............................................................................156
+Quarta Aula: De Volta à Natureza ....................................................................169
+Quinta Aula: Aventuras na Natureza .................................................................182
+Sexta Aula: Seu Jardim Mágico.........................................................................194
+Terceiro Curso: Prática ................................................................................. 211
+Primeira Aula: Ética da Magia...........................................................................213
+Segunda Aula: Instrumentos de Magia..............................................................222
+Terceira Aula: Seus Emblemas de Feitiçaria ....................................................238
+Quarta Aula: Seu Sanctum Sanctorum ............................................................250
+Quinta Aula: O Mundo Mágico..........................................................................258
+Sexta Aula: Correspondências ...........................................................................270
+Sétima Aula: Signos e Símbolos .........................................................................290
+Quarto Curso: Ritos.......................................................................................305
+Primeira Aula: Magia Prática ............................................................................307
+Segunda Aula: Espaços Rituais..........................................................................325
+Terceira Aula: Sobre os Rituais .........................................................................336
+Quarta Aula: Conduzindo um Ritual ..................................................................349
+
+12
+Grimório para o Aprendiz de Feiticeiro
+Quinta Aula: Períodos Mágicos .........................................................................363
+Sexta Aula: A Roda do Ano ...............................................................................375
+Sétima Aula: Encantamentos .............................................................................389
+Quinto Curso: Espectro, Parte 1 .................................................................407
+Primeira Aula: Meditação (Aqua) .....................................................................409
+Segunda Aula: Cura (Azul) ................................................................................418
+Terceira Aula: Sabedoria das Ervas (Verde) ....................................................433
+Quarta Aula: Adivinhação (Amarelo) ................................................................447
+Quinta Aula: Conjuração (Laranja) ...................................................................465
+Sexta Aula: Alquimia (Vermelho).......................................................................478
+Sexto Curso: Espectro, Parte 2 ...................................................................491
+Primeira Aula: Domínio dos Animais (Magia Marrom) ....................................492
+Segunda Aula: Cosmologia (Magia Violeta)...................................................... 511
+Terceira Aula: Matemágica (Magia Clara) .......................................................529
+Quarta Aula: Magia Cerimonial (Branca) .........................................................543
+Quinta Aula: Domínio da Sabedoria (Cinza) .....................................................557
+Sexta Aula: As Artes Negras (Preto)................................................................577
+Sétimo Curso: Sabedoria ...............................................................................593
+Primeira Aula: Os Outros Mundos ....................................................................595
+Segunda Aula: Deuses de Todas as Nações.....................................................608
+Terceira Aula: Os Outros ...................................................................................623
+Quarta Aula: O Bestiário Mágico ......................................................................635
+Quinta Aula: Os Feiticeiros da História .............................................................649
+Sexta Aula: Feiticeiros Modernos ......................................................................663
+Epílogo: Princípio ................................................................................................676
+Apêndice A: Cronologia da História da Magia. ................................................686
+Apêndice B: A Biblioteca do Feiticeiro .............................................................697
+Apêndice C: Créditos e Referências .................................................................703
+
+Oberon Zell-Ravenheart
+e o Grey Council
+
+
+15
+Prefácio: O Grimório e o Grey Council
+Por Raymond Buckland
+m grande número de pes-
+soas entre nós esperava –
+ansiava por – entrar no Ex-
+presso Hogwarts e seguir
+para uma academia que en-
+sinasse coisas de fato excitantes na vida.
+Coisas como magia, conhecimento de er-
+vas, adivinhação, conjuração, etc. Re-
+sumindo, estávamos ansiosos por apren-
+der FEITIÇARIA. Uma coisa é ler a
+respeito das experiências de outras pes-
+soas – mesmo de alguém tão fascinante
+quanto Harry Potter* – mas é algo bem
+diferente passar por todo o processo
+educacional da magia. Ser aluno de uma
+escola assim e saber que seus profes-
+sores são os melhores Feiticeiros e ma-
+gos do mundo seria algo inspirador. Mas
+como fazer isso? Como encontrar e fre-
+qüentar tal escola de Feitiçaria?
+Você ficará feliz em saber que
+não precisa esperar por um convite
+especial entregue por uma coruja
+ou por outro meio. Você nem
+precisa ser filho de um feiti-
+ceiro ou mago. De fato,
+você pode ser uma crian-
+ça comum e ainda entrar para essa es-
+cola. (Há rumores de que mesmo al-
+guns adultos comuns ficaram tão
+atraídos por ela que acharam um jei-
+to de entrar!) Onde fica essa acade-
+mia? Ela está aqui, em suas mãos. O
+Curso de Feitiçaria – pelo menos o nível
+do aprendiz – está contido neste livro. É
+como descobrir, de repente, que existe
+uma filial da Academia Hogwarts que
+você pode levar para casa! Encontram-
+se aqui sete cursos principais acresci-
+dos de apêndices e bibliografia, reuni-
+dos pelo Grey Council (Conselho Cin-
+zento) para que você estude e aprenda.
+Os membros do Grey Council são
+Feiticeiros e magos reais e famosos dos
+dias de hoje. Eles não são “inventados”
+por um autor. São vivos e reais e prati-
+cam sua arte por mais de 40 ou 50
+anos. Quando Harry Potter embar-
+cou pela primeira vez no Expresso
+Hogwarts para a Academia Ho-
+gwarts, ele foi apresentado às
+tradicionais figurinhas de Fei-
+ticeiros e magos que vinham
+nos pacotes de Rãs de Cho-
+*N.E.: Sugerimos a leitura de Harry Potter e a Filosofia, coletâ-
+nea de David Baggett e Shawn E. Klein, Madras Editora.
+
+16
+Grimório para o Aprendiz de Feiticeiro
+colate. Ron Weasley mostrou-as a Har-
+ry; elas traziam personalidades famosas
+como Merlin, Paracelso,* Morgana, Cir-
+ce, Cliodna, Ptolomeu, Dumbledore e
+Hengist. Tratava-se, na verdade, de uma
+mistura de Feiticeiros e magos reais com
+aqueles fictícios. Mas neste livro exis-
+tem apenas os reais.
+Conheço Oberon Ravenheart há
+mais de 30 anos. Ele é um dos pioneiros
+do Paganismo** nos Estados Unidos.
+Não posso imaginar ninguém melhor e
+mais qualificado do que ele para escre-
+ver um manual para aprendizes de Fei-
+ticeiros. Oberon é um feiticeiro (ele sem-
+pre foi!). Com décadas de experiência,
+ele, mais  que qualquer outra pessoa, é
+qualificado de maneira singular para es-
+crever esta obra, pois lecionou a maior
+parte de sua vida. Seu nome é muito res-
+peitado em todos os variados campos do
+Paganismo e da Feitiçaria. Ele é verda-
+deiramente um Ancião... do Paganismo,
+da Feitiçaria e da Magia.
+Como membro do Grey Council
+sou talvez um professor típico; portanto,
+deixe-me dizer algo a respeito de minha
+experiência. Há mais de 50 anos me sen-
+ti atraído por esses assuntos (Meio sé-
+culo! Como o tempo voa!). O que eu
+não teria dado, naquela época, para ob-
+ter acesso a um livro como este que
+agora você tem nas mãos. Mas esse co-
+nhecimento era difícil de conseguir na-
+queles dias. Eu tive de procurar e pes-
+quisar muito; seguir pistas antigas e ras-
+tros perdidos há muito tempo. Tive de
+implorar e tomar emprestado; e me tor-
+nar aprendiz dos poucos Feiticeiros co-
+nhecidos que conseguia encontrar. Com
+o passar dos anos, aprendi a usar a bola
+de cristal, ler as cartas de tarô, curar
+com minhas mãos, usar poções e ervas,
+e fazer muitas outras coisas que não são
+ensinadas nem tornadas acessíveis de
+modo geral.
+Há mais de 40 anos fui iniciado em
+uma convenção de Feiticeiros. Aprendi
+encantamentos e feitiços e a praticar
+magia. Foi um caminho longo e, muitas
+vezes, árduo. Mas foi muito satisfatório
+e, ao praticar o que aprendi, fui capaz de
+trazer ajuda, felicidade e conforto a vá-
+rias pessoas. Com o tempo me tornei pro-
+fessor e assim pude transmitir o conheci-
+mento que adquirira com tanto esforço.
+Os outros membros do Grey
+Council – aqueles que agora, por meio
+deste livro, são os seus professores –
+têm experiências parecidas com a mi-
+nha. Todos nós dedicamos nossa vida
+às artes mágicas e a tornar nosso co-
+nhecimento acessível àqueles que estão
+prontos a aceitá-lo... pessoas como
+você.
+Este livro é um grimório. A pala-
+vra deriva do antigo termo francês, gri-
+moire, que significa “gramática”. Trata-
+se de fato de uma gramática de magia.
+Em outras palavras, ele explica de modo
+exato como a magia é realizada: como é
+planejada, preparada, reunida e muito
+cuidadosamente colocada em prática.
+Você não poderia aprender uma língua
+estrangeira sem estudar. Seria necessá-
+rio aprender algumas palavras novas e
+reuni-las para que fizessem sentido.
+Você teria de conhecer algumas pala-
+vras alternativas que pudessem ser usa-
+das, e a pronúncia correta delas. Sem
+esse estudo, ninguém conseguiria enten-
+der você. Em outras palavras, seu apren-
+dizado não estaria produzindo resultados.
+*N.E.: Sugerimos a leitura de Paracelso, coletânea de Nicholas Goodrick-Clarke, Madras Editora.
+**N.E.: Ver também: Paganismo – uma Introdução da Religião Centrada na Terra, de Joyce e
+River Higginbotham, Madras Editora.
+
+Prefácio: O Grimório e o Grey Council
+17
+Assim também acontece com a Magia.
+Aprendendo a gramática – o grimório –
+você conseguirá não apenas se fazer
+entender (pelos elementos, espíritos,
+animais, árvores, plantas e todos os ou-
+tros aspectos da natureza – além, é cla-
+ro, dos outros Feiticeiros), mas também
+poderá mostrar que é fluente na lingua-
+gem – que a domina por completo. Isso
+significa se transformar em um feiticei-
+ro mestre, um feiticeiro reconhecido por
+seus iguais (aqueles que estão no mes-
+mo nível) como competente e esclare-
+cido.
+Em relação às matérias da escola,
+muitas vezes nos perguntamos: “Por que
+eu tenho de aprender isso?” “Qual a uti-
+lidade disso para qualquer pessoa?”.
+Você resiste a estudar e a fazer a tarefa
+de casa. Mas com o Grimório para o
+Aprendiz de Feiticeiro tudo mudou!
+Você esperará ansiosamente pelo pas-
+so seguinte, e o seguinte, e o seguinte!
+Estudar se tornará um prazer. Você não
+terá vontade de parar. Imagine apren-
+der coisas como os Fundamentos da Ma-
+gia, Habilidades Mágicas, A Alma da
+Natureza, Instrumentos de Magia, Em-
+blemas da Magia, Encantamentos, Con-
+jurações, Bestiário Mágico, etc. Que tí-
+tulos maravilhosos! Que assuntos ma-
+ravilhosos! Worthcunning, Mathema-
+gicks, Skrying. Palavras novas e ensi-
+namentos antigos. Este não é apenas um
+livro sobre Feitiçaria – é um livro de Fei-
+tiçaria!
+Deixe que o livro o leve em uma
+viagem. Ele inicia com Feitiçaria – acer-
+ca dos Feiticeiros, de como se tornar um
+feiticeiro; fundamentos da Magia; habi-
+lidades mágicas, etc. Ele apresenta ao
+leitor idéias e conceitos, e depois o con-
+duz por um caminho secreto que passa,
+algumas vezes, pelo assustador apare-
+cimento das árvores da floresta do co-
+nhecimento. Pelo caminho que nem tudo
+é o que parece. O que muitas pessoas
+consideram assustador ou amedrontador,
+você descobrirá que é seguro, inspira-
+dor e gerador de poder. O caminho pela
+floresta segue adiante, mas, quanto mais
+profundo ele fica, mais interessado você
+ficará. É como se aventurar na Floresta
+Proibida perto de Hogwarts. É um lugar
+no qual “segredos são guardados e mis-
+térios podem ser desvendados”.1 Have-
+rá tentações pelo caminho, sim. Apare-
+cerão alguns atalhos. Mas para onde
+eles de fato levam? A rota mais segura
+é junto aos guias, com o Grey Council.
+Você não desviará do caminho. Lembre-
+se, Hagrid não tinha medo da floresta
+porque ele a conhecia e a seus habitan-
+tes. Assim é com o Grey Council. Nós
+conhecemos as rotas mais seguras e o
+guiaremos em segurança.
+Em todas as maravilhosas e pode-
+rosas instruções apresentadas neste cur-
+so de Feitiçaria, há duas coisas que eu
+insisto para que você tenha sempre em
+mente. A primeira é sempre considerar
+os resultados de suas ações. A segunda
+é aceitar a responsabilidade por essas
+ações.
+Quando eu falo em considerar o
+resultado de suas ações, quero dizer que
+você sempre deve olhar para a frente e
+ver como aquilo que faz afeta as outras
+pessoas. Você já ouviu falar do “efeito
+dominó”, tenho certeza. Se você colo-
+car as peças do dominó em pé, uma se-
+guida da outra, seja em uma linha reta
+ou curva, quando derrubar a primeira
+peça, ela baterá na segunda, que cairá.
+1. The Magical Word of Harry Potter, David Colbert (Lumina Press, Wrightsville Beach, 2001).
+
+18
+Grimório para o Aprendiz de Feiticeiro
+Ao cair, a segunda baterá na terceira, e
+a derrubará contra a quarta, e assim por
+diante até que a fileira toda – não im-
+portando seu cumprimento – tenha sido
+derrubada como resultado do empurrão
+dado à primeira peça. Isso não aconte-
+ce apenas com o dominó, mas com qua-
+se tudo. Também acontece com a Ma-
+gia. Quando você pratica magia que
+afeta uma pessoa, essa ação pode, por
+sua vez, afetar um grande número de
+pessoas. A princípio, pode não parecer
+óbvio a maneira como essa reação se
+desenvolve. Mas é aí que o feiticeiro
+notável mostra sua superioridade. Ele
+terá considerado essas ações e garan-
+tido que aquilo que é destinado a uma
+pessoa não afetará outra de modo ad-
+verso. Você não praticará a magia ne-
+gativa – nenhum feiticeiro digno de seu
+chapéu pontudo pratica magia negati-
+va – portanto haverá pouca chance de
+acidentalmente ferir outras pessoas.
+Mas sempre lhe convém considerar
+todas as coisas.
+Quanto a assumir a responsabili-
+dade por suas ações, na verdade, deve-
+ria ser desnecessário falar isso. Todos
+devemos, sempre, assumir a responsa-
+bilidade por aquilo que fazemos. Jamais
+tente culpar outra pessoa pelos erros que
+cometer. Por isso, se alguma coisa der
+errado – de modo especial em se tra-
+tando de magia – reconheça que foi sua
+culpa e imediatamente faça tudo o que
+puder para corrigir. É assim que o feiti-
+ceiro trabalha.
+O quão poderoso você pode se tor-
+nar? Esqueça a palavra “poder” se con-
+seguir. Em vez disso, perguntemos o
+quão eficiente você pode se tornar. A
+resposta é: muito eficiente, de fato. Ve-
+jamos este exemplo: na metade do sé-
+culo XX (sim, um pouco de história –
+mas muito interessante), a Europa se en-
+contrava no meio de uma guerra que vi-
+ria a se tornar um conflito mundial. Era
+o segundo conflito desse tipo e destrui-
+ria muitas vidas, afetando a maior parte
+do mundo por muitas gerações. Na Grã-
+Bretanha, um pequeno grupo de Feiti-
+ceiros viu a ameaça do inimigo de se
+lançar no estreito Canal Inglês e atacar
+a Inglaterra. Uma poderosa feiticeira,
+cujo nome era Dion Fortune, organizou
+um programa mágico ao reunir os mais
+poderosos Feiticeiros britânicos. O ob-
+jetivo do programa era impedir o avan-
+ço do inimigo, fazendo-o retroceder. O
+grupo era composto dos mais podero-
+sos entre uma grande variedade de pes-
+soas ligadas à Magia. Havia Feiticeiros,
+magos, adeptos (especialistas altamen-
+te habilidosos) de diferentes tradições,
+mas todos enfrentavam um inimigo co-
+mum. Eles trabalharam juntos para cons-
+truir um grande muro mágico que não
+apenas deteria o inimigo, mas também o
+faria retroceder e desistir de tentar de
+novo. A magia foi realizada em diversas
+ocasiões e desenvolveu-se um grande
+esforço em um dos períodos mais pode-
+rosos do ano. O resultado foi que o ini-
+migo parou, retrocedeu e foi embora! A
+guerra não acabara, mas a ameaça ime-
+diata de invasão fora removida. Esse foi
+um poderoso trabalho de magia. Espe-
+remos que você nunca tenha de enfren-
+tar tal ameaça. Mas saiba que a magia
+que você aprenderá neste livro não ape-
+nas funciona, mas pode funcionar com
+poder suficiente para mudar a história!
+Bem-vindo a este curso singular de
+Magia! Saiba que você está dando o pri-
+meiro passo em um caminho que o le-
+vará para fora do mundo comum, intro-
+duzindo-o ao mundo especial da Feiti-
+çaria.
+Raymond Buckland

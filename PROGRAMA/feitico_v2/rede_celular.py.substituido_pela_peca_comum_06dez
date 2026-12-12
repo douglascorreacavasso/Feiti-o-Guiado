@@ -1,0 +1,190 @@
+# -*- coding: utf-8 -*-
+"""Feitiço Guiado: acesso pelo celular na rede de casa (Claude, 06/12/2026).
+
+Só liga quando o doug pede (INICIAR_CELULAR.bat ou FEITICO_REDE=1). Regras:
+- aceita só endereço da própria máquina ou de rede privada (192.168.x, 10.x, 172.16-31.x); qualquer outro recebe 403;
+- quem vem de fora do computador precisa do CÓDIGO de 6 números (muda a cada vez que o programa abre) e fica com um cookie;
+- 5 erros de código = 5 minutos de bloqueio para aquele aparelho;
+- o código só aparece na tela do próprio computador (janela do .bat e página /celular aberta no computador), nunca para a rede;
+- pela rede não abre pastas nem arquivos do computador (rota de abrir o manual fica só no computador).
+Nada aqui escreve no cérebro do Nerael nem no grafo."""
+from __future__ import annotations
+import hashlib
+import hmac
+import ipaddress
+import secrets
+import socket
+import time
+from urllib.parse import parse_qs
+
+BLOQUEADAS_NA_REDE = ("/api/v2/abrir_manual", "/api/v2/copia")
+_ERROS: dict = {}
+_LIMITE, _JANELA_S = 5, 300
+
+
+def novo_codigo() -> str:
+    return "".join(secrets.choice("0123456789") for _ in range(6))
+
+
+def _selo(codigo: str, segredo: bytes) -> str:
+    return hmac.new(segredo, codigo.encode(), hashlib.sha256).hexdigest()
+
+
+def ip_da_rede() -> list:
+    """Endereços da máquina na rede de casa (só privados), para mostrar o endereço a digitar no celular."""
+    achados = []
+    try:
+        for info in socket.getaddrinfo(socket.gethostname(), None, socket.AF_INET):
+            ip = info[4][0]
+            if ipaddress.ip_address(ip).is_private and not ip.startswith("127.") and ip not in achados:
+                achados.append(ip)
+    except OSError:
+        pass
+    try:
+        s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        s.connect(("10.255.255.255", 1))            # não envia nada; só descobre qual placa de rede seria usada
+        ip = s.getsockname()[0]
+        s.close()
+        if ipaddress.ip_address(ip).is_private and ip not in achados:
+            achados.insert(0, ip)
+    except OSError:
+        pass
+    return achados
+
+
+def origem_permitida(ip: str) -> bool:
+    try:
+        a = ipaddress.ip_address(ip)
+    except ValueError:
+        return False
+    if a.version == 6 and a.ipv4_mapped:
+        a = a.ipv4_mapped
+    return a.is_loopback or (a.is_private and not a.is_global)
+
+
+def e_local(ip: str) -> bool:
+    try:
+        a = ipaddress.ip_address(ip)
+        if a.version == 6 and a.ipv4_mapped:
+            a = a.ipv4_mapped
+        return a.is_loopback
+    except ValueError:
+        return False
+
+
+class Porteiro:
+    def __init__(self, porta: int):
+        self.codigo = novo_codigo()
+        self.segredo = secrets.token_bytes(32)
+        self.porta = porta
+
+    def cookie_ok(self, cabecalho_cookie: str) -> bool:
+        for parte in (cabecalho_cookie or "").split(";"):
+            k, _, v = parte.strip().partition("=")
+            if k == "feitico_pin" and hmac.compare_digest(v, _selo(self.codigo, self.segredo)):
+                return True
+        return False
+
+    def tentar(self, ip: str, digitado: str):
+        agora = time.time()
+        lista = [t for t in _ERROS.get(ip, []) if agora - t < _JANELA_S]
+        _ERROS[ip] = lista
+        if len(lista) >= _LIMITE:
+            return False, "Muitas tentativas. Espere 5 minutos."
+        if hmac.compare_digest((digitado or "").strip(), self.codigo):
+            _ERROS[ip] = []
+            return True, _selo(self.codigo, self.segredo)
+        lista.append(agora)
+        return False, "Código errado."
+
+    PAGINA = ("<!doctype html><html lang='pt-BR'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
+              "<title>Feitiço Guiado · código</title><body style='margin:0;background:#1d1712;color:#f3ead9;font-family:Georgia,serif;display:grid;place-items:center;min-height:100vh'>"
+              "<form method='post' action='/entrar' style='text-align:center;padding:20px;max-width:420px'><h2 style='font-weight:400'>Feitiço Guiado</h2>"
+              "<p style='color:#cdbfa6'>Digite o código de 6 números que aparece na tela do computador.</p>"
+              "<input name='pin' inputmode='numeric' autocomplete='off' maxlength='6' autofocus style='font-size:28px;letter-spacing:8px;text-align:center;width:9em;padding:10px;border-radius:12px;border:1px solid #6b5a43;background:#2a2219;color:#f3ead9'>"
+              "<p><button style='font-size:18px;padding:12px 28px;border-radius:14px;border:0;background:#8a4b3f;color:#fff'>Entrar</button></p>"
+              "<p style='color:#e0a99b'>{msg}</p></form></body></html>")
+
+    def pagina(self, msg: str = "") -> bytes:
+        return self.PAGINA.replace("{msg}", msg).encode("utf-8")
+
+
+MANIFESTO = ('{"name":"Feitiço Guiado","short_name":"Feitiço","start_url":"/?sem_splash=1","display":"standalone","orientation":"landscape",'
+             '"background_color":"#1d1712","theme_color":"#1d1712","icons":[{"src":"/icone.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]}')
+ICONE = ("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'><rect width='128' height='128' rx='26' fill='#2a2219'/>"
+         "<circle cx='64' cy='64' r='38' fill='none' stroke='#d9b36b' stroke-width='4'/><circle cx='64' cy='64' r='22' fill='none' stroke='#b39ddb' stroke-width='3'/>"
+         "<circle cx='64' cy='64' r='7' fill='#e8c98a'/></svg>")
+
+
+def instalar(H2, porta: int):
+    """Devolve uma subclasse de H2 com o porteiro. Os arquivos do programa não mudam."""
+    p = Porteiro(porta)
+
+    class HRede(H2):
+        porteiro = p
+
+        def _barrar(self, metodo: str) -> bool:
+            ip = self.client_address[0]
+            if not origem_permitida(ip):
+                self.send_error(403, "so rede de casa")
+                return True
+            caminho = self.path.split("?")[0]
+            local = e_local(ip)
+            if caminho == "/manifest.webmanifest":
+                self._bytes(MANIFESTO.encode("utf-8"), "application/manifest+json; charset=utf-8")
+                return True
+            if caminho == "/icone.svg":
+                self._bytes(ICONE.encode("utf-8"), "image/svg+xml")
+                return True
+            if local:
+                if caminho == "/celular" and metodo == "GET":
+                    ips = ip_da_rede()
+                    linhas = "".join(f"<p style='font-size:22px'>http://{i}:{porta}</p>" for i in ips) or "<p>Não achei a rede. Conecte o computador ao Wi-Fi.</p>"
+                    html = ("<!doctype html><meta charset='utf-8'><title>Celular</title><body style='background:#1d1712;color:#f3ead9;font-family:Georgia,serif;padding:30px'>"
+                            "<h2>Abrir no celular (Wi-Fi da casa)</h2><p>No celular, digite um destes endereços no navegador:</p>" + linhas +
+                            f"<p>Código: <b style='font-size:34px;letter-spacing:6px'>{p.codigo}</b></p>"
+                            "<p style='color:#cdbfa6'>O código muda toda vez que o programa abre. Deite o celular. Dá para &quot;Adicionar à tela inicial&quot; no menu do navegador.</p></body>")
+                    self._bytes(html.encode("utf-8"), "text/html; charset=utf-8")
+                    return True
+                return False
+            # vindo da rede
+            if caminho == "/entrar" and metodo == "POST":
+                n = int(self.headers.get("Content-Length") or 0)
+                dados = parse_qs(self.rfile.read(min(n, 200)).decode("utf-8", "ignore"))
+                ok, r = p.tentar(ip, (dados.get("pin") or [""])[0])
+                if ok:
+                    self.send_response(303)
+                    self.send_header("Set-Cookie", f"feitico_pin={r}; Path=/; HttpOnly; SameSite=Strict; Max-Age=2592000")
+                    self.send_header("Location", "/?sem_splash=1")
+                    self.send_header("Content-Length", "0")
+                    self.end_headers()
+                else:
+                    self._bytes(p.pagina(r), "text/html; charset=utf-8", 403)
+                return True
+            if not p.cookie_ok(self.headers.get("Cookie", "")):
+                self._bytes(p.pagina(), "text/html; charset=utf-8", 401)
+                return True
+            if caminho in BLOQUEADAS_NA_REDE or caminho == "/celular":
+                self.send_error(403, "so no computador")
+                return True
+            return False
+
+        def _bytes(self, dados: bytes, tipo: str, codigo: int = 200):
+            self.send_response(codigo)
+            self.send_header("Content-Type", tipo)
+            self.send_header("Content-Length", str(len(dados)))
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            self.wfile.write(dados)
+
+        def do_GET(self):
+            if self._barrar("GET"):
+                return
+            super().do_GET()
+
+        def do_POST(self):
+            if self._barrar("POST"):
+                return
+            super().do_POST()
+
+    return HRede, p

@@ -1,0 +1,44 @@
+ 
+ 
+ 
+ 
+ Squeze-opt-in.png 
+ 
+ td img {display: block;} 
+ 
+ 
+ 
+ 
+ 
+   
+      
+      
+      
+      
+      
+   
+
+   
+      
+      
+      
+   
+   
+      
+      
+   
+   
+      
+     Coloque seu código opt-in aqui. 
+      
+       
+      
+      
+   
+   
+      
+      
+   
+ 
+ 
+ 

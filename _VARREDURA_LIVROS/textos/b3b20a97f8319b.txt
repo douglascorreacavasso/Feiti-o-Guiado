@@ -1,0 +1,31 @@
+ 
+    
+ Feitiço Guiado · Início  
+ .atalhos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:16px}.atalhos a{display:block;text-decoration:none;color:var(--texto);background:var(--painel);border:1px solid var(--linha);border-radius:12px;padding:16px}.atalhos a:hover{border-color:var(--ambar)}.atalhos b{display:block;font-family:Georgia,serif;color:var(--ambar2);font-size:19px;margin-bottom:4px}   
+  
+ 
+  
+    Montar  monte o feitiço: entrada, técnica e saída  
+    Revisar e gerar  conferir o texto e gerar o áudio  
+    Praticar  ouvir com respiração e saída segura  
+    Diário  suas práticas e notas  
+    Aprendizado  o que funciona para você  
+  
+  
+    Sugestão do grafo  carregando…  
+    Últimas práticas    
+  
+   Últimos áudios    
+   Cuidado  Prática simbólica e de imaginação guiada, ferramenta de bem-estar; não substitui profissional de saúde e não promete efeito sobre outra pessoa nem sobre sorteios. Em qualquer prática, "Voltar ao corpo agora" (Esc) leva a 40 segundos de aterramento. Não ouça dirigindo.  
+ 
+ 
+const $=id=>document.getElementById(id);const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;',' ':'&gt;'}[c]));
+(async()=>{
+  const s=await (await fetch('/api/v2/sugerir')).json();
+  $('sug').innerHTML=`Entrada:  ${s.entrada.id}   ${esc(s.entrada.motivo)}   Saída:  ${s.saida.id}   ${esc(s.saida.motivo)}    Montar com esta sugestão → `;
+  const d=await (await fetch('/api/v2/diario')).json();const u=d.praticas.slice(-5).reverse();
+  $('ult').innerHTML=u.length?u.map(p=>`${esc(p.titulo)} — nota ${p.nota==null?'—':p.nota.toFixed(2)}${p.voltou_ao_corpo?' (voltou ao corpo)':''}`).join(' '):'Nenhuma prática ainda.';
+  const e=await (await fetch('/api/estado')).json();const b=e.biblioteca.slice(-6).reverse();
+  $('aud').innerHTML=b.length?b.map(x=>`  ${esc(x.titulo)}   ${esc(x.categoria)}   ${Math.round(x.duracao_s/60)} min · ${esc(x.voz_usada||x.voz)}   Praticar  `).join(''):' Nenhum áudio. Comece por "Montar" ou "Revisar e gerar". ';
+})();
+   

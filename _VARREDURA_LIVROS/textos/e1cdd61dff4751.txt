@@ -1,0 +1,51 @@
+Feitiço Guiado: manual rápido
+Versão de 06/12/2026 (a palavra "tijolo" saiu da interface: agora é "montar"). Programa: D:\PROGRAMAS\MY_AI\02_MODELOS_MOTORES_E_GERACAO\FEITICO_GUIADO. Abra com INICIAR_JANELA.bat (janela própria do Windows) ou INICIAR_V2.bat (no navegador, em http://127.0.0.1:8778). Tudo roda neste computador, sem internet. Dentro do programa, o botão "Tutorial" (topo) leva você pela tela com balões que apontam cada controle, e F1 mostra a ajuda numerada.
+O que é
+Um programa para montar, conferir, gerar e praticar áudios guiados (rituais simbólicos, visualização, relaxamento). Você monta o feitiço escolhendo entrada, técnica e saída, o programa confere antes de gerar, gera o áudio com as vozes do HIPNO·LAB e depois você pratica, marca o que sentiu e ele aprende o que funciona para você. É prática simbólica e de imaginação guiada, ferramenta de bem-estar: não substitui profissional de saúde, não promete efeito sobre outra pessoa nem previsão de sorteio.
+Primeiros passos
+Abra o programa (INICIAR_JANELA.bat). Na primeira vez de cada tela, um tutorial curto aparece; termine-o e ele não volta sozinho (o botão Tutorial repete).
+Em Montar, escolha uma entrada, uma técnica (núcleo) e uma saída, preencha o alvo, a frase e a imagem e clique em "Montar e conferir".
+Clique em "Enviar para Revisar e gerar". Lá, leia a conferência: o que estiver como BLOQUEIA precisa ser corrigido (clique no item para ir à linha).
+Escolha a voz (a "Mistura" alterna femininas e masculinas do HIPNO·LAB) e o som de fundo, e clique em "Gerar áudio". O cartão "Áudio pronto" mostra duração, volume, pico e queda do fundo.
+Abra Praticar, escolha o áudio e aperte play. Ajuste voz e fundo nos dois controles. Se algo incomodar, aperte "Voltar ao corpo agora" (ou Esc).
+Depois, preencha a ficha "O que você sentiu" (ou "Pular"). O Diário e o Aprendizado passam a mostrar o que funciona para você.
+Cada tela em poucas linhas
+Livro (início): o livro com uma aba por tipo de ritual, atalhos para novo feitiço, continuar o último e praticar agora, as modalidades (Sono, Proteção, Foco, Ataque, Magia negra e Casa) e as boas-vindas faladas. Cada aba tem a mandala, a instrução, os rituais escritos e quatro jeitos de ver (página, cartões, trilha e roda).
+Montar: galeria de 19 entradas, 94 técnicas (com a fonte) e 15 saídas; trilho com o tempo de cada pedaço; "Sugerir pelo grafo" escolhe entrada e saída pelo seu diário e diz o motivo.
+Revisar e gerar: texto com faixa de blocos, conferência que bloqueia antes de gerar, estimativa de duração, voz, fundo, velocidade e pausa; gera o MP3 e as duas pistas (voz e fundo).
+Praticar: sala escura com respiração 4-2-6 (sem piscar), legenda da fala, som de concentração, marcas rápidas, dois volumes (voz e fundo) e o botão fixo "Voltar ao corpo agora".
+O que você sentiu: nitidez da imagem de 1 a 5 (1 = nenhuma imagem, inverso do VVIQ), momento mais forte, emoções, corpo, incômodo e "adormeci" (que não conta como falha).
+Diário: mapa das últimas 4 semanas, tendência (só com 5 ou mais práticas com nota) e a tabela de práticas.
+Aprendizado: pesos de cada parte do feitiço como diferença para a sua média, só com N de 5 ou mais, e o grafo GEP (arquivo, nós, arestas, episódios e validação do contrato).
+Vozes: teste às cegas A/B entre vozes, ranking dos votos, dicionário de pronúncia (a voz lê a grafia da direita) e licença de cada voz.
+Categorias: id fixo, rótulo que pode mudar, fundo e velocidade padrão, mesclar com prévia e migrações numeradas que podem ser desfeitas.
+Outra pessoa: modos "para ela ouvir", "por ela à distância" e "casa", com consentimento obrigatório, apelido neutro e aviso de vela e defumador; exporta o áudio sem dados do computador.
+Configurações: volume final, teto de pico, ducking, fades, velocidade e pausa (com faixa permitida), motor de voz, estado da ficha dos 308 áudios, pastas e cópia.
+Painel: resumo: sugestão do grafo, últimas práticas e áudios.
+
+O Livro, tela inicial, na janela com efeito vidro.
+
+Montar: trilho entrada, núcleo e saída, galeria de tijolos e as marcas do núcleo.
+
+Revisar e gerar: texto, blocos coloridos e a conferência antes de gerar.
+
+Praticar: respiração, legenda, volumes de voz e fundo e o botão "Voltar ao corpo agora".
+
+Aprendizado: pesos, grafo de tijolos e o grafo GEP.
+Atalhos
+Esc (na Praticar): Voltar ao corpo agora, 40 segundos de aterramento e depois a ficha.
+F1: liga e desliga os balões numerados da tela.
+Botão Tutorial (topo): refaz o passo a passo da tela. Botão ✦ Aula: lições estilo jogo com dados de exemplo (nada vale de verdade).
+"texto maior" e "parar movimento" no topo: conforto visual.
+Avisos honestos
+O Feitiço Guiado gera áudio guiado. Ele não prevê sorteio e não garante efeito sobre ninguém.
+Não ouça dirigindo nem onde precise ficar alerta. Binaural pede fones. Vela e defumador: nunca deixe aceso sem supervisão.
+A conferência bloqueia marca sem preencher, chaves e pausas quebradas, trecho que deseje mal a alguém, roteiro sem saída e fala sem voz; pedido de dominar ou prender alguém é sempre recusado.
+Pessoa nunca entra no grafo (nem o nome, nem o título do áudio): só o apelido neutro no consentimento.
+Os 308 áudios dos roteiros ainda não foram gerados: a ficha do executor está segurada até o doug autorizar; o grafo ainda não foi importado para o cérebro do Nerael.
+Vozes neurais (XTTS) são externas e de licença não comercial: não vender nem distribuir como produto.
+Onde ficam as coisas
+Programa e pacote novo: D:\PROGRAMAS\MY_AI\02_MODELOS_MOTORES_E_GERACAO\FEITICO_GUIADO e a pasta feitico_v2 dentro dela.
+Biblioteca e áudios: ...\FEITICO_GUIADO\biblioteca (com cópia .bak do catálogo). Diário, configurações, categorias, votos e pronúncia: ...\FEITICO_GUIADO\dados.
+Grafo GEP: E:\NERAEL_GEP\feitico.gep.sqlite. Pasta do projeto e cópias: E:\PROJETOS\Feitiço Guiado.
+Testes (bancada de ataque e defesa): ...\feitico_v2\testes\bancada.py. Relatórios: Downloads\RELATORIOS_SAIDA_CLAUDE_douglas.cavasso\01DEZ_feitico_guiado_estado.

@@ -1,0 +1,296 @@
+ 
+ 
+ 
+ 
+ 
+ Feitiço Guiado · Revisar e gerar 
+ 
+/* "grimório de âmbar": tons suaves, sem neon, sem animação, sem piscar */
+:root{
+  --fundo:#1d1712; --painel:#272018; --painel2:#312820; --linha:#4a3d2e;
+  --texto:#efe6d6; --suave:#b9a98f; --ambar:#d9b36c; --ambar2:#ecd29a;
+  --fala:#6f8f7a; --pausa:#7d8aa5; --cmd:#b98a6a; --erro:#d08a7a; --ok:#8fb59a; --aviso:#d9b36c;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+body.grande{font-size:19px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:normal;margin:0}
+button,select,input,textarea{font:inherit;color:inherit}
+header{display:flex;align-items:center;gap:14px;padding:14px 22px;border-bottom:1px solid var(--linha);flex-wrap:wrap}
+header h1{font-size:25px;color:var(--ambar2)}
+header .esp{flex:1}
+header label{font-size:13px;color:var(--suave)}
+a.link{color:var(--ambar);font-size:14px}
+.btn{background:var(--painel2);border:1px solid var(--linha);border-radius:8px;padding:8px 14px;cursor:pointer}
+.btn:hover{border-color:var(--ambar)}
+.btn.ambar{background:var(--ambar);color:#241a0c;border:0;font-weight:600}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+main{display:grid;grid-template-columns:300px minmax(380px,1fr) 360px;gap:16px;padding:16px 22px;align-items:start}
+@media(max-width:1100px){main{grid-template-columns:1fr}}
+.cx{background:var(--painel);border:1px solid var(--linha);border-radius:12px;padding:14px 16px}
+.cx h2{font-size:17px;color:var(--ambar2);margin-bottom:10px}
+label.c{display:block;font-size:13px;color:var(--suave);margin:10px 0 3px}
+.cx input,.cx select,.cx textarea{width:100%;background:var(--painel2);border:1px solid var(--linha);border-radius:8px;padding:8px 10px}
+textarea#texto{min-height:420px;font-family:Georgia,serif;line-height:1.65;resize:vertical}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.faixa{display:flex;flex-wrap:wrap;gap:3px;margin-top:10px}
+.faixa span{display:inline-block;height:14px;border-radius:3px}
+.faixa .fala{background:var(--fala)} .faixa .pausa{background:var(--pausa)} .faixa .cmd{background:var(--cmd)}
+.leg{font-size:12px;color:var(--suave);margin-top:6px}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin:0 4px 0 10px;vertical-align:-1px}
+.prob{border-left:4px solid var(--erro);background:var(--painel2);padding:7px 10px;margin:6px 0;border-radius:0 8px 8px 0;cursor:pointer;font-size:14px}
+.prob.aviso{border-color:var(--aviso)}
+.prob b{display:block;font-size:12px;letter-spacing:.04em;color:var(--suave)}
+.prob small{color:var(--suave)}
+.ok{border-left:4px solid var(--ok);background:var(--painel2);padding:7px 10px;border-radius:0 8px 8px 0}
+.resumo{font-size:14px;color:var(--suave);display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;margin-top:10px}
+.resumo b{color:var(--texto)}
+.trab{font-size:14px;border-left:4px solid var(--pausa);background:var(--painel2);padding:6px 10px;margin:6px 0;border-radius:0 8px 8px 0}
+.trab.pronto{border-color:var(--ok)} .trab.erro,.trab.bloqueado{border-color:var(--erro)}
+#cartao{margin:0 22px 18px;display:none}
+#cartao.ativo{display:block}
+#cartao audio{width:100%;margin:8px 0}
+canvas{width:100%;height:110px;background:var(--painel2);border-radius:8px;display:block}
+.medidas{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-top:10px}
+.medidas div{background:var(--painel2);border-radius:8px;padding:8px 10px;font-size:13px;color:var(--suave)}
+.medidas b{display:block;font-size:17px;color:var(--texto)}
+.medidas .ruim b{color:var(--erro)}
+footer{padding:10px 22px 24px;color:var(--suave);font-size:13px}
+ 
+ 
+ 
+  .ferr{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}.ferr .mini{padding:4px 10px;font-size:13px;text-decoration:none;display:inline-block}.ferr select{width:auto;padding:4px 8px;font-size:13px}
+.marc{display:inline-block;border-radius:6px;padding:1px 8px;margin:2px 4px 2px 0;font-size:12px;background:var(--painel2);border:1px solid var(--linha);color:var(--ambar2)} 
+
+
+ 
+   
+     Roteiro e voz 
+     Abrir um roteiro da biblioteca 
+      — escrever um novo —  
+     Título  
+     Categoria   
+     Voz (as do HIPNO·LAB)   
+     Som de fundo   
+     
+        Velocidade (palavras/min)   
+        Pausa entre falas (s)   
+     
+     Marcações de fala:  (mais alto: texto)  ·  {sussurrando: bloco, podendo ter outros blocos dentro}  ·  ...  pausa sem falar ·  [sino]  sons.  Ver o tutorial . Marcas de sempre: linha em branco separa as falas ·  ...  pausa curta ·  [pausa 5]  segundos de silêncio ·  {palavra}  comando falado mais lento e grave. 
+   
+
+   
+     Texto guiado 
+     
+       Selecione o trecho e clique: 
+       mais alto 
+       mais entonação 
+       sussurrando 
+       devagar 
+       grave 
+       caverna 
+       … pausa 
+       pausa 3 s 
+        mais efeitos…  
+        sons…  
+       ▶ ouvir trecho 
+       tutorial 
+        
+        
+     
+      
+      
+      
+       fala   silêncio   fala com comando embutido 
+   
+
+   
+     
+       Conferência antes de gerar 
+        Escreva ou abra um roteiro.  
+        
+       
+         Gerar áudio 
+          
+       
+     
+     
+       Trabalhos 
+        Nada em andamento.  
+     
+   
+ 
+
+ 
+   Áudio pronto 
+    
+    
+    
+     fala   silêncio marcado 
+    
+    
+ 
+
+  
+
+  
+ 
+const $=id=>document.getElementById(id);
+let estado=null, ultimaConf=null, tmr=null;
+
+async function api(caminho,corpo){
+  const r=await fetch(caminho,corpo?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(corpo)}:undefined);
+  return {status:r.status,dados:await r.json()};
+}
+function pedido(){
+  return {titulo:$('titulo').value,categoria:$('categoria').value,texto:$('texto').value,voz:$('voz').value,fundo:$('fundo').value,
+          velocidade:+$('velocidade').value,pausa_entre:+$('pausa_entre').value,origem:'tela_v2',tecnica:window._tecnica||undefined,anexo:anexoDoFeitico()};
+}
+function esc(s){return (s||'').replace(/[&<>]/g,c=>({'&':'&amp;',' ':'&gt;'}[c]));}
+/* feitico_anexo (06/12/2026): sigilo ou gráfico escolhido nas Mesas vai junto com o áudio gerado */
+function anexoDoFeitico(){try{const a=JSON.parse(sessionStorage.getItem('feitico_anexo')||'null');return a?{tipo:a.tipo,ref:a.ref,metodo:a.metodo}:undefined;}catch(e){return undefined;}}
+
+async function iniciar(){
+  const {dados}=await api('/api/v2/estado'); estado=dados;
+  $('selo').textContent=dados.selo;
+  $('categoria').innerHTML=dados.categorias.map(c=>` ${esc(c)} `).join('');
+  $('voz').innerHTML=dados.vozes.map(v=>` ${esc(v.rotulo)} `).join('');
+  $('voz').value='mistura';
+  $('fundo').innerHTML=Object.entries(dados.fundos).map(([k,v])=>` ${esc(v)} `).join('');
+  $('fundo').value='theta';
+  $('roteiro').innerHTML=' — escrever um novo — '+dados.roteiros.map(n=>` ${esc(n)} `).join('');
+  desenharTrabalhos(dados.trabalhos);
+}
+function desenharTrabalhos(lista){
+  if(!lista||!lista.length){$('trabalhos').innerHTML=' Nada em andamento. ';return;}
+  $('trabalhos').innerHTML=lista.map(t=>`  ${esc(t.titulo)}  — ${esc(t.estado)}: ${esc(t.msg||'')} `).join('');
+}
+function faixa(){
+  const t=$('texto').value.replace(/\r/g,''); const blocos=t.split(/\n\s*\n/).map(b=>b.trim()).filter(Boolean);
+  $('faixa').innerHTML=blocos.map(b=>{
+    const m=/^\[\s*pausa\s+([0-9]+(?:[.,][0-9]+)?)\s*s?\s*\]$/i.exec(b);
+    if(m){const s=parseFloat(m[1].replace(',','.'));return `  `;}
+    const cmd=/\{[^{}]+\}/.test(b);
+    return `  `;
+  }).join('');
+}
+async function conferir(){
+  faixa();
+  const {dados}=await api('/api/v2/conferir',pedido()); ultimaConf=dados;
+  const bl=dados.bloqueios||[], av=dados.avisos||[];
+  let h='';
+  if(!bl.length) h+=' Sem bloqueios. Pode gerar. ';
+  h+=bl.map(b=>`  BLOQUEIA · ${b.codigo} · linha ${b.linha} ${esc(b.mensagem)}  ${esc(b.trecho)}  `).join('');
+  h+=av.map(b=>`  AVISO · ${b.codigo} · linha ${b.linha} ${esc(b.mensagem)}  ${esc(b.trecho)}  `).join('');
+  $('conf').innerHTML=h;
+  document.querySelectorAll('.prob').forEach(el=>el.onclick=()=>irParaLinha(+el.dataset.linha));
+  const r=dados.resumo||{}; const min=(r.duracao_estimada_s||0)/60;
+  $('resumo').innerHTML=` Palavras:  ${r.palavras||0}   Falas:  ${r.falas||0}   Pausas:  ${r.pausas_s||0} s   Duração estimada:  ${min.toFixed(1)} min  `;
+  $('gerar').disabled=!dados.ok;
+  $('gerarMsg').textContent=dados.ok?'':'Corrija os bloqueios para liberar.';
+}
+function irParaLinha(n){
+  if(!n)return; const ta=$('texto'); const linhas=ta.value.split('\n'); let pos=0;
+  for(let i=0;i $(i).addEventListener('input',agendar));
+$('roteiro').onchange=async()=>{
+  const n=$('roteiro').value; if(!n){return;}
+  const {dados}=await api('/api/v2/roteiro/'+encodeURIComponent(n));
+  $('titulo').value=dados.titulo||''; $('texto').value=dados.texto||'';
+  if(dados.categoria)$('categoria').value=dados.categoria;
+  if(dados.fundo)$('fundo').value=dados.fundo;
+  if(dados.velocidade)$('velocidade').value=dados.velocidade;
+  if(dados.pausa_entre)$('pausa_entre').value=dados.pausa_entre;
+  if(dados.voz&&[...$('voz').options].some(o=>o.value===dados.voz))$('voz').value=dados.voz;
+  conferir();
+};
+$('gerar').onclick=async()=>{
+  {const a=anexoDoFeitico();$('gerarMsg').textContent=a?'vai com o desenho escolhido nas Mesas':'';}
+  const {status,dados}=await api('/api/v2/gerar',pedido());
+  if(status!==200){$('gerarMsg').textContent=dados.erro||'não foi possível';conferir();return;}
+  $('gerarMsg').textContent='na fila'; acompanhar();
+};
+let acomp=null, mostrado=null;
+function acompanhar(){
+  clearInterval(acomp);
+  acomp=setInterval(async()=>{
+    const {dados}=await api('/api/v2/estado'); desenharTrabalhos(dados.trabalhos);
+    const t=dados.trabalhos[0];
+    if(t&&t.estado==='pronto'&&t.item&&t.id!==mostrado){mostrado=t.id;mostrarCartao(t.item);}
+    if(!dados.trabalhos.some(x=>x.estado==='na fila'||x.estado==='gerando')){clearInterval(acomp);$('gerarMsg').textContent='';}
+  },1500);
+}
+function mostrarCartao(it){
+  $('cartao').classList.add('ativo'); $('cartaoTitulo').textContent=it.titulo+' · '+it.voz_usada;
+  $('player').src='/audio/'+encodeURIComponent(it.arquivo);
+  const m=it.medidas||{}; const lu=m.lufs_arquivo??m.lufs, tp=m.pico_arquivo_dbtp??m.pico_dbtp;
+  const caixa=(t,v,ruim)=>`  ${v} ${t} `;
+  const real=it.duracao_s, est=it.duracao_estimada_s;
+  $('medidas').innerHTML=[
+    caixa('duração real × estimada',`${(real/60).toFixed(1)} × ${(est/60).toFixed(1)} min`,Math.abs(real-est)/real>0.25),
+    caixa('volume do arquivo (alvo −16 LUFS)',`${lu} LUFS`,Math.abs(lu+16)>1),
+    caixa('pico real (limite −1 dBTP)',`${tp} dBTP`,tp>-1),
+    caixa('fundo baixa quando a voz fala',m.ducking_db_medido!=null?`${m.ducking_db_medido} dB`:'sem fundo',m.ducking_db_medido!=null&&m.ducking_db_medido 0),
+    caixa('tempo para gerar',`${it.segundos_para_gerar} s`,false)].join('');
+  $('avisosCartao').textContent=(it.avisos||[]).length?'Avisos: '+it.avisos.map(a=>a.codigo).join(', '):'';
+  const c=$('onda'),g=c.getContext('2d'); g.clearRect(0,0,c.width,c.height);
+  const tot=real; (it.blocos||[]).forEach(b=>{g.fillStyle=b.tipo==='fala'?'#4a6a58':'#4a5470';g.fillRect(b.ini/tot*c.width,0,(b.fim-b.ini)/tot*c.width,c.height);});
+  g.fillStyle='#ecd29a'; const on=it.onda||[]; on.forEach((v,i)=>{const x=i/on.length*c.width,h=v*c.height*0.9;g.fillRect(x,(c.height-h)/2,Math.max(1,c.width/on.length),h);});
+  $('cartao').scrollIntoView({block:'nearest'});
+}
+iniciar().then(async()=>{
+  const q=new URLSearchParams(location.search);               // ?roteiro=NOME.md  ou  ?texto=...  (prints e testes)
+  if(q.get('roteiro')){$('roteiro').value=q.get('roteiro');await $('roteiro').onchange();}
+  if(q.get('texto')){$('texto').value=q.get('texto');}
+  const vm=sessionStorage.getItem('feitico_montar');
+  if(vm&&!q.get('roteiro')){const m=JSON.parse(vm);$('texto').value=m.texto||'';$('titulo').value=m.titulo||'';if(m.categoria)$('categoria').value=m.categoria;sessionStorage.removeItem('feitico_montar');window._tecnica=m.tecnica||null;}
+  await conferir();
+  const ult=(estado.biblioteca||[]).filter(i=>i.medidas).slice(-1)[0];   // volta a mostrar o último áudio feito pela V2
+  if(ult&&!q.get('sem_cartao'))mostrarCartao(ult);
+});
+
+/* ---------- marcações de fala (06/12/2026) ---------- */
+let CATM=null;
+function envolver(ef){
+  const ta=$('texto'),i=ta.selectionStart,j=ta.selectionEnd,sel=ta.value.slice(i,j)||'texto aqui';
+  const multi=sel.includes('\n'),a=multi?'{':'(',z=multi?'}':')';
+  const novo=a+ef+': '+sel+z;
+  ta.setRangeText(novo,i,j,'select');ta.focus();
+  if(ta.selectionStart===ta.selectionEnd||true){const ini=i+a.length+ef.length+2;ta.setSelectionRange(ini,ini+sel.length);}
+  ta.dispatchEvent(new Event('input'));
+}
+function inserir(t){const ta=$('texto'),i=ta.selectionStart;ta.setRangeText(t,i,ta.selectionEnd,'end');ta.focus();ta.dispatchEvent(new Event('input'));}
+document.querySelectorAll('#ferr [data-ef]').forEach(b=>b.onclick=()=>envolver(b.dataset.ef));
+document.querySelectorAll('#ferr [data-ins]').forEach(b=>b.onclick=()=>inserir(b.dataset.ins));
+(async()=>{
+  CATM=await (await fetch('/api/v2/marcacoes')).json();
+  $('maisEf').innerHTML=' mais efeitos… '+Object.entries(CATM.grupos).map(([g,l])=>` ${l.map(e=>` ${e.nome} — ${e.desc.slice(0,48)} `).join('')} `).join('');
+  $('maisSom').innerHTML=' sons… '+Object.entries(CATM.sons).map(([n,d])=>` [${n}] ${d.desc.slice(0,40)} `).join('');
+  $('maisEf').onchange=()=>{if($('maisEf').value)envolver($('maisEf').value);$('maisEf').value='';};
+  $('maisSom').onchange=()=>{if($('maisSom').value)inserir('['+$('maisSom').value+'] ');$('maisSom').value='';};
+})();
+$('ouvirTrecho').onclick=async()=>{
+  const ta=$('texto');let t=ta.value.slice(ta.selectionStart,ta.selectionEnd).trim()||ta.value.trim().slice(0,600);
+  if(!t){$('ouvirMsg').textContent='Escreva ou selecione um trecho.';return;}
+  $('ouvirMsg').textContent='gerando a prévia…';
+  const v=$('voz').value;const voz=(v==='mistura'||(v||'').startsWith('xtts'))?'feminina_suave':v;
+  const r=await api('/api/v2/expressao/amostra',{texto:t,voz});
+  if(r.status!==200){$('ouvirMsg').textContent=r.dados.erro||'não deu';return;}
+  const id=r.dados.amostra;
+  for(let k=0;k {});$('ouvirMsg').textContent='Prévia com a voz do Windows; o áudio final usa a voz escolhida.';return;}
+    if(s.estado==='erro'){$('ouvirMsg').textContent=s.erro;return;}
+    await new Promise(r=>setTimeout(r,800));}
+  $('ouvirMsg').textContent='demorou demais';
+};
+const _confOrig=conferir;
+conferir=async function(){
+  await _confOrig();
+  try{const r=await api('/api/v2/expressao/prever',{texto:$('texto').value});const d=r.dados;
+    if(!d.usa){$('prevMarc').innerHTML='';return;}
+    const rot=a=>{const m=[];if(a.sussurro)m.push('sussurro');if(a.db)m.push((a.db>0?'+':'')+a.db+' dB');if(a.vel&&a.vel!==1)m.push('vel '+Math.round(a.vel*100)+'%');if(a.tom)m.push('tom '+(a.tom>0?'+':'')+a.tom);
+      ['eco','reverb','coro','tremolo','vibrato','radio','telefone','cinema','estadio','lp','respiro','pan','rampa','repetir','plano'].forEach(k=>{if(a[k])m.push(k+(typeof a[k]==='number'&&k!=='pan'?' '+a[k]:(k==='pan'?' '+a[k]:'')));});return m;};
+    $('prevMarc').innerHTML=' Como cada trecho será falado:  '+d.nos.filter(n=>n.t!=='quebra').map(n=>n.t==='fala'?`  ${esc(n.texto.slice(0,60))}${n.texto.length>60?'…':''}  ${rot(n.attrs).map(x=>` ${esc(String(x))} `).join('')||' normal '} `:(n.t==='pausa'?`  pausa ${n.s} s  `:`  som: ${esc(n.nome)} ${n.s} s  `)).join('');
+  }catch(e){}
+};
+ 
+ 
+ 
