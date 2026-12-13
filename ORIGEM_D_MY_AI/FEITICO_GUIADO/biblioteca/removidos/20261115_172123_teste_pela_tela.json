@@ -1,0 +1,17 @@
+{
+ "id": "20261115_172123_teste_pela_tela",
+ "titulo": "Teste pela tela",
+ "categoria": "Teste",
+ "texto": "Sinta o chão sob seus pés...\n\nUma raíz desce até o centro da terra.",
+ "voz": "masculina_hipnose",
+ "voz_usada": "Masculina grave (hipnose) - Daniel",
+ "fundo": "theta",
+ "velocidade": 118.0,
+ "pausa_entre": 2.5,
+ "arquivo": "20261115_172123_teste_pela_tela.mp3",
+ "duracao_s": 22.6,
+ "criado": "15/11/2026 17:21",
+ "origem": "tela",
+ "falas_sem_voz": 0,
+ "segundos_para_gerar": 1.3
+}

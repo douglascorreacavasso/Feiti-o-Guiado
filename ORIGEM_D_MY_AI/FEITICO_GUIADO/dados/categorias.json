@@ -1,0 +1,109 @@
+{
+ "versao": 1,
+ "categorias": [
+  {
+   "id": "cat.protecao",
+   "rotulo": "Proteção",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.limpeza_energetica",
+   "rotulo": "Limpeza energética",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.abertura_de_caminhos",
+   "rotulo": "Abertura de caminhos",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.prosperidade",
+   "rotulo": "Prosperidade",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.amor_proprio",
+   "rotulo": "Amor-próprio",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.rituais_lunares",
+   "rotulo": "Rituais lunares",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.banimento",
+   "rotulo": "Banimento",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.manifestacao",
+   "rotulo": "Manifestação",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.sono_e_descanso",
+   "rotulo": "Sono e descanso",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.conexao_espiritual",
+   "rotulo": "Conexão espiritual",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.workflow",
+   "rotulo": "Workflow",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.possibilidade",
+   "rotulo": "Possibilidade",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.institucional",
+   "rotulo": "Institucional",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.gestao",
+   "rotulo": "Gestão",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.ataques",
+   "rotulo": "Ataques",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.amarrar",
+   "rotulo": "Amarrar",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  },
+  {
+   "id": "cat.desamarrar",
+   "rotulo": "Desamarrar",
+   "fundo_padrao": null,
+   "velocidade_padrao": null
+  }
+ ],
+ "apelidos": {},
+ "migracoes": []
+}

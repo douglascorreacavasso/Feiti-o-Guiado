@@ -1,0 +1,17 @@
+{
+ "id": "20261115_172013_teste_do_motor",
+ "titulo": "Teste do motor",
+ "categoria": "Teste",
+ "texto": "Feche os olhos devagar...\n\nRespire fundo [pausa 2] e solte o ar pela boca.\n\n[pausa 3]\n\nImagine uma luz {dourada} acima da sua cabeça.",
+ "voz": "feminina_suave",
+ "voz_usada": "Feminina suave (sussurro) - Maria",
+ "fundo": "templo",
+ "velocidade": 118.0,
+ "pausa_entre": 2.5,
+ "arquivo": "20261115_172013_teste_do_motor.mp3",
+ "duracao_s": 36.2,
+ "criado": "15/11/2026 17:20",
+ "origem": "roteiro:_teste_motor.md",
+ "falas_sem_voz": 0,
+ "segundos_para_gerar": 2.5
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feitiço Guiado · Diário</title><link rel="stylesheet" href="/static/feitico_v2.css">
+<style>.mapa{display:grid;grid-template-columns:repeat(14,1fr);gap:4px;max-width:520px}.mapa div{aspect-ratio:1;border-radius:4px;background:var(--painel2);font-size:10px;color:var(--suave);display:flex;align-items:flex-end;justify-content:flex-end;padding:2px}
+.n1{background:#5b4a2a!important}.n2{background:#8a6b3a!important}.n3{background:#d9b36c!important;color:#241a0c!important}</style></head><body>
+<script src="/static/nav.js"></script>
+<div class="pagina">
+ <div class="grade2">
+  <div class="cx"><h2>Mapa de dias (últimas 4 semanas)</h2><div class="mapa" id="mapa"></div><div class="suave" id="mapaTxt" style="margin-top:8px"></div></div>
+  <div class="cx"><h2>Tendências</h2><div id="tend" class="suave"></div></div>
+ </div>
+ <div class="cx" style="margin-top:16px"><h2>Práticas</h2>
+  <table class="t"><thead><tr><th>Quando</th><th>Áudio</th><th>Categoria</th><th>Voz</th><th>Até o fim</th><th>Nitidez</th><th>Nota</th><th>Observações</th></tr></thead><tbody id="tb"></tbody></table>
+  <div class="suave" id="vazio"></div></div>
+</div>
+<div class="selo">A nota é calculada (60% nitidez + 40% sem incômodo) e só entra no aprendizado com ficha preenchida. "Pular" e "adormeci" não mudam peso; "Voltar ao corpo agora" conta só para o momento em que você apertou.</div>
+<script>
+const $=id=>document.getElementById(id);const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+(async()=>{
+  const d=await (await fetch('/api/v2/diario')).json();const a=await (await fetch('/api/v2/aprendizado')).json();
+  const ps=d.praticas.slice().reverse();
+  if(!ps.length)$('vazio').textContent='Nenhuma prática ainda. Gere um áudio em "Revisar e gerar" e pratique em "Praticar".';
+  $('tb').innerHTML=ps.map(p=>{const f=p.ficha||{};const obs=[p.voltou_ao_corpo?'voltou ao corpo (Esc)':'',f.adormeci?'adormeci':'',f.pulou?'ficha pulada':'',f.incomodo?'incomodou':''].filter(Boolean).join(', ');
+    return `<tr><td>${esc((p.quando||'').replace('T',' ').slice(0,16))}</td><td>${esc(p.titulo)}</td><td>${esc(p.categoria)}</td><td>${esc(p.voz)}</td><td>${p.ate_o_fim?'sim':'não'}</td><td>${f.nitidez??'—'}</td><td>${p.nota==null?'—':p.nota.toFixed(2)}</td><td>${esc(obs)}</td></tr>`;}).join('');
+  const hoje=new Date();const cont={};ps.forEach(p=>{const k=(p.quando||'').slice(0,10);cont[k]=(cont[k]||0)+1;});
+  let h='';for(let i=27;i>=0;i--){const dt=new Date(hoje-i*864e5);const k=dt.toISOString().slice(0,10);const c=cont[k]||0;h+=`<div class="${c>=3?'n3':c==2?'n2':c==1?'n1':''}" title="${k}: ${c}">${dt.getDate()}</div>`;}
+  $('mapa').innerHTML=h;$('mapaTxt').textContent=`${ps.length} prática(s) no total.`;
+  $('tend').innerHTML=a.n_com_nota<5?`Ainda não há tendência: só ${a.n_com_nota} prática(s) com nota (mínimo 5). Preencha a ficha depois de praticar.`:`Média das suas notas: <b>${a.media_geral.toFixed(2)}</b> (N=${a.n_com_nota}). Veja o que sobe e o que desce em <a href="/aprendizado" style="color:var(--ambar)">Aprendizado</a>.`;
+})();
+</script></body></html>

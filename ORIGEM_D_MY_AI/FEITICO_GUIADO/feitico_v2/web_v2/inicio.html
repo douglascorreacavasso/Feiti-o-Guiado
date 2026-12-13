@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feitiço Guiado · Início</title><link rel="stylesheet" href="/static/feitico_v2.css">
+<style>.atalhos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:16px}.atalhos a{display:block;text-decoration:none;color:var(--texto);background:var(--painel);border:1px solid var(--linha);border-radius:12px;padding:16px}.atalhos a:hover{border-color:var(--ambar)}.atalhos b{display:block;font-family:Georgia,serif;color:var(--ambar2);font-size:19px;margin-bottom:4px}</style></head><body>
+<script src="/static/nav.js"></script>
+<div class="pagina">
+ <div class="atalhos">
+  <a href="/montar"><b>Montar</b><span class="suave">monte o feitiço: entrada, técnica e saída</span></a>
+  <a href="/revisar"><b>Revisar e gerar</b><span class="suave">conferir o texto e gerar o áudio</span></a>
+  <a href="/praticar"><b>Praticar</b><span class="suave">ouvir com respiração e saída segura</span></a>
+  <a href="/diario"><b>Diário</b><span class="suave">suas práticas e notas</span></a>
+  <a href="/aprendizado"><b>Aprendizado</b><span class="suave">o que funciona para você</span></a>
+ </div>
+ <div class="grade2">
+  <div class="cx"><h2>Sugestão do grafo</h2><div id="sug" class="suave">carregando…</div></div>
+  <div class="cx"><h2>Últimas práticas</h2><div id="ult" class="suave"></div></div>
+ </div>
+ <div class="cx" style="margin-top:16px"><h2>Últimos áudios</h2><div id="aud"></div></div>
+ <div class="cx" style="margin-top:16px"><h2>Cuidado</h2><div class="suave">Prática simbólica e de imaginação guiada, ferramenta de bem-estar; não substitui profissional de saúde e não promete efeito sobre outra pessoa nem sobre sorteios. Em qualquer prática, "Voltar ao corpo agora" (Esc) leva a 40 segundos de aterramento. Não ouça dirigindo.</div></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);const esc=s=>(s||'').replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+(async()=>{
+  const s=await (await fetch('/api/v2/sugerir')).json();
+  $('sug').innerHTML=`Entrada: <b class="mono">${s.entrada.id}</b><br><span>${esc(s.entrada.motivo)}</span><br><br>Saída: <b class="mono">${s.saida.id}</b><br><span>${esc(s.saida.motivo)}</span><br><br><a href="/montar" style="color:var(--ambar)">Montar com esta sugestão →</a>`;
+  const d=await (await fetch('/api/v2/diario')).json();const u=d.praticas.slice(-5).reverse();
+  $('ult').innerHTML=u.length?u.map(p=>`${esc(p.titulo)} — nota ${p.nota==null?'—':p.nota.toFixed(2)}${p.voltou_ao_corpo?' (voltou ao corpo)':''}`).join('<br>'):'Nenhuma prática ainda.';
+  const e=await (await fetch('/api/estado')).json();const b=e.biblioteca.slice(-6).reverse();
+  $('aud').innerHTML=b.length?b.map(x=>`<div class="item"><b>${esc(x.titulo)}</b> <span class="etq">${esc(x.categoria)}</span> <span class="suave">${Math.round(x.duracao_s/60)} min · ${esc(x.voz_usada||x.voz)}</span> <a class="btn" style="text-decoration:none;display:inline-block;margin-left:8px" href="/praticar?item=${encodeURIComponent(x.id)}">Praticar</a></div>`).join(''):'<span class="suave">Nenhum áudio. Comece por "Montar" ou "Revisar e gerar".</span>';
+})();
+</script></body></html>
