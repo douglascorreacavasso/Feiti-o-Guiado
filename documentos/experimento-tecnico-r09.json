@@ -1,0 +1,254 @@
+{
+  "treino": 18,
+  "reserva": 18,
+  "episodios": 54,
+  "arestas": 9,
+  "baseline": 12,
+  "candidato": 18,
+  "regraInformada": 18,
+  "abstencoes": 12,
+  "rows": [
+    {
+      "contexto": "manual",
+      "esperado": "ano",
+      "ordem": [
+        "ano",
+        "referencia"
+      ],
+      "baseline": [
+        "ano",
+        "referencia"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "ficha",
+      "esperado": "fonte",
+      "ordem": [
+        "fonte",
+        "referencia"
+      ],
+      "baseline": [
+        "fonte",
+        "referencia"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "indice",
+      "esperado": "fonte",
+      "ordem": [
+        "fonte",
+        "ano"
+      ],
+      "baseline": [
+        "fonte",
+        "ano"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "manual",
+      "esperado": "fonte",
+      "ordem": [
+        "fonte",
+        "ano",
+        "referencia"
+      ],
+      "baseline": [
+        "fonte",
+        "ano",
+        "referencia"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "ficha",
+      "esperado": "ano",
+      "ordem": [
+        "ano",
+        "referencia"
+      ],
+      "baseline": [
+        "ano",
+        "referencia"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "indice",
+      "esperado": "referencia",
+      "ordem": [
+        "referencia",
+        "fonte"
+      ],
+      "baseline": [
+        "fonte",
+        "referencia"
+      ],
+      "absteve": false
+    },
+    {
+      "contexto": "manual",
+      "esperado": "fonte",
+      "ordem": [
+        "fonte",
+        "ano"
+      ],
+      "baseline": [
+        "fonte",
+        "ano"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "ficha",
+      "esperado": "ano",
+      "ordem": [
+        "ano",
+        "fonte",
+        "referencia"
+      ],
+      "baseline": [
+        "fonte",
+        "ano",
+        "referencia"
+      ],
+      "absteve": false
+    },
+    {
+      "contexto": "indice",
+      "esperado": "referencia",
+      "ordem": [
+        "referencia",
+        "ano"
+      ],
+      "baseline": [
+        "ano",
+        "referencia"
+      ],
+      "absteve": false
+    },
+    {
+      "contexto": "manual",
+      "esperado": "fonte",
+      "ordem": [
+        "fonte",
+        "referencia"
+      ],
+      "baseline": [
+        "fonte",
+        "referencia"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "ficha",
+      "esperado": "ano",
+      "ordem": [
+        "ano",
+        "fonte"
+      ],
+      "baseline": [
+        "fonte",
+        "ano"
+      ],
+      "absteve": false
+    },
+    {
+      "contexto": "indice",
+      "esperado": "referencia",
+      "ordem": [
+        "referencia",
+        "fonte",
+        "ano"
+      ],
+      "baseline": [
+        "fonte",
+        "ano",
+        "referencia"
+      ],
+      "absteve": false
+    },
+    {
+      "contexto": "manual",
+      "esperado": "ano",
+      "ordem": [
+        "ano",
+        "referencia"
+      ],
+      "baseline": [
+        "ano",
+        "referencia"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "ficha",
+      "esperado": "fonte",
+      "ordem": [
+        "fonte",
+        "referencia"
+      ],
+      "baseline": [
+        "fonte",
+        "referencia"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "indice",
+      "esperado": "fonte",
+      "ordem": [
+        "fonte",
+        "ano"
+      ],
+      "baseline": [
+        "fonte",
+        "ano"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "manual",
+      "esperado": "fonte",
+      "ordem": [
+        "fonte",
+        "ano",
+        "referencia"
+      ],
+      "baseline": [
+        "fonte",
+        "ano",
+        "referencia"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "ficha",
+      "esperado": "ano",
+      "ordem": [
+        "ano",
+        "referencia"
+      ],
+      "baseline": [
+        "ano",
+        "referencia"
+      ],
+      "absteve": true
+    },
+    {
+      "contexto": "indice",
+      "esperado": "referencia",
+      "ordem": [
+        "referencia",
+        "fonte"
+      ],
+      "baseline": [
+        "fonte",
+        "referencia"
+      ],
+      "absteve": false
+    }
+  ]
+}
